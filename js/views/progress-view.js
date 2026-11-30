@@ -1,0 +1,1 @@
+$file:/workspace/formation-ia/js/views/progress-view.js
