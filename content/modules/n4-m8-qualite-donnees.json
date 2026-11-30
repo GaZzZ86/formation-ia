@@ -1,1 +1,90 @@
-$file:/workspace/formation-ia/content/modules/n4-m8-qualite-donnees.json
+{
+  "id": "n4-m8-qualite-donnees",
+  "levelId": "n4",
+  "number": "4.8",
+  "title": "Qualité des données d'entraînement",
+  "durationMinutes": 25,
+  "status": "coming-soon",
+  "prerequisites": [
+    {
+      "id": "n2-m1-machine-learning",
+      "label": "Module 2.1",
+      "required": false
+    },
+    {
+      "id": "n4-m7-gouvernance-donnees",
+      "label": "Module 4.7 recommandé",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Relier la qualité des données à la qualité du modèle",
+    "Citer des critères : exactitude, représentativité, fraîcheur, base légale, doublons, labels",
+    "Proposer des contrôles avant d'entraîner ou de fine-tuner"
+  ],
+  "plan": [
+    "Le modèle hérite des données, y compris de leurs défauts",
+    "Critères de qualité, illustrés",
+    "Jeux biaisés, incomplets ou périmés",
+    "Une checklist avant entraînement ou fine-tuning"
+  ],
+  "hook": {
+    "title": "Qualité des données d'entraînement",
+    "blocks": [],
+    "video": {
+      "src": null,
+      "script": "Un modèle de classification qui échoue sur un public ou un site absent du jeu d'entraînement, environ 60 secondes.",
+      "animation": null,
+      "title": "Vidéo à venir"
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Le modèle hérite des données, y compris de leurs défauts",
+      "blocks": []
+    },
+    {
+      "id": "s2",
+      "title": "Critères de qualité, illustrés",
+      "blocks": []
+    },
+    {
+      "id": "s3",
+      "title": "Jeux biaisés, incomplets ou périmés",
+      "blocks": []
+    },
+    {
+      "id": "s4",
+      "title": "Une checklist avant entraînement ou fine-tuning",
+      "blocks": []
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "mcq",
+      "title": "Quel défaut de données explique typiquement tel symptôme ?"
+    },
+    {
+      "id": "ex2",
+      "type": "case",
+      "title": "Un fine-tuning sur des tickets de support mal catégorisés"
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "title": "Relier un critère de qualité à un contrôle concret"
+    }
+  ],
+  "quiz": [],
+  "recap": {
+    "points": [],
+    "next": ""
+  },
+  "narration": {
+    "theme": "Pédagogique, avec l'idée que la donnée est un produit à entretenir.",
+    "audioSrc": null
+  }
+}

@@ -1,1 +1,85 @@
-$file:/workspace/formation-ia/content/modules/n4-m7-gouvernance-donnees.json
+{
+  "id": "n4-m7-gouvernance-donnees",
+  "levelId": "n4",
+  "number": "4.7",
+  "title": "Gouvernance des données dans l'IA",
+  "durationMinutes": 25,
+  "status": "coming-soon",
+  "prerequisites": [
+    {
+      "id": "n4-m1-reglementation",
+      "label": "Module 4.1 recommandé",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Définir la gouvernance des données appliquée à l'IA : qui a le droit d'utiliser quelles données, pour quel usage, avec quelle traçabilité",
+    "Relier qualité, accessibilité, confidentialité et conservation",
+    "Esquisser un modèle de décision adapté à une organisation : rôles, registres, classification"
+  ],
+  "plan": [
+    "Pas d'IA maîtrisée sans données maîtrisées",
+    "Classification, base légale, finalité",
+    "Données internes, données achetées, données publiques : des régimes différents",
+    "Rôles : métier, DSI, DPO, propriétaires de données"
+  ],
+  "hook": {
+    "title": "Gouvernance des données dans l'IA",
+    "blocks": [],
+    "video": {
+      "src": null,
+      "script": "Une équipe qui veut brancher l'IA sur tout le fichier client, et le passage par la gouvernance, environ 60 secondes.",
+      "animation": null,
+      "title": "Vidéo à venir"
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Pas d'IA maîtrisée sans données maîtrisées",
+      "blocks": []
+    },
+    {
+      "id": "s2",
+      "title": "Classification, base légale, finalité",
+      "blocks": []
+    },
+    {
+      "id": "s3",
+      "title": "Données internes, données achetées, données publiques : des régimes différents",
+      "blocks": []
+    },
+    {
+      "id": "s4",
+      "title": "Rôles : métier, DSI, DPO, propriétaires de données",
+      "blocks": []
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "case",
+      "title": "Un projet qui mélange données RH et données commerciales sans base légale clarifiée"
+    },
+    {
+      "id": "ex2",
+      "type": "mcq",
+      "title": "Qui devrait valider quoi dans une demande typique ?"
+    },
+    {
+      "id": "ex3",
+      "type": "cloze",
+      "title": "Compléter une fiche de gouvernance"
+    }
+  ],
+  "quiz": [],
+  "recap": {
+    "points": [],
+    "next": ""
+  },
+  "narration": {
+    "theme": "Institutionnelle mais concrète, dans un langage accessible à un comité de direction.",
+    "audioSrc": null
+  }
+}

@@ -1,1 +1,95 @@
-$file:/workspace/formation-ia/content/modules/n3-m6-agents.json
+{
+  "id": "n3-m6-agents",
+  "levelId": "n3",
+  "number": "3.6",
+  "title": "Les agents et le multi-agentique",
+  "durationMinutes": 30,
+  "status": "coming-soon",
+  "prerequisites": [
+    {
+      "id": "n2-m4-llm",
+      "label": "Module 2.4",
+      "required": false
+    },
+    {
+      "id": "n2-m7-prompts",
+      "label": "Module 2.7",
+      "required": false
+    },
+    {
+      "id": "n3-m1-rag",
+      "label": "Module 3.1 recommandé",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Définir un agent : un modèle qui peut planifier, appeler des outils et enchaîner des actions vers un objectif",
+    "Distinguer un simple chat, un agent outillé et un système multi-agents",
+    "Citer les bénéfices et les risques : boucles, actions non souhaitées, coût, supervision"
+  ],
+  "plan": [
+    "Du dialogue à l'action",
+    "Outils, mémoire, boucle de décision",
+    "Plusieurs agents : quand cela aide, quand cela complique",
+    "Gouvernance d'un agent : périmètre, validation humaine, traces"
+  ],
+  "hook": {
+    "title": "Les agents et le multi-agentique",
+    "blocks": [],
+    "video": {
+      "src": null,
+      "script": "Un agent qui cherche un créneau, rédige un message, puis demande une validation avant envoi, environ 75 à 90 secondes.",
+      "animation": null,
+      "title": "Vidéo à venir"
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Du dialogue à l'action",
+      "blocks": []
+    },
+    {
+      "id": "s2",
+      "title": "Outils, mémoire, boucle de décision",
+      "blocks": []
+    },
+    {
+      "id": "s3",
+      "title": "Plusieurs agents : quand cela aide, quand cela complique",
+      "blocks": []
+    },
+    {
+      "id": "s4",
+      "title": "Gouvernance d'un agent : périmètre, validation humaine, traces",
+      "blocks": []
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "mcq",
+      "title": "Chat, agent ou multi-agents dans ces scénarios ?"
+    },
+    {
+      "id": "ex2",
+      "type": "case",
+      "title": "Un agent autorisé à envoyer des e-mails sans relecture"
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "title": "Relier chaque risque à une mesure de contrôle"
+    }
+  ],
+  "quiz": [],
+  "recap": {
+    "points": [],
+    "next": ""
+  },
+  "narration": {
+    "theme": "Claire sur le potentiel, insistante sur le contrôle humain.",
+    "audioSrc": null
+  }
+}

@@ -1,1 +1,328 @@
-$file:/workspace/formation-ia/content/modules/n1-m6-limites.json
+{
+  "id": "n1-m6-limites",
+  "levelId": "n1",
+  "number": "1.6",
+  "title": "Les différentes IA génératives et leurs limites",
+  "durationMinutes": 25,
+  "status": "published",
+  "prerequisites": [
+    {
+      "id": "n1-m4-generative",
+      "label": "Module 1.4",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Distinguer les grandes familles d'outils : assistants généralistes, modèles spécialisés, image, audio, code",
+    "Comprendre que les performances varient selon la tâche, la date du modèle et le contexte fourni",
+    "Formuler les limites utiles : actualité, sources, confidentialité, variabilité des réponses"
+  ],
+  "hook": {
+    "title": "Un paysage qui bouge, des familles assez stables",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Les noms d'assistants, les versions et les classements en ligne changent souvent. Si vous construisez votre culture uniquement sur « quel outil est premier ce trimestre », vous devrez tout recommencer régulièrement."
+      },
+      {
+        "type": "p",
+        "text": "Ce module propose un autre point de vue : des familles d'outils, des limites communes, et une façon de comparer à partir de vos tâches, non à partir d'un palmarès."
+      }
+    ],
+    "video": {
+      "src": null,
+      "animation": "two-tools",
+      "title": "Deux familles, une même consigne",
+      "script": "La même consigne donnée à deux types d'outils, un assistant généraliste et un outil plus spécialisé, et ce que l'on est en droit d'attendre de chacun, environ 60 secondes."
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Un paysage qui bouge, des familles assez stables",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "On peut distinguer, de façon suffisamment stable, plusieurs familles. Les assistants généralistes dialoguent sur des tâches variées (écrire, expliquer, brainstormer, amorcer du code). Les outils spécialisés se concentrent sur une modalité ou un métier : image, vidéo courte, son, développement, transcription, parfois un domaine comme le juridique ou le médical — avec des exigences de prudence plus élevées."
+        },
+        {
+          "type": "p",
+          "text": "Certains produits sont des interfaces au-dessus de plusieurs modèles. D'autres sont liés à une suite bureautique déjà déployée. Le choix organisationnel dépend alors aussi de l'intégration, de la politique de confidentialité et du compte de l'entreprise, pas seulement d'une qualité perçue en démonstration."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Assistants généralistes et outils spécialisés",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Un assistant généraliste est souvent le bon point d'entrée pour une reformulation, un plan, une explication. Il peut décevoir sur une tâche étroite où un outil spécialisé, mieux cadré, fera mieux : une illustration, une transcription soignée, un environnement de développement."
+        },
+        {
+          "type": "p",
+          "text": "Inversement, un outil d'image ne remplacera pas un assistant pour rédiger une note de synthèse. La question n'est pas « quel est le meilleur outil ? », mais « quel est le meilleur outil pour cette tâche, dans notre cadre d'usage ? »"
+        },
+        {
+          "type": "p",
+          "text": "Les performances varient aussi dans le temps : une version plus récente, un meilleur prompt, un document fourni en contexte, un modèle dit de raisonnement sur une tâche en plusieurs étapes, peuvent changer le résultat. Un test sur votre propre cas reste plus instructif qu'un classement général, toujours partiel."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Limites communes à connaître",
+      "blocks": [
+        {
+          "type": "figure",
+          "src": "assets/svg/limits.svg",
+          "alt": "Quatre limites fréquentes : actualité, exactitude, variabilité, confidentialité.",
+          "caption": "Ces limites survivent aux changements de logo. Elles doivent figurer dans toute discussion d'adoption."
+        },
+        {
+          "type": "p",
+          "text": "Actualité et sources. Beaucoup de modèles ont une connaissance figée ou partielle du monde. Même lorsqu'une recherche est branchée, la citation peut être incomplète ou mal reportée. Un fait daté, un texte officiel, un prix, une jurisprudence demandent une source que vous contrôlez."
+        },
+        {
+          "type": "p",
+          "text": "Absence de garantie. Une sortie peut être excellente ou inacceptable sans que le style ne vous prévienne. La variabilité d'un essai à l'autre est normale : relancer n'est pas un bug, mais ce n'est pas non plus une méthode de preuve."
+        },
+        {
+          "type": "p",
+          "text": "Dépendance au prompt et au contexte. Un outil « faible » bien briefé et nourri de vos documents (dans un cadre autorisé) fera souvent mieux, sur votre tâche, qu'un outil « fort » interrogé en une ligne vague."
+        },
+        {
+          "type": "p",
+          "text": "Confidentialité et localisation des données. Selon que l'outil est un service grand public, une offre professionnelle contractualisée, ou un modèle hébergé en interne, le sort de vos prompts n'est pas le même. Le niveau 4 développera la sécurité. Dès maintenant, n'utilisez que les canaux approuvés pour les contenus sensibles."
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Comment comparer sans se fier aux seuls classements marketing",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Les palmarès publics mesurent des épreuves qui ne sont pas les vôtres. Ils peuvent être un indice, pas une décision d'achat. Une comparaison utile tient en quelques questions."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Quelles tâches réelles voulons-nous tester, avec quels exemples anonymisés ?",
+            "Quels critères : exactitude, ton, respect des consignes, refus approprié, citation, coût, intégration, politique de données ?",
+            "Qui relit les sorties pendant le test, et que ferons-nous d'un échec en production ?",
+            "Le classement consulté est-il daté, et mesure-t-il vraiment notre usage ?"
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "Nous n'inscrivons volontairement aucun palmarès d'assistants dans ce cours : il serait déjà caduc pour une partie des lecteurs. Apprenez la méthode de comparaison, pas une liste de gagnants.",
+          "tone": "warning"
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "title": "L'achat justifié par un classement seul",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Une équipe invoque un article « tel modèle est n°1 » pour imposer un outil, alors que le besoin réel est d'interroger des procédures internes et de rester dans un périmètre de données déjà contractualisé. Même si le classement était juste sur des épreuves générales, il ignore le critère décisif : l'intégration et la confidentialité. Le bon ordre est le besoin, puis l'essai cadré, puis l'outil."
+        }
+      ]
+    },
+    {
+      "title": "La même consigne, deux attentes différentes",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "« Illustre une formation sur l'IA pour une page interne. » Un assistant généraliste proposera surtout un prompt ou une description. Un outil d'image proposera une illustration, qu'il faudra encore juger (style, droits, lisibilité, absence de texte déformé). Attendre des deux le même livrable conduit à une déception injuste."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "mcq",
+      "title": "Quelle famille d'outil pour quelle tâche ?",
+      "lead": "Vous voulez une illustration originale pour un support interne, sans photographier de personne. Quel réflexe est le plus cohérent ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Un outil de génération d'images, avec une consigne précise et une relecture des droits et du rendu."
+        },
+        {
+          "id": "b",
+          "text": "Un modèle de prévision de stock."
+        },
+        {
+          "id": "c",
+          "text": "N'importe quel assistant généraliste, car tous produisent automatiquement des images juridiquement sûres."
+        }
+      ],
+      "correct": "a",
+      "explain": "La modalité image appelle typiquement un outil spécialisé, ou un assistant qui y est réellement branché, plus une relecture. Rien n'est « automatiquement » sûr sur le plan juridique."
+    },
+    {
+      "id": "ex2",
+      "type": "case",
+      "title": "Un classement en ligne comme seul argument d'achat",
+      "scenario": "On vous demande de signer un devis parce qu'un blog a publié, le mois dernier, un classement où l'outil est premier. Votre besoin : un assistant sur des documents internes, dans un cadre déjà approuvé par la DSI.",
+      "question": "Que répondez-vous ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Le classement suffit, s'il est récent."
+        },
+        {
+          "id": "b",
+          "text": "Le classement peut être un indice, mais la décision doit s'appuyer sur nos tâches, nos critères (dont la confidentialité et l'intégration) et un essai cadré."
+        },
+        {
+          "id": "c",
+          "text": "Il faut choisir l'outil le moins bien classé, pour éviter l'effet de mode."
+        }
+      ],
+      "correct": "b",
+      "explain": "Ni le palmarès seul, ni le contre-pied systématique. La méthode, c'est le besoin, les critères et le test."
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "title": "Relier une limite à un risque métier",
+      "instruction": "Associez chaque limite au risque le plus direct.",
+      "left": [
+        {
+          "id": "act",
+          "text": "Actualité partielle"
+        },
+        {
+          "id": "var",
+          "text": "Variabilité des réponses"
+        },
+        {
+          "id": "conf",
+          "text": "Outil non approuvé pour des données internes"
+        },
+        {
+          "id": "src",
+          "text": "Sources non vérifiées"
+        }
+      ],
+      "right": [
+        {
+          "id": "r1",
+          "text": "S'appuyer sur une règle qui a changé récemment."
+        },
+        {
+          "id": "r2",
+          "text": "Obtenir deux procédures différentes pour le même cas, sans critère de choix."
+        },
+        {
+          "id": "r3",
+          "text": "Faire sortir un contrat hors du périmètre autorisé."
+        },
+        {
+          "id": "r4",
+          "text": "Citer dans une note une étude ou un texte qui n'existe pas."
+        }
+      ],
+      "pairs": {
+        "act": "r1",
+        "var": "r2",
+        "conf": "r3",
+        "src": "r4"
+      },
+      "explain": "Nommer la limite permet d'anticiper le risque, donc le contrôle (source officielle, outil approuvé, gel d'une version, relecture)."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "Le meilleur outil est toujours celui qui arrive en tête d'un classement public du moment.",
+      "correct": false,
+      "explain": "Un classement mesure d'autres épreuves que les vôtres, et se périme. Il peut informer, pas décider à lui seul."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "title": "Quelle limite est commune à la plupart des outils génératifs ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Ils garantissent l'exactitude dès que le texte est fluide."
+        },
+        {
+          "id": "b",
+          "text": "Ils peuvent produire une sortie plausible et pourtant inexacte, et leur actualité n'est pas toujours complète."
+        },
+        {
+          "id": "c",
+          "text": "Ils refusent toujours de répondre dès qu'ils doutent."
+        }
+      ],
+      "correct": "b",
+      "explain": "La plausibilité sans garantie, et une actualité parfois partielle, sont des limites structurelles, pas des accidents rares."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "title": "Pourquoi un outil spécialisé peut-il être préférable ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Parce qu'il est mieux cadré pour une modalité ou une tâche, par exemple l'image ou la transcription."
+        },
+        {
+          "id": "b",
+          "text": "Parce qu'un outil spécialisé n'a jamais de limites."
+        },
+        {
+          "id": "c",
+          "text": "Parce que la spécialisation dispense de toute relecture."
+        }
+      ],
+      "correct": "a",
+      "explain": "La spécialisation améliore souvent l'adéquation à une tâche. Elle n'efface ni les limites ni la relecture."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "title": "Quel levier améliore souvent un résultat, quel que soit l'outil ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Un prompt plus précis et un contexte pertinent, dans un cadre autorisé."
+        },
+        {
+          "id": "b",
+          "text": "Répéter le même mot-clé cinquante fois."
+        },
+        {
+          "id": "c",
+          "text": "Choisir l'outil uniquement selon la couleur de son logo."
+        }
+      ],
+      "correct": "a",
+      "explain": "La qualité de la consigne et du contexte pèse lourd. C'est l'un des messages stables du parcours."
+    }
+  ],
+  "recap": {
+    "points": [
+      "Raisonnez par familles d'outils (généraliste, spécialisé par modalité ou par métier), pas uniquement par palmarès.",
+      "Les limites communes — actualité, absence de garantie, variabilité, confidentialité — restent valables d'une version à l'autre.",
+      "Comparez à partir de vos tâches, de vos critères et d'un essai cadré.",
+      "Un bon outil mal briefé fera souvent moins bien qu'un outil convenable, bien cadré et relu."
+    ],
+    "next": "Le module 1.7, dernier du niveau 1, approfondit les hallucinations et les réflexes de vérification."
+  },
+  "narration": {
+    "theme": "Guide d'orientation, prudent sur les noms de produits, qui évoluent vite.",
+    "audioSrc": null
+  }
+}

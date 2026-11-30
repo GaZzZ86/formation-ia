@@ -1,1 +1,90 @@
-$file:/workspace/formation-ia/content/modules/n4-m4-securite.json
+{
+  "id": "n4-m4-securite",
+  "levelId": "n4",
+  "number": "4.4",
+  "title": "La sécurité et l'IA",
+  "durationMinutes": 25,
+  "status": "coming-soon",
+  "prerequisites": [
+    {
+      "id": "n2-m4-llm",
+      "label": "Module 2.4",
+      "required": false
+    },
+    {
+      "id": "n3-m6-agents",
+      "label": "Module 3.6 recommandé",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Identifier les risques typiques : fuite de données dans un prompt, consignes malveillantes, données altérées, usurpation, dépendance à un fournisseur",
+    "Appliquer des mesures de base : classification des données, outils approuvés, minimisation, journalisation",
+    "Relier sécurité de l'IA et sécurité informatique déjà en place"
+  ],
+  "plan": [
+    "L'IA agrandit la surface d'exposition, et crée de nouveaux gestes risqués",
+    "Ce que l'on ne doit pas coller dans un outil non validé",
+    "Manipulations du modèle et des documents qu'il lit, présentées côté défense seulement",
+    "Mesures concrètes pour une équipe"
+  ],
+  "hook": {
+    "title": "La sécurité et l'IA",
+    "blocks": [],
+    "video": {
+      "src": null,
+      "script": "Un salarié qui colle un contrat client dans un assistant grand public, et ce que cela implique, environ 60 à 75 secondes.",
+      "animation": null,
+      "title": "Vidéo à venir"
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "L'IA agrandit la surface d'exposition, et crée de nouveaux gestes risqués",
+      "blocks": []
+    },
+    {
+      "id": "s2",
+      "title": "Ce que l'on ne doit pas coller dans un outil non validé",
+      "blocks": []
+    },
+    {
+      "id": "s3",
+      "title": "Manipulations du modèle et des documents qu'il lit, présentées côté défense seulement",
+      "blocks": []
+    },
+    {
+      "id": "s4",
+      "title": "Mesures concrètes pour une équipe",
+      "blocks": []
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "mcq",
+      "title": "Quelles informations n'ont rien à faire dans un outil non validé ?"
+    },
+    {
+      "id": "ex2",
+      "type": "case",
+      "title": "Une fuite via les prompts, à analyser sous l'angle des causes et des mesures"
+    },
+    {
+      "id": "ex3",
+      "type": "cloze",
+      "title": "Rédiger trois règles simples d'une charte d'usage"
+    }
+  ],
+  "quiz": [],
+  "recap": {
+    "points": [],
+    "next": ""
+  },
+  "narration": {
+    "theme": "Sécurité accessible, uniquement sous l'angle de la prévention et des bonnes pratiques.",
+    "audioSrc": null
+  }
+}

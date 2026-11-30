@@ -1,1 +1,90 @@
-$file:/workspace/formation-ia/content/modules/n3-m1-rag.json
+{
+  "id": "n3-m1-rag",
+  "levelId": "n3",
+  "number": "3.1",
+  "title": "Le RAG",
+  "durationMinutes": 30,
+  "status": "coming-soon",
+  "prerequisites": [
+    {
+      "id": "n2-m4-llm",
+      "label": "Module 2.4",
+      "required": false
+    },
+    {
+      "id": "n2-m5-embeddings",
+      "label": "Module 2.5",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Expliquer le RAG : récupérer des extraits pertinents, puis les fournir au modèle pour ancrer la réponse",
+    "Décrire la chaîne type : découpage, indexation, recherche, génération, citation",
+    "Citer les conditions de succès et les échecs classiques : mauvais découpage, documents obsolètes, source absente"
+  ],
+  "plan": [
+    "Pourquoi le modèle seul ne connaît pas vos documents",
+    "La chaîne RAG, étape par étape",
+    "Citer ses sources, et vérifier qu'elles ont bien été utilisées",
+    "Limites : le RAG ne corrige pas tout, et un mauvais extrait induit une mauvaise réponse"
+  ],
+  "hook": {
+    "title": "Le RAG",
+    "blocks": [],
+    "video": {
+      "src": null,
+      "script": "Animation d'une question RH qui va chercher le bon paragraphe du règlement intérieur, puis rédige, environ 75 à 90 secondes.",
+      "animation": null,
+      "title": "Vidéo à venir"
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Pourquoi le modèle seul ne connaît pas vos documents",
+      "blocks": []
+    },
+    {
+      "id": "s2",
+      "title": "La chaîne RAG, étape par étape",
+      "blocks": []
+    },
+    {
+      "id": "s3",
+      "title": "Citer ses sources, et vérifier qu'elles ont bien été utilisées",
+      "blocks": []
+    },
+    {
+      "id": "s4",
+      "title": "Limites : le RAG ne corrige pas tout, et un mauvais extrait induit une mauvaise réponse",
+      "blocks": []
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "order",
+      "title": "Remettre les étapes du RAG dans l'ordre"
+    },
+    {
+      "id": "ex2",
+      "type": "mcq",
+      "title": "Dans quel cas le RAG est-il inadapté ou insuffisant ?"
+    },
+    {
+      "id": "ex3",
+      "type": "case",
+      "title": "Une réponse qui s'appuie sur un document périmé"
+    }
+  ],
+  "quiz": [],
+  "recap": {
+    "points": [],
+    "next": ""
+  },
+  "narration": {
+    "theme": "Fil rouge d'un cas documentaire d'entreprise, très concret.",
+    "audioSrc": null
+  }
+}

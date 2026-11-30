@@ -1,1 +1,91 @@
-$file:/workspace/formation-ia/content/modules/n4-m9-roi.json
+{
+  "id": "n4-m9-roi",
+  "levelId": "n4",
+  "number": "4.9",
+  "title": "Cas d'usage, ROI et valeur produite",
+  "durationMinutes": 30,
+  "status": "coming-soon",
+  "prerequisites": [
+    {
+      "id": "n3-m5-couts",
+      "label": "Module 3.5 recommandé",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Qualifier un cas d'usage : problème, utilisateurs, données, risque, mesure de succès",
+    "Distinguer valeur (temps, qualité, risque évité, revenu) et ROI financier, souvent incertain au début",
+    "Construire un argumentaire honnête, avec des indicateurs suivis, sans gains inventés"
+  ],
+  "plan": [
+    "Partir d'un problème, pas d'une technologie",
+    "Critères de choix et de priorisation",
+    "Mesurer : indicateurs avant et après, coûts complets",
+    "Le ROI est utile, mais prudent ; la valeur n'est pas toujours monétaire",
+    "Un canevas de dossier d'usage"
+  ],
+  "hook": {
+    "title": "Cas d'usage, ROI et valeur produite",
+    "blocks": [],
+    "video": {
+      "src": null,
+      "script": "Deux dossiers, l'un qui promet un gain non sourcé, l'autre qui pose une mesure pilote, environ 75 secondes.",
+      "animation": null,
+      "title": "Vidéo à venir"
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Partir d'un problème, pas d'une technologie",
+      "blocks": []
+    },
+    {
+      "id": "s2",
+      "title": "Critères de choix et de priorisation",
+      "blocks": []
+    },
+    {
+      "id": "s3",
+      "title": "Mesurer : indicateurs avant et après, coûts complets",
+      "blocks": []
+    },
+    {
+      "id": "s4",
+      "title": "Le ROI est utile, mais prudent ; la valeur n'est pas toujours monétaire",
+      "blocks": []
+    },
+    {
+      "id": "s5",
+      "title": "Un canevas de dossier d'usage",
+      "blocks": []
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "case",
+      "title": "Un business case trop optimiste à reprendre"
+    },
+    {
+      "id": "ex2",
+      "type": "cloze",
+      "title": "Remplir un canevas de cas d'usage"
+    },
+    {
+      "id": "ex3",
+      "type": "mcq",
+      "title": "Quels coûts sont souvent oubliés dans un ROI d'IA ?"
+    }
+  ],
+  "quiz": [],
+  "recap": {
+    "points": [],
+    "next": ""
+  },
+  "narration": {
+    "theme": "De chef de projet : exigeante sur la preuve, encourageante sur l'expérimentation cadrée.",
+    "audioSrc": null
+  }
+}

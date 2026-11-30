@@ -1,1 +1,90 @@
-$file:/workspace/formation-ia/content/modules/n3-m8-vibe-coding.json
+{
+  "id": "n3-m8-vibe-coding",
+  "levelId": "n3",
+  "number": "3.8",
+  "title": "Vibe coding et bonnes pratiques",
+  "durationMinutes": 25,
+  "status": "coming-soon",
+  "prerequisites": [
+    {
+      "id": "n2-m7-prompts",
+      "label": "Module 2.7",
+      "required": false
+    },
+    {
+      "id": "n3-m6-agents",
+      "label": "Module 3.6 recommandé",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Définir le vibe coding : s'appuyer fortement sur un modèle pour produire du code, en dialoguant plus qu'en l'écrivant ligne à ligne",
+    "Distinguer productivité réelle et dettes : qualité, sécurité, compréhension",
+    "Appliquer une liste de bonnes pratiques : spécifier, découper, relire, tester, ne pas intégrer ce que l'on ne comprend pas"
+  ],
+  "plan": [
+    "Une nouvelle façon de coder, déjà répandue",
+    "Ce que cela accélère, ce que cela n'exonère pas",
+    "Bonnes pratiques de travail avec un assistant de code",
+    "Revue, tests, secrets, licences"
+  ],
+  "hook": {
+    "title": "Vibe coding et bonnes pratiques",
+    "blocks": [],
+    "video": {
+      "src": null,
+      "script": "Une session typique avec une acceptation trop rapide, puis la même avec des garde-fous, environ 60 secondes.",
+      "animation": null,
+      "title": "Vidéo à venir"
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Une nouvelle façon de coder, déjà répandue",
+      "blocks": []
+    },
+    {
+      "id": "s2",
+      "title": "Ce que cela accélère, ce que cela n'exonère pas",
+      "blocks": []
+    },
+    {
+      "id": "s3",
+      "title": "Bonnes pratiques de travail avec un assistant de code",
+      "blocks": []
+    },
+    {
+      "id": "s4",
+      "title": "Revue, tests, secrets, licences",
+      "blocks": []
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "mcq",
+      "title": "Quelles pratiques sont indispensables avant d'intégrer du code généré ?"
+    },
+    {
+      "id": "ex2",
+      "type": "case",
+      "title": "Un secret ou une dépendance douteuse intégrée après une session assistée"
+    },
+    {
+      "id": "ex3",
+      "type": "prompt",
+      "title": "Une demande de code trop vague, avec corrigé"
+    }
+  ],
+  "quiz": [],
+  "recap": {
+    "points": [],
+    "next": ""
+  },
+  "narration": {
+    "theme": "Pragmatique, ni technophobe ni enthousiaste naïf ; s'adresse aussi à ceux qui pilotent ces pratiques sans coder au quotidien.",
+    "audioSrc": null
+  }
+}

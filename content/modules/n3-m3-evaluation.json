@@ -1,1 +1,90 @@
-$file:/workspace/formation-ia/content/modules/n3-m3-evaluation.json
+{
+  "id": "n3-m3-evaluation",
+  "levelId": "n3",
+  "number": "3.3",
+  "title": "Évaluation des modèles",
+  "durationMinutes": 25,
+  "status": "coming-soon",
+  "prerequisites": [
+    {
+      "id": "n2-m4-llm",
+      "label": "Module 2.4",
+      "required": false
+    },
+    {
+      "id": "n1-m7-hallucinations",
+      "label": "Module 1.7 recommandé",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Distinguer évaluation générale (benchmarks publics) et évaluation métier (jeux de tests internes)",
+    "Citer des méthodes accessibles : jeu de questions typées, relecture humaine, comparaison de versions",
+    "Interpréter un score avec prudence : ce qu'un classement public ne dit pas de votre usage"
+  ],
+  "plan": [
+    "Pourquoi une belle démo ne suffit pas",
+    "Benchmarks : utiles, partiels, parfois trompeurs",
+    "Construire un petit jeu de tests métier",
+    "Relecture humaine, et limites d'un juge automatique"
+  ],
+  "hook": {
+    "title": "Évaluation des modèles",
+    "blocks": [],
+    "video": {
+      "src": null,
+      "script": "Deux réponses fluides, une seule acceptable selon une grille métier, environ 60 secondes.",
+      "animation": null,
+      "title": "Vidéo à venir"
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Pourquoi une belle démo ne suffit pas",
+      "blocks": []
+    },
+    {
+      "id": "s2",
+      "title": "Benchmarks : utiles, partiels, parfois trompeurs",
+      "blocks": []
+    },
+    {
+      "id": "s3",
+      "title": "Construire un petit jeu de tests métier",
+      "blocks": []
+    },
+    {
+      "id": "s4",
+      "title": "Relecture humaine, et limites d'un juge automatique",
+      "blocks": []
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "case",
+      "title": "Un classement public invoqué pour choisir un outil, à critiquer"
+    },
+    {
+      "id": "ex2",
+      "type": "mcq",
+      "title": "Quels critères pour un assistant de support ?"
+    },
+    {
+      "id": "ex3",
+      "type": "cloze",
+      "title": "Rédiger trois questions de test pour un cas donné"
+    }
+  ],
+  "quiz": [],
+  "recap": {
+    "points": [],
+    "next": ""
+  },
+  "narration": {
+    "theme": "Exigence professionnelle, sans jargon de data scientist.",
+    "audioSrc": null
+  }
+}

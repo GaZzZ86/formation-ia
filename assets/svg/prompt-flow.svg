@@ -1,1 +1,18 @@
-$file:/workspace/formation-ia/assets/svg/prompt-flow.svg
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-label="Schéma prompt, modèle, puis sortie">
+  <rect width="800" height="420" fill="#f7f3ea"/>
+  
+  <text x="40" y="48" fill="#0f5c56" font-size="20" font-weight="700" font-family="Segoe UI, sans-serif">Du prompt à la sortie</text>
+  <g font-family="Segoe UI, sans-serif" text-anchor="middle">
+    <rect x="40" y="150" width="160" height="80" rx="14" fill="#d7efe9" stroke="#0f5c56"/>
+    <text x="120" y="196" font-size="16" font-weight="700" fill="#0f5c56">Prompt</text>
+    <polygon points="210,190 250,190 250,180 290,200 250,220 250,210 210,210" fill="#0f5c56"/>
+    <rect x="300" y="140" width="200" height="100" rx="14" fill="#fffdf8" stroke="#0f5c56"/>
+    <text x="400" y="186" font-size="16" font-weight="700" fill="#0f5c56">Modèle</text>
+    <text x="400" y="210" font-size="12" fill="#57534e">prédiction token après token</text>
+    <polygon points="510,190 550,190 550,180 590,200 550,220 550,210 510,210" fill="#0f5c56"/>
+    <rect x="600" y="150" width="160" height="80" rx="14" fill="#d7efe9" stroke="#0f5c56"/>
+    <text x="680" y="196" font-size="16" font-weight="700" fill="#0f5c56">Sortie</text>
+  </g>
+  <text x="40" y="360" fill="#57534e" font-size="14" font-family="Segoe UI, sans-serif">Une sortie fluide n’est pas une garantie d’exactitude : elle reste une poursuite probable.</text>
+
+</svg>

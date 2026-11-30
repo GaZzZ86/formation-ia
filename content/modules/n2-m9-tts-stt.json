@@ -1,1 +1,85 @@
-$file:/workspace/formation-ia/content/modules/n2-m9-tts-stt.json
+{
+  "id": "n2-m9-tts-stt",
+  "levelId": "n2",
+  "number": "2.9",
+  "title": "TTS et STT",
+  "durationMinutes": 20,
+  "status": "coming-soon",
+  "prerequisites": [
+    {
+      "id": "n1-m4-generative",
+      "label": "Module 1.4",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Distinguer synthèse vocale (TTS) et reconnaissance de la parole (STT)",
+    "Identifier des usages professionnels : accessibilité, compte-rendu, formation, support",
+    "Anticiper les limites : accents, bruit, homophones, confidentialité des enregistrements"
+  ],
+  "plan": [
+    "Deux sens : de la voix au texte, du texte à la voix",
+    "Usages concrets en entreprise et en formation",
+    "Qualité, langue et conditions d'enregistrement",
+    "Données vocales et confidentialité"
+  ],
+  "hook": {
+    "title": "TTS et STT",
+    "blocks": [],
+    "video": {
+      "src": null,
+      "script": "Un même extrait transcrit correctement, puis dans un contexte bruyant, pour montrer l'écart, environ 45 à 60 secondes.",
+      "animation": null,
+      "title": "Vidéo à venir"
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Deux sens : de la voix au texte, du texte à la voix",
+      "blocks": []
+    },
+    {
+      "id": "s2",
+      "title": "Usages concrets en entreprise et en formation",
+      "blocks": []
+    },
+    {
+      "id": "s3",
+      "title": "Qualité, langue et conditions d'enregistrement",
+      "blocks": []
+    },
+    {
+      "id": "s4",
+      "title": "Données vocales et confidentialité",
+      "blocks": []
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "mcq",
+      "title": "TTS ou STT dans chacune de ces situations ?"
+    },
+    {
+      "id": "ex2",
+      "type": "case",
+      "title": "Un compte-rendu de réunion généré avec des noms propres erronés"
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "title": "Relier un risque à une mesure simple"
+    }
+  ],
+  "quiz": [],
+  "recap": {
+    "points": [],
+    "next": ""
+  },
+  "narration": {
+    "theme": "Pédagogique et pratique ; cette voix est elle-même un exemple de synthèse, à signaler dans le cours.",
+    "audioSrc": null
+  }
+}

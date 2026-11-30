@@ -1,1 +1,85 @@
-$file:/workspace/formation-ia/content/modules/n3-m4-open-source.json
+{
+  "id": "n3-m4-open-source",
+  "levelId": "n3",
+  "number": "3.4",
+  "title": "Modèles open source (Qwen, Llama, Mistral, Gemma…)",
+  "durationMinutes": 25,
+  "status": "coming-soon",
+  "prerequisites": [
+    {
+      "id": "n2-m4-llm",
+      "label": "Module 2.4",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Clarifier ce que open source recouvre, et ne recouvre pas, selon les licences et l'accès aux poids, au code et aux données",
+    "Situer les familles courantes (Llama, Mistral, Qwen, Gemma, et d'autres) comme un paysage évolutif",
+    "Peser intérêts (maîtrise, coût d'inférence, confidentialité) et charges (hébergement, mise à jour, compétences)"
+  ],
+  "plan": [
+    "Open source, open weights : lire les licences",
+    "Panorama des familles, à date, sans classement figé",
+    "Pourquoi une organisation en choisit un",
+    "Limites : support, sécurité, qualité variable selon la taille et l'usage"
+  ],
+  "hook": {
+    "title": "Modèles open source (Qwen, Llama, Mistral, Gemma…)",
+    "blocks": [],
+    "video": {
+      "src": null,
+      "script": "Ce que l'on gagne à héberger un modèle, et ce que l'on doit alors assurer, environ 60 secondes.",
+      "animation": null,
+      "title": "Vidéo à venir"
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Open source, open weights : lire les licences",
+      "blocks": []
+    },
+    {
+      "id": "s2",
+      "title": "Panorama des familles, à date, sans classement figé",
+      "blocks": []
+    },
+    {
+      "id": "s3",
+      "title": "Pourquoi une organisation en choisit un",
+      "blocks": []
+    },
+    {
+      "id": "s4",
+      "title": "Limites : support, sécurité, qualité variable selon la taille et l'usage",
+      "blocks": []
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "mcq",
+      "title": "Quelle affirmation sur les licences est exacte ?"
+    },
+    {
+      "id": "ex2",
+      "type": "case",
+      "title": "On va prendre Llama, c'est gratuit et sans risque"
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "title": "Avantages et charges d'un déploiement interne"
+    }
+  ],
+  "quiz": [],
+  "recap": {
+    "points": [],
+    "next": ""
+  },
+  "narration": {
+    "theme": "Panorama prudent et daté, en invitant à vérifier l'actualité des licences.",
+    "audioSrc": null
+  }
+}

@@ -1,1 +1,90 @@
-$file:/workspace/formation-ia/content/modules/n2-m8-images-videos.json
+{
+  "id": "n2-m8-images-videos",
+  "levelId": "n2",
+  "number": "2.8",
+  "title": "Génération d'images et de vidéos",
+  "durationMinutes": 25,
+  "status": "coming-soon",
+  "prerequisites": [
+    {
+      "id": "n1-m4-generative",
+      "label": "Module 1.4",
+      "required": false
+    },
+    {
+      "id": "n2-m7-prompts",
+      "label": "Module 2.7 recommandé",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Décrire le principe général de la génération d'images et de vidéos à partir d'un texte ou d'une image",
+    "Citer les usages professionnels typiques et les limites : fidélité, texte dans l'image, droits, personnes réelles",
+    "Rédiger une consigne visuelle plus précise : sujet, cadrage, style, exclusions"
+  ],
+  "plan": [
+    "Du texte à l'image, puis à la vidéo courte",
+    "Ce qui marche souvent, ce qui reste fragile",
+    "Usages : illustration, storyboard, prototype, pas un reportage",
+    "Précautions : ressemblance, deepfake (renvoi au module 4.5), droits"
+  ],
+  "hook": {
+    "title": "Génération d'images et de vidéos",
+    "blocks": [],
+    "video": {
+      "src": null,
+      "script": "Un prompt visuel précisé en trois itérations, et le changement obtenu, environ 60 à 90 secondes.",
+      "animation": null,
+      "title": "Vidéo à venir"
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Du texte à l'image, puis à la vidéo courte",
+      "blocks": []
+    },
+    {
+      "id": "s2",
+      "title": "Ce qui marche souvent, ce qui reste fragile",
+      "blocks": []
+    },
+    {
+      "id": "s3",
+      "title": "Usages : illustration, storyboard, prototype, pas un reportage",
+      "blocks": []
+    },
+    {
+      "id": "s4",
+      "title": "Précautions : ressemblance, deepfake (renvoi au module 4.5), droits",
+      "blocks": []
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "prompt",
+      "title": "Description trop vague d'une illustration de formation, avec corrigé"
+    },
+    {
+      "id": "ex2",
+      "type": "mcq",
+      "title": "Quelles demandes sont inadaptées ou risquées ?"
+    },
+    {
+      "id": "ex3",
+      "type": "case",
+      "title": "Une image générée utilisée comme photo d'actualité interne"
+    }
+  ],
+  "quiz": [],
+  "recap": {
+    "points": [],
+    "next": ""
+  },
+  "narration": {
+    "theme": "Créative mais prudente, avec un rappel clair sur les personnes et les marques.",
+    "audioSrc": null
+  }
+}

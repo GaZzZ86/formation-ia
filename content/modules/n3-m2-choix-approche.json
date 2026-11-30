@@ -1,1 +1,96 @@
-$file:/workspace/formation-ia/content/modules/n3-m2-choix-approche.json
+{
+  "id": "n3-m2-choix-approche",
+  "levelId": "n3",
+  "number": "3.2",
+  "title": "Prompt, RAG ou fine-tuning : que choisir ?",
+  "durationMinutes": 25,
+  "status": "coming-soon",
+  "prerequisites": [
+    {
+      "id": "n3-m1-rag",
+      "label": "Module 3.1",
+      "required": false
+    },
+    {
+      "id": "n2-m7-prompts",
+      "label": "Module 2.7",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Comparer les trois leviers selon l'objectif : comportement, connaissances internes, style, volume",
+    "Appliquer une grille de décision simple, en tenant compte du coût et de la maintenance",
+    "Reconnaître les cas où l'on combine les approches, plutôt que d'en choisir une seule"
+  ],
+  "plan": [
+    "Trois leviers, trois problèmes différents",
+    "Le prompt suffit souvent au début",
+    "Le RAG pour les connaissances qui changent",
+    "Le fine-tuning : quand y recourir, et à quelles conditions",
+    "Une grille pour décider"
+  ],
+  "hook": {
+    "title": "Prompt, RAG ou fine-tuning : que choisir ?",
+    "blocks": [],
+    "video": {
+      "src": null,
+      "script": "Trois besoins d'entreprise, trois choix différents commentés, environ 60 à 75 secondes.",
+      "animation": null,
+      "title": "Vidéo à venir"
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Trois leviers, trois problèmes différents",
+      "blocks": []
+    },
+    {
+      "id": "s2",
+      "title": "Le prompt suffit souvent au début",
+      "blocks": []
+    },
+    {
+      "id": "s3",
+      "title": "Le RAG pour les connaissances qui changent",
+      "blocks": []
+    },
+    {
+      "id": "s4",
+      "title": "Le fine-tuning : quand y recourir, et à quelles conditions",
+      "blocks": []
+    },
+    {
+      "id": "s5",
+      "title": "Une grille pour décider",
+      "blocks": []
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "mcq",
+      "title": "Pour chaque besoin, prompt, RAG, fine-tuning ou combinaison ?"
+    },
+    {
+      "id": "ex2",
+      "type": "case",
+      "title": "Une équipe qui veut entraîner le modèle sur tout le SharePoint"
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "title": "Relier un symptôme au levier le plus pertinent"
+    }
+  ],
+  "quiz": [],
+  "recap": {
+    "points": [],
+    "next": ""
+  },
+  "narration": {
+    "theme": "Conseil de méthode, pour éviter le fine-tuning par réflexe.",
+    "audioSrc": null
+  }
+}

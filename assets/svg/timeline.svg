@@ -1,1 +1,17 @@
-$file:/workspace/formation-ia/assets/svg/timeline.svg
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-label="Frise chronologique des jalons de l'intelligence artificielle">
+  <rect width="800" height="420" fill="#f7f3ea"/>
+  
+  <text x="40" y="48" fill="#0f5c56" font-size="20" font-weight="700" font-family="Segoe UI, sans-serif">Une histoire en vagues, pas une ligne droite</text>
+  <line x1="60" y1="230" x2="760" y2="230" stroke="#0f5c56" stroke-width="4"/>
+  <path d="M60,230 C140,140 200,300 280,210 S420,120 500,200 620,280 760,160" fill="none" stroke="#2a9d8f" stroke-width="3"/>
+  <g font-family="Segoe UI, sans-serif" text-anchor="middle">
+    <circle cx="90" cy="230" r="7" fill="#0f5c56"/><text x="90" y="270" font-size="13" fill="#1c1917">1950</text><text x="90" y="290" font-size="12" fill="#57534e">Turing</text>
+    <circle cx="200" cy="230" r="7" fill="#0f5c56"/><text x="200" y="270" font-size="13" fill="#1c1917">1956</text><text x="200" y="290" font-size="12" fill="#57534e">Dartmouth</text>
+    <circle cx="330" cy="230" r="7" fill="#0f5c56"/><text x="330" y="270" font-size="13" fill="#1c1917">années 70-80</text><text x="330" y="290" font-size="12" fill="#57534e">Hivers / experts</text>
+    <circle cx="470" cy="230" r="7" fill="#0f5c56"/><text x="470" y="270" font-size="13" fill="#1c1917">2012</text><text x="470" y="290" font-size="12" fill="#57534e">AlexNet</text>
+    <circle cx="600" cy="230" r="7" fill="#0f5c56"/><text x="600" y="270" font-size="13" fill="#1c1917">2017</text><text x="600" y="290" font-size="12" fill="#57534e">Transformers</text>
+    <circle cx="730" cy="230" r="7" fill="#0f5c56"/><text x="730" y="270" font-size="13" fill="#1c1917">2022</text><text x="730" y="290" font-size="12" fill="#57534e">Assistants</text>
+  </g>
+  <text x="40" y="380" fill="#57534e" font-size="13" font-family="Segoe UI, sans-serif">Les phases d’enthousiasme et de reflux se succèdent : l’outil change, le cycle est ancien.</text>
+
+</svg>

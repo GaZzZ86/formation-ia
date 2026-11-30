@@ -1,1 +1,90 @@
-$file:/workspace/formation-ia/content/modules/n4-m10-conduite-changement.json
+{
+  "id": "n4-m10-conduite-changement",
+  "levelId": "n4",
+  "number": "4.10",
+  "title": "Conduite du changement et impact sur les métiers",
+  "durationMinutes": 25,
+  "status": "coming-soon",
+  "prerequisites": [
+    {
+      "id": "n1-m5-quotidien",
+      "label": "Module 1.5",
+      "required": false
+    },
+    {
+      "id": "n4-m9-roi",
+      "label": "Module 4.9 recommandé",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Anticiper les impacts sur les tâches, les compétences et l'organisation, au-delà de l'outil",
+    "Identifier leviers d'adoption et freins typiques : peur, surcharge, manque de sens, qualité irrégulière",
+    "Esquisser un plan simple : sponsors, pilotes, formation, règles d'usage, écoute des équipes"
+  ],
+  "plan": [
+    "L'outil ne change rien si le travail ne change pas",
+    "Ce qui se transforme dans un métier, avec des exemples : support, RH, marketing, finance",
+    "Résistances et conditions de confiance",
+    "Un plan d'accompagnement réaliste"
+  ],
+  "hook": {
+    "title": "Conduite du changement et impact sur les métiers",
+    "blocks": [],
+    "video": {
+      "src": null,
+      "script": "Un déploiement brutal face à un pilote accompagné, et les écarts d'adoption, environ 60 secondes.",
+      "animation": null,
+      "title": "Vidéo à venir"
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "L'outil ne change rien si le travail ne change pas",
+      "blocks": []
+    },
+    {
+      "id": "s2",
+      "title": "Ce qui se transforme dans un métier, avec des exemples : support, RH, marketing, finance",
+      "blocks": []
+    },
+    {
+      "id": "s3",
+      "title": "Résistances et conditions de confiance",
+      "blocks": []
+    },
+    {
+      "id": "s4",
+      "title": "Un plan d'accompagnement réaliste",
+      "blocks": []
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "case",
+      "title": "Un outil imposé sans formation, à diagnostiquer"
+    },
+    {
+      "id": "ex2",
+      "type": "mcq",
+      "title": "Quelles actions favorisent une adoption durable ?"
+    },
+    {
+      "id": "ex3",
+      "type": "cloze",
+      "title": "Message de lancement à une équipe"
+    }
+  ],
+  "quiz": [],
+  "recap": {
+    "points": [],
+    "next": ""
+  },
+  "narration": {
+    "theme": "Humaine et organisationnelle, respectueuse des métiers.",
+    "audioSrc": null
+  }
+}

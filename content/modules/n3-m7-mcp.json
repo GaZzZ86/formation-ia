@@ -1,1 +1,85 @@
-$file:/workspace/formation-ia/content/modules/n3-m7-mcp.json
+{
+  "id": "n3-m7-mcp",
+  "levelId": "n3",
+  "number": "3.7",
+  "title": "MCP is the new API ?",
+  "durationMinutes": 25,
+  "status": "coming-soon",
+  "prerequisites": [
+    {
+      "id": "n3-m6-agents",
+      "label": "Module 3.6",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Expliquer le principe de MCP (Model Context Protocol), proposé comme standard ouvert à partir de 2024 : brancher outils et données à un modèle",
+    "Comparer, avec nuance, MCP et une API classique : complément plutôt que remplacement systématique",
+    "Identifier ce que cela change pour l'intégration en entreprise, et ce que cela ne règle pas : droits, sécurité, qualité"
+  ],
+  "plan": [
+    "Le problème : chaque outil parlait son propre langage",
+    "MCP en idée : un contrat commun entre un hôte, un modèle et des serveurs d'outils",
+    "MCP et API : ce qui se ressemble, ce qui diffère",
+    "Opportunités et points de vigilance"
+  ],
+  "hook": {
+    "title": "MCP is the new API ?",
+    "blocks": [],
+    "video": {
+      "src": null,
+      "script": "Un assistant qui interroge un dossier et un tableur via le même type de branchement, sans entrer dans le code, environ 60 à 75 secondes.",
+      "animation": null,
+      "title": "Vidéo à venir"
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Le problème : chaque outil parlait son propre langage",
+      "blocks": []
+    },
+    {
+      "id": "s2",
+      "title": "MCP en idée : un contrat commun entre un hôte, un modèle et des serveurs d'outils",
+      "blocks": []
+    },
+    {
+      "id": "s3",
+      "title": "MCP et API : ce qui se ressemble, ce qui diffère",
+      "blocks": []
+    },
+    {
+      "id": "s4",
+      "title": "Opportunités et points de vigilance",
+      "blocks": []
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "mcq",
+      "title": "Que permet MCP, et que ne permet-il pas à lui seul ?"
+    },
+    {
+      "id": "ex2",
+      "type": "cloze",
+      "title": "Expliquer à un architecte en quoi MCP n'est ni une API de plus, ni la fin des API"
+    },
+    {
+      "id": "ex3",
+      "type": "case",
+      "title": "Brancher un outil métier sensible sans gérer les droits d'accès"
+    }
+  ],
+  "quiz": [],
+  "recap": {
+    "points": [],
+    "next": ""
+  },
+  "narration": {
+    "theme": "Pédagogique ; le titre interrogatif est assumé, et la réponse se fait avec nuance, pas par un slogan.",
+    "audioSrc": null
+  }
+}

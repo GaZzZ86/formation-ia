@@ -1,1 +1,91 @@
-$file:/workspace/formation-ia/content/modules/n4-m1-reglementation.json
+{
+  "id": "n4-m1-reglementation",
+  "levelId": "n4",
+  "number": "4.1",
+  "title": "La réglementation de l'IA (AI Act, RGPD)",
+  "durationMinutes": 30,
+  "status": "coming-soon",
+  "prerequisites": [
+    {
+      "id": "n1-m1-generalites",
+      "label": "Niveau 1",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Situer le règlement européen sur l'IA (AI Act) : approche par les risques, entrée en vigueur en 2024, application progressive ensuite",
+    "Relier le RGPD aux usages d'IA qui traitent des données personnelles, à l'entraînement comme à l'inférence",
+    "Repérer, dans un projet typique, les questions à poser au juridique et au DPO, sans se substituer à un conseil juridique"
+  ],
+  "plan": [
+    "Pourquoi le droit s'en mêle",
+    "L'AI Act en aperçu : logique de risques, interdictions, systèmes à haut risque, modèles à usage général",
+    "Le calendrier : obligations échelonnées, pour l'essentiel entre 2025 et 2026-2027, à vérifier lors de la rédaction finale",
+    "Le RGPD reste pleinement applicable",
+    "Ce qu'un chef de projet doit documenter, et à qui s'adresser"
+  ],
+  "hook": {
+    "title": "La réglementation de l'IA (AI Act, RGPD)",
+    "blocks": [],
+    "video": {
+      "src": null,
+      "script": "Un projet RH d'aide à la présélection, et les questions réglementaires qu'il soulève, environ 75 secondes.",
+      "animation": null,
+      "title": "Vidéo à venir"
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Pourquoi le droit s'en mêle",
+      "blocks": []
+    },
+    {
+      "id": "s2",
+      "title": "L'AI Act en aperçu : logique de risques, interdictions, systèmes à haut risque, modèles à usage général",
+      "blocks": []
+    },
+    {
+      "id": "s3",
+      "title": "Le calendrier : obligations échelonnées, pour l'essentiel entre 2025 et 2026-2027, à vérifier lors de la rédaction finale",
+      "blocks": []
+    },
+    {
+      "id": "s4",
+      "title": "Le RGPD reste pleinement applicable",
+      "blocks": []
+    },
+    {
+      "id": "s5",
+      "title": "Ce qu'un chef de projet doit documenter, et à qui s'adresser",
+      "blocks": []
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "mcq",
+      "title": "Quelles affirmations de principe sur l'AI Act sont exactes ?"
+    },
+    {
+      "id": "ex2",
+      "type": "case",
+      "title": "Un chatbot RH qui collecte des données de candidature"
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "title": "Relier une obligation typique au bon cadre (AI Act, RGPD, ou les deux)"
+    }
+  ],
+  "quiz": [],
+  "recap": {
+    "points": [],
+    "next": ""
+  },
+  "narration": {
+    "theme": "Factuelle et prudente, avec un avertissement clair : ce module n'est pas un avis juridique.",
+    "audioSrc": null
+  }
+}

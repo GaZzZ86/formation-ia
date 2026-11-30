@@ -1,1 +1,91 @@
-$file:/workspace/formation-ia/content/modules/n2-m1-machine-learning.json
+{
+  "id": "n2-m1-machine-learning",
+  "levelId": "n2",
+  "number": "2.1",
+  "title": "Bases du machine learning",
+  "durationMinutes": 30,
+  "status": "coming-soon",
+  "prerequisites": [
+    {
+      "id": "n1-m3-types",
+      "label": "Niveau 1, en particulier le module 1.3",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Distinguer apprentissage supervisé, non supervisé et par renforcement",
+    "Relier chaque famille à des exemples métier : spam, segmentation, recommandation, pilotage",
+    "Comprendre le rôle des données étiquetées, et ce qui se passe lorsqu'elles manquent"
+  ],
+  "plan": [
+    "Apprendre à partir d'exemples, pas seulement de règles",
+    "Supervisé : prédire une cible connue",
+    "Non supervisé : faire émerger une structure",
+    "Renforcement : apprendre par essai, erreur et récompense",
+    "Ce que ces familles ne sont pas, et ce qu'elles ne garantissent pas"
+  ],
+  "hook": {
+    "title": "Bases du machine learning",
+    "blocks": [],
+    "video": {
+      "src": null,
+      "script": "Un même problème, trier des e-mails, abordé de deux manières pour voir la différence d'approche, environ 75 à 90 secondes.",
+      "animation": null,
+      "title": "Vidéo à venir"
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Apprendre à partir d'exemples, pas seulement de règles",
+      "blocks": []
+    },
+    {
+      "id": "s2",
+      "title": "Supervisé : prédire une cible connue",
+      "blocks": []
+    },
+    {
+      "id": "s3",
+      "title": "Non supervisé : faire émerger une structure",
+      "blocks": []
+    },
+    {
+      "id": "s4",
+      "title": "Renforcement : apprendre par essai, erreur et récompense",
+      "blocks": []
+    },
+    {
+      "id": "s5",
+      "title": "Ce que ces familles ne sont pas, et ce qu'elles ne garantissent pas",
+      "blocks": []
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "match",
+      "title": "Classer neuf cas d'usage dans la bonne famille"
+    },
+    {
+      "id": "ex2",
+      "type": "mcq",
+      "title": "De quelles données a-t-on besoin pour un apprentissage supervisé ?"
+    },
+    {
+      "id": "ex3",
+      "type": "case",
+      "title": "Un projet dit IA sans données étiquetées, à diagnostiquer"
+    }
+  ],
+  "quiz": [],
+  "recap": {
+    "points": [],
+    "next": "Le module suivant compare le deep learning et les approches plus classiques."
+  },
+  "narration": {
+    "theme": "Cours structuré ; les analogies avec l'apprentissage humain sont utilisées avec prudence.",
+    "audioSrc": null
+  }
+}

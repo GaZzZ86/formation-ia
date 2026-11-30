@@ -1,1 +1,90 @@
-$file:/workspace/formation-ia/content/modules/n3-m9-retrodocumentation.json
+{
+  "id": "n3-m9-retrodocumentation",
+  "levelId": "n3",
+  "number": "3.9",
+  "title": "Rétrodocumentation",
+  "durationMinutes": 20,
+  "status": "coming-soon",
+  "prerequisites": [
+    {
+      "id": "n2-m7-prompts",
+      "label": "Module 2.7",
+      "required": false
+    },
+    {
+      "id": "n3-m8-vibe-coding",
+      "label": "Module 3.8 recommandé",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Définir la rétrodocumentation assistée : partir du code, des tickets ou des écrans existants pour produire une documentation",
+    "Savoir ce que l'IA fait bien (brouillon, structure, synthèse) et ce qu'il faut valider (règles métier, cas limites)",
+    "Organiser une démarche : sources, public de la documentation, relecture par un expert"
+  ],
+  "plan": [
+    "Documenter ce qui existe déjà, un besoin fréquent",
+    "Les sources utiles, et celles qui manquent",
+    "Produire un brouillon, puis le faire valider",
+    "Limites : une documentation fluide peut être fausse ou incomplète"
+  ],
+  "hook": {
+    "title": "Rétrodocumentation",
+    "blocks": [],
+    "video": {
+      "src": null,
+      "script": "Un extrait de code ou d'écran transformé en paragraphe de documentation, avec une erreur volontaire à repérer, environ 45 à 60 secondes.",
+      "animation": null,
+      "title": "Vidéo à venir"
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Documenter ce qui existe déjà, un besoin fréquent",
+      "blocks": []
+    },
+    {
+      "id": "s2",
+      "title": "Les sources utiles, et celles qui manquent",
+      "blocks": []
+    },
+    {
+      "id": "s3",
+      "title": "Produire un brouillon, puis le faire valider",
+      "blocks": []
+    },
+    {
+      "id": "s4",
+      "title": "Limites : une documentation fluide peut être fausse ou incomplète",
+      "blocks": []
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "mcq",
+      "title": "Quelles sources faut-il fournir pour une documentation fiable ?"
+    },
+    {
+      "id": "ex2",
+      "type": "case",
+      "title": "Une documentation générée qui omet une exception métier critique"
+    },
+    {
+      "id": "ex3",
+      "type": "prompt",
+      "title": "Demander une documentation utilisateur à partir d'éléments techniques"
+    }
+  ],
+  "quiz": [],
+  "recap": {
+    "points": [],
+    "next": ""
+  },
+  "narration": {
+    "theme": "Utile et terre-à-terre, destinée aux équipes qui héritent de systèmes peu documentés.",
+    "audioSrc": null
+  }
+}

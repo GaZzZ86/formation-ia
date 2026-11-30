@@ -1,1 +1,90 @@
-$file:/workspace/formation-ia/content/modules/n4-m3-propriete-intellectuelle.json
+{
+  "id": "n4-m3-propriete-intellectuelle",
+  "levelId": "n4",
+  "number": "4.3",
+  "title": "Propriété intellectuelle et droit d'auteur",
+  "durationMinutes": 25,
+  "status": "coming-soon",
+  "prerequisites": [
+    {
+      "id": "n1-m4-generative",
+      "label": "Module 1.4",
+      "required": false
+    },
+    {
+      "id": "n2-m8-images-videos",
+      "label": "Module 2.8 recommandé",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Distinguer les questions sur les données d'entraînement, les contenus utilisés en entrée, et les sorties générées",
+    "Comprendre que le droit varie selon les pays et que beaucoup de points restent discutés ou litigieux",
+    "Adopter des précautions pratiques : sources, licences, validation juridique sur les cas sensibles"
+  ],
+  "plan": [
+    "Trois zones de risque distinctes",
+    "Entraînement et œuvres protégées : le débat, pas un verdict définitif",
+    "Utiliser une œuvre comme entrée : image, texte, code",
+    "Qui peut revendiquer une sortie générée, et ce que l'on peut en faire en entreprise"
+  ],
+  "hook": {
+    "title": "Propriété intellectuelle et droit d'auteur",
+    "blocks": [],
+    "video": {
+      "src": null,
+      "script": "Une équipe marketing qui reprend un style ou un personnage reconnaissable, et la question à se poser, environ 60 secondes.",
+      "animation": null,
+      "title": "Vidéo à venir"
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Trois zones de risque distinctes",
+      "blocks": []
+    },
+    {
+      "id": "s2",
+      "title": "Entraînement et œuvres protégées : le débat, pas un verdict définitif",
+      "blocks": []
+    },
+    {
+      "id": "s3",
+      "title": "Utiliser une œuvre comme entrée : image, texte, code",
+      "blocks": []
+    },
+    {
+      "id": "s4",
+      "title": "Qui peut revendiquer une sortie générée, et ce que l'on peut en faire en entreprise",
+      "blocks": []
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "mcq",
+      "title": "Dans quels cas faut-il une revue juridique ?"
+    },
+    {
+      "id": "ex2",
+      "type": "case",
+      "title": "Une plaquette client illustrée uniquement avec des images générées"
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "title": "Classer des situations selon le niveau de risque"
+    }
+  ],
+  "quiz": [],
+  "recap": {
+    "points": [],
+    "next": ""
+  },
+  "narration": {
+    "theme": "Prudente, clairement non juridique, orientée vers les réflexes utiles.",
+    "audioSrc": null
+  }
+}

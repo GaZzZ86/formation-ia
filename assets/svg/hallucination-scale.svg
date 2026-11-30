@@ -1,1 +1,20 @@
-$file:/workspace/formation-ia/assets/svg/hallucination-scale.svg
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-label="Échelle de l'enjeu et du besoin de vérification">
+  <rect width="800" height="420" fill="#f7f3ea"/>
+  
+  <text x="40" y="48" fill="#0f5c56" font-size="20" font-weight="700" font-family="Segoe UI, sans-serif">Plus l’enjeu est élevé, plus la vérification s’impose</text>
+  <g font-family="Segoe UI, sans-serif">
+    <rect x="80" y="120" width="160" height="160" rx="12" fill="#d9f2e6"/>
+    <text x="160" y="190" text-anchor="middle" font-size="15" font-weight="700" fill="#08663d">Faible</text>
+    <text x="160" y="220" text-anchor="middle" font-size="12" fill="#1c1917">Brouillon d’idées,</text>
+    <text x="160" y="238" text-anchor="middle" font-size="12" fill="#1c1917">reformulation</text>
+    <rect x="280" y="100" width="200" height="200" rx="12" fill="#fdecd4"/>
+    <text x="380" y="180" text-anchor="middle" font-size="15" font-weight="700" fill="#9a4b08">Moyen</text>
+    <text x="380" y="210" text-anchor="middle" font-size="12" fill="#1c1917">Note interne,</text>
+    <text x="380" y="228" text-anchor="middle" font-size="12" fill="#1c1917">synthèse à relire</text>
+    <rect x="520" y="80" width="220" height="240" rx="12" fill="#fde8e6"/>
+    <text x="630" y="170" text-anchor="middle" font-size="15" font-weight="700" fill="#b42318">Élevé</text>
+    <text x="630" y="200" text-anchor="middle" font-size="12" fill="#1c1917">Chiffres, droit,</text>
+    <text x="630" y="218" text-anchor="middle" font-size="12" fill="#1c1917">santé, sources</text>
+  </g>
+
+</svg>

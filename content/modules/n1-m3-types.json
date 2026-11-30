@@ -1,1 +1,349 @@
-$file:/workspace/formation-ia/content/modules/n1-m3-types.json
+{
+  "id": "n1-m3-types",
+  "levelId": "n1",
+  "number": "1.3",
+  "title": "Les différents types d'IA",
+  "durationMinutes": 25,
+  "status": "published",
+  "prerequisites": [
+    {
+      "id": "n1-m1-generalites",
+      "label": "Module 1.1",
+      "required": false
+    },
+    {
+      "id": "n1-m2-termes",
+      "label": "Module 1.2",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Distinguer IA symbolique, apprentissage automatique, IA générative et systèmes d'aide à la décision",
+    "Repérer, dans un outil du quotidien, le type d'IA principalement à l'œuvre",
+    "Éviter de tout regrouper sous une seule étiquette IA"
+  ],
+  "hook": {
+    "title": "Un même mot, plusieurs mécaniques",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Trier des candidatures, prévoir un stock et rédiger un e-mail peuvent tous être présentés comme de « l'IA ». Pourtant, l'un peut reposer sur des règles, le deuxième sur un modèle prédictif, le troisième sur un modèle génératif. Si vous les traitez comme un seul objet, vous poserez les mauvaises questions de données, de contrôle et de risque."
+      },
+      {
+        "type": "p",
+        "text": "Ce module propose une typologie simple, assez stable pour durer, même lorsque les noms de produits changent."
+      }
+    ],
+    "video": {
+      "src": null,
+      "animation": "three-situations",
+      "title": "Trois situations métiers",
+      "script": "Trois situations métiers (filtrage d'un CV, prévision d'un stock, rédaction d'un e-mail) et le type d'IA correspondant, environ 60 secondes."
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Une famille, plusieurs approches",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "On peut classer les systèmes selon la façon dont ils produisent une décision ou un contenu. Cette typologie n'est pas une échelle de « puissance ». Une règle claire vaut souvent mieux qu'un modèle opaque, lorsque le problème est stable et bien décrit."
+        },
+        {
+          "type": "p",
+          "text": "Nous retiendrons surtout trois grandes approches, qui se combinent souvent dans un même logiciel : les systèmes à règles (parfois appelés symboliques ou experts), l'apprentissage à partir des données, et la génération de contenu."
+        },
+        {
+          "type": "p",
+          "text": "D'autres découpages existent (IA faible ou générale, prédictive ou générative, statistique ou connexionniste). Ils sont utiles dans un exposé de recherche. En entreprise, la question opérationnelle reste : le système applique-t-il des règles écrites, apprend-il des régularités, ou produit-il un contenu nouveau ?"
+        },
+        {
+          "type": "figure",
+          "src": "assets/svg/families.svg",
+          "alt": "Trois familles d'approches : règles, apprentissage, génération.",
+          "caption": "Les familles se combinent. Un produit réel mélange souvent deux ou trois de ces logiques."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Règles et systèmes experts",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Dans une approche à règles, des humains formulent le savoir : si telle condition est vraie, alors telle action. Les systèmes experts des années 1970 et 1980 en sont la forme historique. Aujourd'hui, beaucoup de moteurs de droits, de calculs de paie, de conformité ou de routage de tickets fonctionnent encore ainsi, parfois sans être appelés « IA »."
+        },
+        {
+          "type": "p",
+          "text": "L'avantage est la traçabilité : on peut généralement expliquer pourquoi une décision a été prise, en exhibant la règle. L'inconvénient est la rigidité. Le réel est fait d'exceptions, et maintenir un grand corpus de règles peut devenir coûteux, comme l'histoire des systèmes experts l'a déjà montré."
+        },
+        {
+          "type": "p",
+          "text": "Cette approche reste précieuse dès que le droit, un accord d'entreprise ou une procédure fixe le résultat attendu. On ne « laisse pas le modèle improvisé » décider d'un droit à congé si le texte est clair."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Apprendre à partir des données",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "L'apprentissage automatique cherche des régularités dans des exemples. On distingue, nous le détaillerons au niveau 2, l'apprentissage supervisé (une cible connue : spam ou non spam), non supervisé (faire émerger des groupes) et par renforcement (apprendre par essai et récompense)."
+        },
+        {
+          "type": "p",
+          "text": "Dans l'entreprise, cette famille est déjà partout, souvent invisible : recommandation de contenus, détection de fraude, prévision de demande, scoring. Le système produit typiquement un score, une classe, une valeur. Il ne rédige pas un paragraphe, sauf s'il est couplé à un autre composant."
+        },
+        {
+          "type": "p",
+          "text": "La qualité dépend fortement des données d'entraînement et de leur représentativité. Un modèle de tri de CV n'apprend pas « le mérite » en soi : il apprend des régularités, y compris des biais présents dans le passé. Le niveau 4 reviendra sur l'éthique et la qualité des données."
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Générer du contenu",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "L'IA générative produit un contenu nouveau (texte, image, code, son) en poursuivant une séquence probable, à partir d'un prompt. Elle n'est pas un moteur de recherche, même si certains produits l'y relient. Le module suivant détaille ce fonctionnement."
+        },
+        {
+          "type": "p",
+          "text": "Ses forces sont la vitesse de rédaction, la reformulation, l'exploration d'options, l'aide à la structuration. Ses limites structurelles sont l'absence de garantie d'exactitude, la sensibilité au prompt, et parfois une actualité partielle."
+        },
+        {
+          "type": "p",
+          "text": "On range aussi sous « aide à la décision » des tableaux de bord, des classements, des recommandations. Ce n'est pas une quatrième mécanique aussi nette : c'est un usage. L'important est de savoir si, derrière l'aide, il y a une règle, un score appris, une génération, ou un mélange."
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Comment ces typologies se combinent dans les produits",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Un logiciel RH typique peut : appliquer des règles de conformité (champs obligatoires, délais), calculer un score de correspondance à partir d'un modèle, puis proposer un message généré au candidat. Les trois familles sont présentes. Les risques ne sont pas les mêmes à chaque étape."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "La règle se discute avec le métier et le juridique : est-elle encore juste ?",
+            "Le score se discute avec la donnée et l'éthique : sur quoi a-t-il appris, pour qui se trompe-t-il ?",
+            "Le texte généré se discute avec la relecture : est-il exact, loyal, envoyable ?"
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "Lorsque vous achetez ou lancez « une IA », exigez le détail du mélange. Un même nom commercial peut cacher surtout des règles, surtout un score, ou surtout un modèle génératif."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "title": "Un logiciel RH qui mélange les trois familles",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Imaginons un outil de recrutement. Il refuse une candidature incomplète (règle). Il classe les profils selon un score appris sur des embauches passées (apprentissage). Il rédige un e-mail de convocation (génération). Si l'équipe ne voit que « l'IA qui écrit des mails », elle sous-estimera le risque du score. Si elle ne voit que le score, elle relira mal les messages envoyés."
+        }
+      ]
+    },
+    {
+      "title": "Un filtre anti-spam n'est (en général) pas génératif",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Le filtre de votre messagerie classe un message : indésirable ou non. C'est typiquement un modèle prédictif, éventuellement aidé de règles (listes, mots-clés). Il ne compose pas le courrier. L'appeler « IA » n'est pas faux, mais le typifier évite d'attendre de lui qu'il rédige une réponse."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "match",
+      "title": "Classer des usages",
+      "instruction": "Associez chaque usage au type dominant le plus probable.",
+      "left": [
+        {
+          "id": "cv",
+          "text": "Calculer un score de correspondance d'un CV"
+        },
+        {
+          "id": "stock",
+          "text": "Prévoir un niveau de stock à 4 semaines"
+        },
+        {
+          "id": "mail",
+          "text": "Rédiger un brouillon d'e-mail client"
+        },
+        {
+          "id": "conges",
+          "text": "Accorder un congé selon un accord d'entreprise explicite"
+        },
+        {
+          "id": "image",
+          "text": "Produire une illustration à partir d'une description"
+        }
+      ],
+      "right": [
+        {
+          "id": "pred",
+          "text": "Apprentissage / prédiction"
+        },
+        {
+          "id": "gen",
+          "text": "Génération"
+        },
+        {
+          "id": "regle",
+          "text": "Règles"
+        }
+      ],
+      "pairs": {
+        "cv": "pred",
+        "stock": "pred",
+        "mail": "gen",
+        "conges": "regle",
+        "image": "gen"
+      },
+      "explain": "Le droit à congé relève typiquement de règles. Scores et prévisions relèvent de l'apprentissage. E-mail et illustration relèvent de la génération. Dans un produit réel, des mélanges restent possibles."
+    },
+    {
+      "id": "ex2",
+      "type": "mcq",
+      "title": "Identifier le type dominant",
+      "lead": "Un outil propose, à partir d'un historique de ventes, une quantité à commander le mois prochain. Quel type est dominant ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Génération de contenu"
+        },
+        {
+          "id": "b",
+          "text": "Prédiction à partir de données"
+        },
+        {
+          "id": "c",
+          "text": "Système expert fondé uniquement sur un article de loi"
+        }
+      ],
+      "correct": "b",
+      "explain": "Il s'agit de prévoir une valeur à partir d'un historique. Ce n'est pas, en soi, une rédaction, ni l'application d'un article de loi."
+    },
+    {
+      "id": "ex3",
+      "type": "case",
+      "title": "Un logiciel présenté comme « une IA unique »",
+      "scenario": "Un éditeur vend « l'IA RH ». La fiche produit mentionne à la fois le respect automatique du droit du travail, un ranking des candidatures et la rédaction des réponses aux candidats.",
+      "question": "Que devez-vous clarifier avant d'acheter ou d'expérimenter ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Rien : si c'est de l'IA, le même contrôle s'applique à tout."
+        },
+        {
+          "id": "b",
+          "text": "Il faut distinguer règle (conformité), score (classement) et génération (messages), car données, preuves et relectures ne sont pas les mêmes."
+        },
+        {
+          "id": "c",
+          "text": "Seul le ranking compte ; le reste est cosmétique."
+        }
+      ],
+      "correct": "b",
+      "explain": "Un nom commercial unique ne fusionne pas les mécaniques. Chaque brique a ses exigences de preuve et de gouvernance."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "Une typologie des IA est une hiérarchie de puissance : le génératif remplace toujours les règles.",
+      "correct": false,
+      "explain": "Ce n'est pas une hiérarchie de puissance. Une règle explicite reste souvent la bonne méthode lorsque le droit ou une procédure fixe le résultat."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "title": "Quel est l'avantage typique d'un système à règles ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Il invente de nouvelles règles tout seul, sans entretien."
+        },
+        {
+          "id": "b",
+          "text": "On peut souvent expliquer une décision en montrant la règle appliquée."
+        },
+        {
+          "id": "c",
+          "text": "Il rédige des images et des textes longs."
+        }
+      ],
+      "correct": "b",
+      "explain": "La traçabilité est le point fort habituel. L'entretien des règles, lui, peut être lourd."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "title": "Un modèle qui classe des e-mails en « urgent / normal / indésirable » relève surtout de :",
+      "choices": [
+        {
+          "id": "a",
+          "text": "la génération"
+        },
+        {
+          "id": "b",
+          "text": "l'apprentissage prédictif (classification)"
+        },
+        {
+          "id": "c",
+          "text": "l'IA générale, comparable à un esprit humain"
+        }
+      ],
+      "correct": "b",
+      "explain": "Classer, c'est typiquement prédire une catégorie. Ce n'est pas générer un contenu, ni une intelligence générale."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "title": "Pourquoi un même logiciel peut-il mélanger plusieurs types d'IA ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Parce que les familles se combinent souvent : règle, score et texte généré peuvent coexister."
+        },
+        {
+          "id": "b",
+          "text": "Parce que la loi impose d'utiliser les trois dans tout logiciel."
+        },
+        {
+          "id": "c",
+          "text": "Parce qu'un logiciel ne peut pas n'en contenir qu'une."
+        }
+      ],
+      "correct": "a",
+      "explain": "Les produits réels sont souvent des assemblages. Rien n'oblige à tout mélanger, mais c'est fréquent."
+    }
+  ],
+  "recap": {
+    "points": [
+      "Distinguez au moins les règles, l'apprentissage prédictif et la génération. Ce n'est pas une échelle de puissance.",
+      "Dans un produit réel, ces familles coexistent souvent. Chaque brique a ses données, ses risques et sa relecture.",
+      "Demandez toujours quelle mécanique est à l'œuvre, plutôt que de vous arrêter au mot « IA »."
+    ],
+    "next": "Le module 1.4 entre dans l'IA générative : ce qu'elle fait, et ce qu'elle ne garantit pas."
+  },
+  "narration": {
+    "theme": "Typologie claire, portée par des exemples concrets plutôt que par des étiquettes abstraites.",
+    "audioSrc": null
+  }
+}

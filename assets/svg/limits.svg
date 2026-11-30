@@ -1,1 +1,18 @@
-$file:/workspace/formation-ia/assets/svg/limits.svg
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-label="Principales limites des outils d'IA générative">
+  <rect width="800" height="420" fill="#f7f3ea"/>
+  
+  <text x="40" y="48" fill="#0f5c56" font-size="20" font-weight="700" font-family="Segoe UI, sans-serif">Limites utiles à garder en tête</text>
+  <g font-family="Segoe UI, sans-serif">
+    <rect x="40" y="90" width="340" height="70" rx="12" fill="#fffdf8" stroke="#cfc4b2"/>
+    <text x="60" y="132" font-size="15" fill="#1c1917">Actualité souvent partielle ou figée</text>
+    <rect x="420" y="90" width="340" height="70" rx="12" fill="#fffdf8" stroke="#cfc4b2"/>
+    <text x="440" y="132" font-size="15" fill="#1c1917">Pas de garantie d’exactitude</text>
+    <rect x="40" y="180" width="340" height="70" rx="12" fill="#fffdf8" stroke="#cfc4b2"/>
+    <text x="60" y="222" font-size="15" fill="#1c1917">Réponses variables d’un essai à l’autre</text>
+    <rect x="420" y="180" width="340" height="70" rx="12" fill="#fffdf8" stroke="#cfc4b2"/>
+    <text x="440" y="222" font-size="15" fill="#1c1917">Confidentialité selon l’outil choisi</text>
+    <rect x="40" y="270" width="720" height="70" rx="12" fill="#d7efe9" stroke="#0f5c56"/>
+    <text x="60" y="312" font-size="15" fill="#0f5c56">Comparer les outils à partir de vos tâches, pas d’un classement marketing seul.</text>
+  </g>
+
+</svg>

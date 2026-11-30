@@ -1,1 +1,91 @@
-$file:/workspace/formation-ia/content/modules/n2-m2-deep-learning.json
+{
+  "id": "n2-m2-deep-learning",
+  "levelId": "n2",
+  "number": "2.2",
+  "title": "Deep learning vs IA classique",
+  "durationMinutes": 25,
+  "status": "coming-soon",
+  "prerequisites": [
+    {
+      "id": "n2-m1-machine-learning",
+      "label": "Module 2.1",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Situer le deep learning comme une famille de l'apprentissage automatique, fondée sur des réseaux de neurones",
+    "Comparer apports et contreparties : besoin en données, opacité, coût de calcul, performance sur le non structuré",
+    "Choisir, en première approche, quand une méthode plus simple peut suffire"
+  ],
+  "plan": [
+    "Approches classiques : règles, statistiques, modèles peu profonds",
+    "Ce que change un réseau profond",
+    "Forces : images, langue, signaux complexes",
+    "Contreparties : données, explicabilité, ressources",
+    "Comment trancher en pratique"
+  ],
+  "hook": {
+    "title": "Deep learning vs IA classique",
+    "blocks": [],
+    "video": {
+      "src": null,
+      "script": "Une tâche simple réglable par une règle métier, et une tâche perceptive comme la lecture d'un document scanné, environ 60 secondes.",
+      "animation": null,
+      "title": "Vidéo à venir"
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Approches classiques : règles, statistiques, modèles peu profonds",
+      "blocks": []
+    },
+    {
+      "id": "s2",
+      "title": "Ce que change un réseau profond",
+      "blocks": []
+    },
+    {
+      "id": "s3",
+      "title": "Forces : images, langue, signaux complexes",
+      "blocks": []
+    },
+    {
+      "id": "s4",
+      "title": "Contreparties : données, explicabilité, ressources",
+      "blocks": []
+    },
+    {
+      "id": "s5",
+      "title": "Comment trancher en pratique",
+      "blocks": []
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "mcq",
+      "title": "Pour chaque problème, plutôt règle, modèle classique ou deep learning ?"
+    },
+    {
+      "id": "ex2",
+      "type": "case",
+      "title": "Un scoring de crédit, entre performance et explicabilité"
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "title": "Relier un inconvénient à un risque projet"
+    }
+  ],
+  "quiz": [],
+  "recap": {
+    "points": [],
+    "next": ""
+  },
+  "narration": {
+    "theme": "Comparaison équilibrée, pour éviter le réflexe de tout traiter en deep learning.",
+    "audioSrc": null
+  }
+}

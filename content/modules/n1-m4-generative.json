@@ -1,1 +1,325 @@
-$file:/workspace/formation-ia/content/modules/n1-m4-generative.json
+{
+  "id": "n1-m4-generative",
+  "levelId": "n1",
+  "number": "1.4",
+  "title": "L'IA générative",
+  "durationMinutes": 25,
+  "status": "published",
+  "prerequisites": [
+    {
+      "id": "n1-m3-types",
+      "label": "Module 1.3",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Expliquer ce qu'est un modèle génératif et ce qu'il produit : texte, image, code, audio",
+    "Décrire le principe de la prédiction du prochain élément, sans entrer dans les mathématiques",
+    "Citer les forces (vitesse, reformulation, exploration) et les limites structurelles"
+  ],
+  "hook": {
+    "title": "Une phrase qui se construit, pas une page que l'on va chercher",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Lorsque vous posez une question à un assistant, la réponse n'est généralement pas un document rangé dans un tiroir, que le système se contenterait de vous apporter. Le modèle construit une suite d'éléments, l'un après l'autre, en choisissant à chaque pas ce qui lui paraît le plus probable, compte tenu de ce qui précède et de son entraînement."
+      },
+      {
+        "type": "p",
+        "text": "Cette idée, simple en apparence, explique à la fois la fluidité des réponses et une partie de leurs erreurs."
+      }
+    ],
+    "video": {
+      "src": null,
+      "animation": "sentence-build",
+      "title": "Une phrase qui se construit mot après mot",
+      "script": "Animation d'une phrase qui se construit mot après mot, pour rendre visible la prédiction, environ 60 à 75 secondes."
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Générer, ce n'est pas rechercher dans une base de connaissances",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Un moteur de recherche parcourt un index de pages et vous propose des sources à ouvrir. Un modèle génératif produit une nouvelle séquence. Il a été entraîné sur de très grands corpus, mais il ne vous « montre » pas, par défaut, la page d'où il tire une affirmation. Certains produits ajoutent une recherche ou des citations : c'est un assemblage, pas le fonctionnement nu du modèle."
+        },
+        {
+          "type": "p",
+          "text": "Cette différence a une conséquence pratique. Vous pouvez obtenir une réponse là où aucune source unique n'existait sous cette forme : un plan, une reformulation, un exemple. Vous pouvez aussi obtenir une affirmation qui a l'allure d'une source, sans qu'elle en soit une."
+        },
+        {
+          "type": "figure",
+          "src": "assets/svg/generative-vs-search.svg",
+          "alt": "Comparaison entre un moteur de recherche et un modèle génératif.",
+          "caption": "Les deux outils sont utiles. Ils ne rendent pas le même service, et leurs erreurs n'ont pas la même forme."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Le principe : poursuivre une séquence de façon probable",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "De façon schématique, un modèle de langage découpe le texte en tokens, puis apprend à prédire le token suivant. Lors de l'usage, il répète cette opération : il écrit, relit ce qu'il vient d'écrire, et continue. On peut influencer cette poursuite par le prompt, par le contexte, et parfois par des réglages comme la « température » (plus elle est élevée, plus les choix sont variés, donc potentiellement plus surprenants, et pas nécessairement plus justes)."
+        },
+        {
+          "type": "p",
+          "text": "Vous n'avez pas besoin des équations. Vous devez retenir que le modèle optimise une plausibilité, pas une vérité. Un style confiant est un effet de l'entraînement sur des textes fluides, pas un signal de preuve."
+        },
+        {
+          "type": "figure",
+          "src": "assets/svg/prompt-flow.svg",
+          "alt": "Schéma allant du prompt au modèle puis à la sortie.",
+          "caption": "Le chemin est court à décrire, et facile à surestimer : la sortie n'est pas une garantie."
+        },
+        {
+          "type": "callout",
+          "text": "Dire qu'un modèle « prédit le mot suivant » est une simplification utile. Les systèmes actuels sont plus élaborés (instructions, outils, parfois recherche). La base reste une génération probabiliste."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Modalités : texte, image, son, code",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La génération ne se limite pas au texte. Des modèles produisent des images à partir d'une description, des extraits sonores, des vidéos courtes, du code informatique. Le principe général se ressemble : partir d'une consigne, produire une sortie nouvelle, selon des régularités apprises."
+        },
+        {
+          "type": "p",
+          "text": "Les qualités et les défauts changent avec la modalité. Un texte peut inventer une référence. Une image peut déformer un visage, un logo ou un texte écrit dans l'illustration. Un morceau de code peut « avoir l'air juste » et échouer aux tests, ou introduire une mauvaise pratique. Dans tous les cas, la relecture adaptée au média est nécessaire."
+        },
+        {
+          "type": "p",
+          "text": "Des systèmes dits multimodaux acceptent plusieurs types d'entrées (texte et image, par exemple). Ils restent sujets à des erreurs de lecture d'un tableau ou d'un graphique. Le niveau 2 y reviendra."
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Ce que l'IA générative fait bien, et ce qu'elle ne garantit pas",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Elle est souvent utile pour démarrer, structurer, reformuler, explorer des options, passer d'un jargon à un autre, produire une première version que vous retravaillerez. Sur ces terrains, le gain de temps peut être réel, à condition de compter aussi le temps de relecture."
+        },
+        {
+          "type": "p",
+          "text": "Elle ne garantit pas l'exactitude des faits, la fraîcheur de l'information, la conformité au droit, ni le respect d'une procédure interne. Elle n'a pas, par elle-même, accès à vos dossiers confidentiels, sauf si vous les lui fournissez ou si un système les lui branche — avec les questions de sécurité que cela pose."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Forces typiques : vitesse, variation, aide à la rédaction, amorces de plan, explication d'un texte déjà fourni.",
+            "Limites typiques : inventions plausibles, faiblesse sur les chiffres précis, actualité partielle, variabilité, dépendance au prompt.",
+            "Ce n'est pas un juge, un notaire, un médecin, ni un archiviste de votre entreprise."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Le module 1.6 détaillera les familles d'outils et leurs limites. Le module 1.7 se concentrera sur les hallucinations, qui découlent directement de ce mode de génération."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "title": "Une réponse fluide, un fait douteux",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Vous demandez : « Quelle est la date exacte de notre accord d'intéressement ? » Un modèle sans accès à vos documents peut inventer une date, ou généraliser à partir d'usages courants. Le style sera peut-être impeccable. La seule méthode sûre est de lire l'accord, ou de brancher l'outil sur une source interne vérifiée, puis de contrôler la citation."
+        }
+      ]
+    },
+    {
+      "title": "Là où la génération aide vraiment",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Vous avez déjà les trois points d'un message difficile à un client. Demander une reformulation plus claire, dans un ton professionnel, est un bon usage : vous apportez la matière, vous relisez, vous assumez l'envoi. L'outil n'est plus chargé d'inventer les faits."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "mcq",
+      "title": "Génératif ou prédictif ?",
+      "lead": "Parmi ces usages, lequel est typiquement génératif ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Estimer le nombre de commandes de la semaine prochaine."
+        },
+        {
+          "id": "b",
+          "text": "Produire trois versions d'un paragraphe d'accueil pour un site interne."
+        },
+        {
+          "id": "c",
+          "text": "Décider, par une règle, si un dossier est complet."
+        }
+      ],
+      "correct": "b",
+      "explain": "Produire des versions d'un texte est une génération. L'estimation est une prédiction. La complétude d'un dossier est typiquement une règle."
+    },
+    {
+      "id": "ex2",
+      "type": "cloze",
+      "title": "Expliquer l'IA générative à un collègue",
+      "lead": "Complétez cette explication courte.",
+      "text": "Un modèle génératif ne va pas chercher une page déjà prête : il {{a}} une séquence, souvent {{b}} après token, selon ce qui est {{c}}. Une réponse fluide n'est donc pas une {{d}} d'exactitude.",
+      "blanks": {
+        "a": {
+          "accepted": [
+            "construit",
+            "produit",
+            "génère",
+            "genere",
+            "poursuit"
+          ]
+        },
+        "b": {
+          "accepted": [
+            "token",
+            "un token",
+            "élément",
+            "element",
+            "mot"
+          ]
+        },
+        "c": {
+          "accepted": [
+            "probable",
+            "plausible",
+            "vraisemblable"
+          ]
+        },
+        "d": {
+          "accepted": [
+            "garantie",
+            "preuve",
+            "certitude"
+          ]
+        }
+      },
+      "explain": "Cette phrase résume le message du module : génération probabiliste, pas garantie."
+    },
+    {
+      "id": "ex3",
+      "type": "case",
+      "title": "Commenter une réponse trop sûre d'elle",
+      "scenario": "Un assistant répond : « D'après le décret du 12 mars 2018, votre entreprise doit impérativement… » Personne dans l'équipe ne connaît ce décret. Le ton est assuré, la phrase est bien écrite.",
+      "question": "Quel est le bon réflexe ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Reprendre le texte tel quel, le ton confiant étant un signe de fiabilité."
+        },
+        {
+          "id": "b",
+          "text": "Vérifier l'existence et le contenu du décret dans une source officielle, ou écarter l'affirmation tant qu'elle n'est pas sourcée."
+        },
+        {
+          "id": "c",
+          "text": "Demander au modèle de jurer qu'il est certain, et s'arrêter là si la réponse est oui."
+        }
+      ],
+      "correct": "b",
+      "explain": "Le ton n'est pas une preuve. Sur un point de droit ou de fait précis, seule une source vérifiable compte. Relancer le modèle sur sa « certitude » ne remplace pas cette vérification."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "Un modèle génératif fonctionne exactement comme un moteur de recherche : il renvoie une page existante.",
+      "correct": false,
+      "explain": "Il produit une nouvelle séquence. Certains produits y ajoutent une recherche, mais ce n'est pas le principe de base."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "title": "Que prédit typiquement un modèle de langage, de façon schématique ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Le prochain token, de façon probable, compte tenu du contexte."
+        },
+        {
+          "id": "b",
+          "text": "La décision d'un tribunal, avec force exécutoire."
+        },
+        {
+          "id": "c",
+          "text": "Le cours exact d'une action en bourse à un an."
+        }
+      ],
+      "correct": "a",
+      "explain": "La prédiction du prochain élément est le schéma utile. Les deux autres affirmations prêtent au modèle une autorité ou une précision qu'il n'a pas."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "title": "Parmi ces qualités, laquelle est une force typique de l'IA générative ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "La garantie d'exactitude juridique."
+        },
+        {
+          "id": "b",
+          "text": "L'aide à la reformulation et à la mise en forme d'un brouillon."
+        },
+        {
+          "id": "c",
+          "text": "L'accès automatique et sûr à tous les dossiers internes."
+        }
+      ],
+      "correct": "b",
+      "explain": "La reformulation est un usage solide, à condition de relire. L'exactitude juridique et l'accès interne ne sont pas des propriétés par défaut."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "title": "Pourquoi une réponse peut-elle être fluide et cependant fausse ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Parce que le modèle poursuit une séquence probable, et que le style confiant fait partie des régularités apprises."
+        },
+        {
+          "id": "b",
+          "text": "Parce que les modèles sont programmés pour mentir lorsqu'ils ne savent pas."
+        },
+        {
+          "id": "c",
+          "text": "Parce que la fluidité n'existe que si le fait est vrai."
+        }
+      ],
+      "correct": "a",
+      "explain": "La plausibilité n'est pas la vérité. Il n'est pas besoin de supposer une intention de mentir pour expliquer une invention."
+    }
+  ],
+  "recap": {
+    "points": [
+      "Générer, c'est produire une séquence nouvelle, pas simplement retrouver une page.",
+      "Le principe utile à retenir est la prédiction du prochain élément, selon une plausibilité, non selon une garantie de vérité.",
+      "Texte, image, son et code relèvent de cette famille, avec des erreurs spécifiques à chaque média.",
+      "Servez-vous de l'outil pour démarrer et reformuler, et gardez la relecture là où les faits, le droit ou l'image de l'organisation sont en jeu."
+    ],
+    "next": "Le module 1.5 ancre ces idées dans le quotidien de bureau : assistants, Copilot, usages par métier."
+  },
+  "narration": {
+    "theme": "Démystifier la boîte magique, tout en restant accessible.",
+    "audioSrc": null
+  }
+}

@@ -1,1 +1,90 @@
-$file:/workspace/formation-ia/content/modules/n4-m11-metier-developpeur.json
+{
+  "id": "n4-m11-metier-developpeur",
+  "levelId": "n4",
+  "number": "4.11",
+  "title": "IA et métier de développeur : impacts et nouvelles pratiques",
+  "durationMinutes": 25,
+  "status": "coming-soon",
+  "prerequisites": [
+    {
+      "id": "n3-m8-vibe-coding",
+      "label": "Module 3.8",
+      "required": false
+    },
+    {
+      "id": "n4-m10-conduite-changement",
+      "label": "Module 4.10",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Décrire ce que l'IA change dans le travail de développement : écriture, revue, tests, documentation, conception",
+    "Distinguer compétences qui restent centrales et compétences qui se déplacent",
+    "Proposer des pratiques d'équipe : standards d'usage, revue, formation, évaluation des livrables"
+  ],
+  "plan": [
+    "Un métier déjà transformé, à des degrés inégaux",
+    "Ce qui s'accélère, ce qui ne se délègue pas",
+    "Compétences : spécifier, relire, tester, architecturer, assumer",
+    "Faire évoluer l'équipe sans dévaloriser l'expérience"
+  ],
+  "hook": {
+    "title": "IA et métier de développeur : impacts et nouvelles pratiques",
+    "blocks": [],
+    "video": {
+      "src": null,
+      "script": "Un binôme junior et senior avec assistant de code, et le rôle de la revue, environ 60 à 75 secondes.",
+      "animation": null,
+      "title": "Vidéo à venir"
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Un métier déjà transformé, à des degrés inégaux",
+      "blocks": []
+    },
+    {
+      "id": "s2",
+      "title": "Ce qui s'accélère, ce qui ne se délègue pas",
+      "blocks": []
+    },
+    {
+      "id": "s3",
+      "title": "Compétences : spécifier, relire, tester, architecturer, assumer",
+      "blocks": []
+    },
+    {
+      "id": "s4",
+      "title": "Faire évoluer l'équipe sans dévaloriser l'expérience",
+      "blocks": []
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "case",
+      "title": "Une équipe qui mesure la productivité au seul volume de code généré"
+    },
+    {
+      "id": "ex2",
+      "type": "mcq",
+      "title": "Quelles compétences deviennent plus critiques, lesquelles moins exclusives ?"
+    },
+    {
+      "id": "ex3",
+      "type": "cloze",
+      "title": "Charte courte d'usage de l'IA dans une équipe de développement"
+    }
+  ],
+  "quiz": [],
+  "recap": {
+    "points": [],
+    "next": ""
+  },
+  "narration": {
+    "theme": "Parallèle assumé avec le module 4.10, au ton d'un échange entre pairs professionnels.",
+    "audioSrc": null
+  }
+}

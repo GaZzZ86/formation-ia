@@ -1,1 +1,360 @@
-$file:/workspace/formation-ia/content/modules/n1-m2-termes.json
+{
+  "id": "n1-m2-termes",
+  "levelId": "n1",
+  "number": "1.2",
+  "title": "Les différents termes utilisés dans l'IA",
+  "durationMinutes": 20,
+  "status": "published",
+  "prerequisites": [
+    {
+      "id": "n1-m1-generalites",
+      "label": "Module 1.1 recommandé",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Définir les termes courants : modèle, algorithme, donnée d'entraînement, inférence, token, prompt",
+    "Éviter les confusions de langage en réunion ou dans un cahier des charges",
+    "Construire un lexique personnel, réutilisable dans la suite du parcours"
+  ],
+  "hook": {
+    "title": "Un malentendu commence souvent par un mot mal partagé",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Dans une réunion, quelqu'un dit : « On va entraîner le modèle sur notre intranet. » Une autre personne entend : « On va lui donner nos documents à lire pendant la conversation. » Une troisième pense à un projet de plusieurs mois, avec des data scientists. Les trois parlent d'IA, et ne parlent pas de la même chose."
+      },
+      {
+        "type": "p",
+        "text": "Ce module pose un lexique sobre. Il ne vise pas l'exhaustivité d'un dictionnaire technique. Il vise la clarté en situation professionnelle."
+      }
+    ],
+    "video": {
+      "src": null,
+      "animation": "lexicon-six",
+      "title": "Six termes essentiels",
+      "script": "Six termes essentiels expliqués en une phrase chacun, environ 45 secondes : modèle, donnée, inférence, token, prompt, hallucination."
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Pourquoi le vocabulaire compte",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Un cahier des charges flou (« mettre de l'IA dans l'outil ») produit des projets flous. Un mot précis permet de poser les bonnes questions de délai, de coût, de donnée et de risque. Il permet aussi de détecter une promesse trop vaste."
+        },
+        {
+          "type": "p",
+          "text": "Vous n'avez pas à parler comme un chercheur. Vous avez intérêt à savoir si vous parlez d'un outil déjà entraîné, que l'on interroge, ou d'un entraînement à mener sur vos données. Cette seule distinction évite des semaines de malentendu."
+        },
+        {
+          "type": "callout",
+          "text": "Les prérequis de ce parcours sont des recommandations. Si un terme vous échappe plus tard, revenez à ce lexique plutôt que de faire semblant de le maîtriser."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Les mots de la donnée et du modèle",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Un algorithme est une procédure de calcul : une suite d'opérations définie pour résoudre un type de problème. Une recette de cuisine en est une analogie imparfaite, mais utile : l'ordre des étapes compte."
+        },
+        {
+          "type": "p",
+          "text": "Un modèle, dans l'apprentissage automatique, est le résultat d'un entraînement : un ensemble de paramètres ajustés pour réaliser une tâche (prédire, classer, générer). On « utilise un modèle » comme on utilise une fonction déjà réglée. Ce n'est pas synonyme d'algorithme, même si les deux mots circulent parfois l'un pour l'autre."
+        },
+        {
+          "type": "p",
+          "text": "Les données d'entraînement sont les exemples à partir desquels on ajuste le modèle. Leur qualité conditionne la qualité du résultat. Les données d'inférence, elles, sont celles que l'on présente au modèle déjà entraîné, au moment de s'en servir."
+        },
+        {
+          "type": "p",
+          "text": "L'entraînement (ou apprentissage) est la phase où l'on ajuste le modèle. L'inférence est la phase où l'on s'en sert pour obtenir une prédiction ou une génération. En usage quotidien d'un assistant, vous faites presque toujours de l'inférence : le modèle a déjà été entraîné, ailleurs, par un fournisseur ou une équipe interne."
+        },
+        {
+          "type": "figure",
+          "src": "assets/svg/lexicon.svg",
+          "alt": "Carte de termes voisins : modèle, algorithme, inférence, entraînement.",
+          "caption": "Des mots proches, des rôles différents. Les confondre rend les projets illisibles."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Les mots de l'usage : prompt, contexte, token, hallucination, agent",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Un prompt est la consigne que vous donnez à un modèle génératif : question, texte à transformer, règles à suivre, exemples. Un bon prompt ressemble à un cahier des charges court, pas à un mot-clé de moteur de recherche."
+        },
+        {
+          "type": "p",
+          "text": "Le contexte est l'ensemble de ce que le modèle « voit » au moment de répondre : le prompt, l'historique de conversation, parfois des documents collés ou récupérés. Cette fenêtre n'est pas infinie. Lorsque l'on dépasse la capacité du modèle, une partie du texte n'est plus prise en compte. Le niveau 2 reviendra sur la fenêtre de contexte."
+        },
+        {
+          "type": "p",
+          "text": "Un token est une unité de découpage du texte utilisée par le modèle, plus petite ou plus grande qu'un mot selon les langues et les outils. On facture souvent les usages d'API en tokens d'entrée et de sortie. Vous n'avez pas besoin de les compter à la main au quotidien, mais vous devez savoir que « plus de texte » veut souvent dire « plus de coût et plus de contexte consommé »."
+        },
+        {
+          "type": "p",
+          "text": "Une hallucination, dans ce vocabulaire devenu courant, est un contenu fluide, plausible, mais inexact ou inventé : une référence, un fait, un chiffre, une citation. Le module 1.7 y est entièrement consacré."
+        },
+        {
+          "type": "p",
+          "text": "Un agent, dans le langage récent des outils, n'est pas seulement un chat. C'est un système qui peut enchaîner des actions (chercher, appeler un outil, proposer un e-mail) en vue d'un objectif. Le mot est parfois employé trop largement. Le niveau 3 précisera la distinction."
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Faux amis et approximations fréquentes",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "« Le modèle sait » : un modèle ne sait pas au sens humain. Il produit une sortie probable, éventuellement ancrée dans des documents qu'on lui fournit."
+        },
+        {
+          "type": "p",
+          "text": "« On va l'entraîner » alors que l'on prévoit seulement de lui coller un PDF dans le chat, ou de mettre en place une recherche documentaire (RAG). Ce n'est pas un entraînement. C'est une utilisation, éventuellement enrichie de documents."
+        },
+        {
+          "type": "p",
+          "text": "« C'est open source, donc sans risque et gratuit. » Une licence ouverte, des poids téléchargeables et un usage sans coût complet d'hébergement sont trois sujets distincts. Le module 3.4 y reviendra."
+        },
+        {
+          "type": "p",
+          "text": "« Paramètres » peut désigner, selon les interlocuteurs, les réglages d'une interface (température, longueur) ou les millions ou milliards de coefficients internes du modèle. En cas de doute, faites préciser."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Si quelqu'un dit « entraîner », demandez : ajuster le modèle sur nos données, ou simplement lui fournir des documents au moment de la question ?",
+            "Si quelqu'un dit « le modèle a dit que c'était vrai », demandez : quelle source, quelle relecture ?",
+            "Si quelqu'un dit « une IA », demandez : génération, prédiction, règles, ou un mélange ?"
+          ]
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "title": "Compte-rendu de réunion, avant et après un lexique partagé",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Version floue : « Il faut de l'IA sur les contrats, on entraînera ChatGPT avec le dossier partagé. »"
+        },
+        {
+          "type": "p",
+          "text": "Version plus claire : « Nous voulons un assistant qui, en inférence, s'appuie sur nos contrats indexés (recherche documentaire), sans entraînement d'un nouveau modèle. Les réponses devront citer le paragraphe source et être relues avant envoi. »"
+        },
+        {
+          "type": "p",
+          "text": "La seconde phrase permet à un juriste, un DSI et un chef de projet de travailler. La première ouvre trois interprétations incompatibles."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "cloze",
+      "title": "Compléter un compte-rendu",
+      "lead": "Complétez les trous avec le terme le plus juste (un mot ou une expression courte).",
+      "text": "Nous n'allons pas {{a}} un nouveau modèle sur nos données. Nous ferons de l'{{b}} : un modèle déjà disponible recevra un {{c}} et, si besoin, des extraits de nos documents dans son {{d}}.",
+      "blanks": {
+        "a": {
+          "accepted": [
+            "entraîner",
+            "entrainer",
+            "fine-tuner",
+            "finetuner"
+          ]
+        },
+        "b": {
+          "accepted": [
+            "inférence",
+            "inference"
+          ]
+        },
+        "c": {
+          "accepted": [
+            "prompt",
+            "consigne",
+            "prompt (consigne)"
+          ]
+        },
+        "d": {
+          "accepted": [
+            "contexte",
+            "fenêtre de contexte",
+            "fenetre de contexte"
+          ]
+        }
+      },
+      "explain": "Fournir des documents au moment de la question n'est pas un entraînement. C'est une inférence, avec un prompt et un contexte."
+    },
+    {
+      "id": "ex2",
+      "type": "mcq",
+      "title": "Quelle définition est la plus juste ?",
+      "lead": "Que désigne surtout un modèle, en apprentissage automatique ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Une procédure générale, écrite une fois pour toutes, comme une recette qui ne s'ajuste pas aux exemples."
+        },
+        {
+          "id": "b",
+          "text": "Un ensemble de paramètres ajustés à partir d'exemples, que l'on utilise ensuite pour prédire ou générer."
+        },
+        {
+          "id": "c",
+          "text": "Un fichier de l'intranet, que l'on appelle « le modèle » par convention."
+        }
+      ],
+      "correct": "b",
+      "explain": "L'algorithme est la procédure. Le modèle est typiquement le résultat d'un ajustement sur des données, ensuite utilisé en inférence."
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "title": "Relier chaque terme à un exemple",
+      "instruction": "Associez le terme à la situation qui l'illustre le mieux.",
+      "left": [
+        {
+          "id": "prompt",
+          "text": "Prompt"
+        },
+        {
+          "id": "token",
+          "text": "Token"
+        },
+        {
+          "id": "hallu",
+          "text": "Hallucination"
+        },
+        {
+          "id": "infer",
+          "text": "Inférence"
+        }
+      ],
+      "right": [
+        {
+          "id": "r1",
+          "text": "Vous envoyez une consigne détaillée à un assistant."
+        },
+        {
+          "id": "r2",
+          "text": "L'outil facture le volume de texte traité."
+        },
+        {
+          "id": "r3",
+          "text": "La réponse cite une circulaire qui n'existe pas."
+        },
+        {
+          "id": "r4",
+          "text": "Vous utilisez un modèle déjà entraîné pour obtenir une sortie."
+        }
+      ],
+      "pairs": {
+        "prompt": "r1",
+        "token": "r2",
+        "hallu": "r3",
+        "infer": "r4"
+      },
+      "explain": "Ces quatre situations correspondent aux usages les plus fréquents du vocabulaire en réunion."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "Coller un PDF dans un chat équivaut toujours à entraîner le modèle sur ce document.",
+      "correct": false,
+      "explain": "Dans le cas usuel, le document entre dans le contexte d'une inférence. L'entraînement, lui, ajuste les paramètres du modèle, ce qui est un autre projet."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "title": "Qu'est-ce qu'un prompt ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "La facture mensuelle d'un outil d'IA."
+        },
+        {
+          "id": "b",
+          "text": "La consigne, plus ou moins riche, donnée à un modèle génératif."
+        },
+        {
+          "id": "c",
+          "text": "Le nom interne des paramètres du modèle."
+        }
+      ],
+      "correct": "b",
+      "explain": "Le prompt est la consigne. Elle peut inclure un rôle, un format, des exemples et des contraintes."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "title": "Que désigne l'inférence ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "La phase où l'on ajuste le modèle sur des exemples."
+        },
+        {
+          "id": "b",
+          "text": "La phase où l'on se sert d'un modèle déjà entraîné pour obtenir une prédiction ou une génération."
+        },
+        {
+          "id": "c",
+          "text": "La vérification juridique d'une sortie."
+        }
+      ],
+      "correct": "b",
+      "explain": "L'entraînement ajuste. L'inférence utilise. La relecture juridique est un contrôle humain, pas une phase du modèle."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "title": "Pourquoi parler de tokens en entreprise ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Parce que le coût et la taille du contexte dépendent souvent du volume de texte ainsi découpé."
+        },
+        {
+          "id": "b",
+          "text": "Parce que chaque token est une source bibliographique vérifiée."
+        },
+        {
+          "id": "c",
+          "text": "Parce que le token est le nom du serveur qui héberge le modèle."
+        }
+      ],
+      "correct": "a",
+      "explain": "Le token est une unité de texte pour le modèle et, souvent, pour la facturation. Ce n'est ni une source, ni un serveur."
+    }
+  ],
+  "recap": {
+    "points": [
+      "Algorithme et modèle ne sont pas interchangeables : l'un est une procédure, l'autre est souvent le résultat d'un apprentissage.",
+      "Entraînement et inférence désignent deux phases distinctes. Fournir un document dans le chat n'est pas, en soi, un entraînement.",
+      "Prompt, contexte et token décrivent l'usage quotidien d'un modèle génératif. Hallucination et agent sont des mots à manier précisément.",
+      "En réunion, faire préciser un terme vague est un geste professionnel, pas une pédanterie."
+    ],
+    "next": "Le module 1.3 distingue les grandes familles d'IA, pour ne plus tout ranger sous une seule étiquette."
+  },
+  "narration": {
+    "theme": "Un lexique commenté, comme un guide de conversation en entreprise.",
+    "audioSrc": null
+  }
+}

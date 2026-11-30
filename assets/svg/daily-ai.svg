@@ -1,1 +1,25 @@
-$file:/workspace/formation-ia/assets/svg/daily-ai.svg
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-label="Usages typiques d'un assistant dans la bureautique">
+  <rect width="800" height="420" fill="#f7f3ea"/>
+  
+  <text x="40" y="48" fill="#0f5c56" font-size="20" font-weight="700" font-family="Segoe UI, sans-serif">L’IA dans une journée de bureau typique</text>
+  <g font-family="Segoe UI, sans-serif" text-anchor="middle">
+    <rect x="40" y="120" width="160" height="140" rx="16" fill="#fffdf8" stroke="#cfc4b2"/>
+    <text x="120" y="170" font-size="14" font-weight="700" fill="#0f5c56">Messagerie</text>
+    <text x="120" y="200" font-size="13" fill="#1c1917">Brouillon, résumé,</text>
+    <text x="120" y="220" font-size="13" fill="#1c1917">ton d’un message</text>
+    <rect x="227" y="120" width="160" height="140" rx="16" fill="#fffdf8" stroke="#cfc4b2"/>
+    <text x="307" y="170" font-size="14" font-weight="700" fill="#0f5c56">Documents</text>
+    <text x="307" y="200" font-size="13" fill="#1c1917">Plan, reformulation,</text>
+    <text x="307" y="220" font-size="13" fill="#1c1917">correction</text>
+    <rect x="413" y="120" width="160" height="140" rx="16" fill="#fffdf8" stroke="#cfc4b2"/>
+    <text x="493" y="170" font-size="14" font-weight="700" fill="#0f5c56">Tableur</text>
+    <text x="493" y="200" font-size="13" fill="#1c1917">Formule proposée,</text>
+    <text x="493" y="220" font-size="13" fill="#1c1917">explication</text>
+    <rect x="600" y="120" width="160" height="140" rx="16" fill="#fffdf8" stroke="#cfc4b2"/>
+    <text x="680" y="170" font-size="14" font-weight="700" fill="#0f5c56">Réunion</text>
+    <text x="680" y="200" font-size="13" fill="#1c1917">Compte-rendu,</text>
+    <text x="680" y="220" font-size="13" fill="#1c1917">à vérifier</text>
+  </g>
+  <text x="40" y="360" fill="#57534e" font-size="14" font-family="Segoe UI, sans-serif">L’assistant accélère un brouillon. La responsabilité de la version envoyée reste humaine.</text>
+
+</svg>

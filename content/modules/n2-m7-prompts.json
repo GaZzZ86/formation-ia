@@ -1,1 +1,96 @@
-$file:/workspace/formation-ia/content/modules/n2-m7-prompts.json
+{
+  "id": "n2-m7-prompts",
+  "levelId": "n2",
+  "number": "2.7",
+  "title": "Création et optimisation des prompts",
+  "durationMinutes": 30,
+  "status": "coming-soon",
+  "prerequisites": [
+    {
+      "id": "n2-m4-llm",
+      "label": "Module 2.4",
+      "required": false
+    },
+    {
+      "id": "n1-m7-hallucinations",
+      "label": "Module 1.7 recommandé",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Appliquer une méthode de prompt : rôle, contexte, tâche, contraintes, format de sortie",
+    "Améliorer un prompt faible par itérations ciblées",
+    "Connaître les limites du prompt seul : données absentes, calculs, garanties"
+  ],
+  "plan": [
+    "Un prompt est un cahier des charges court",
+    "Les ingrédients d'un bon prompt",
+    "Techniques utiles : exemples, découpage, format imposé",
+    "Itérer et évaluer, plutôt que chercher la formule magique",
+    "Quand le prompt ne suffit plus, avec un lien vers le module 3.2"
+  ],
+  "hook": {
+    "title": "Création et optimisation des prompts",
+    "blocks": [],
+    "video": {
+      "src": null,
+      "script": "Transformation d'un prompt d'une ligne en une consigne utilisable en entreprise, environ 75 secondes.",
+      "animation": null,
+      "title": "Vidéo à venir"
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Un prompt est un cahier des charges court",
+      "blocks": []
+    },
+    {
+      "id": "s2",
+      "title": "Les ingrédients d'un bon prompt",
+      "blocks": []
+    },
+    {
+      "id": "s3",
+      "title": "Techniques utiles : exemples, découpage, format imposé",
+      "blocks": []
+    },
+    {
+      "id": "s4",
+      "title": "Itérer et évaluer, plutôt que chercher la formule magique",
+      "blocks": []
+    },
+    {
+      "id": "s5",
+      "title": "Quand le prompt ne suffit plus, avec un lien vers le module 3.2",
+      "blocks": []
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "prompt",
+      "title": "Améliorer une consigne vague, avec deux versions commentées prévues à l'avance"
+    },
+    {
+      "id": "ex2",
+      "type": "mcq",
+      "title": "Quel ingrédient manque dans ce prompt ?"
+    },
+    {
+      "id": "ex3",
+      "type": "cloze",
+      "title": "Compléter un canevas (rôle, public, format, interdits)"
+    }
+  ],
+  "quiz": [],
+  "recap": {
+    "points": [],
+    "next": ""
+  },
+  "narration": {
+    "theme": "Atelier pratique, avec de nombreux exemples, au vouvoiement professionnel.",
+    "audioSrc": null
+  }
+}

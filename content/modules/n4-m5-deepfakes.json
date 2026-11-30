@@ -1,1 +1,90 @@
-$file:/workspace/formation-ia/content/modules/n4-m5-deepfakes.json
+{
+  "id": "n4-m5-deepfakes",
+  "levelId": "n4",
+  "number": "4.5",
+  "title": "Deepfakes et désinformation",
+  "durationMinutes": 20,
+  "status": "coming-soon",
+  "prerequisites": [
+    {
+      "id": "n2-m8-images-videos",
+      "label": "Module 2.8",
+      "required": false
+    },
+    {
+      "id": "n1-m7-hallucinations",
+      "label": "Module 1.7 recommandé",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Définir un deepfake et d'autres contenus trompeurs générés : audio, vidéo, image, texte",
+    "Repérer des indices et, surtout, des réflexes de vérification : source, canal, contexte",
+    "Anticiper l'impact en entreprise : fraude au dirigeant, réputation, RH"
+  ],
+  "plan": [
+    "Ce qui est devenu plus facile à fabriquer",
+    "Fraude et désinformation : des cas typiques",
+    "Vérifier avant de relayer ou d'agir",
+    "Réflexe collectif : qui alerter, comment"
+  ],
+  "hook": {
+    "title": "Deepfakes et désinformation",
+    "blocks": [],
+    "video": {
+      "src": null,
+      "script": "Un message audio urgent demandant un virement, clairement annoncé comme un exemple fictif, et les questions à poser avant d'agir, environ 45 à 60 secondes.",
+      "animation": null,
+      "title": "Vidéo à venir"
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Ce qui est devenu plus facile à fabriquer",
+      "blocks": []
+    },
+    {
+      "id": "s2",
+      "title": "Fraude et désinformation : des cas typiques",
+      "blocks": []
+    },
+    {
+      "id": "s3",
+      "title": "Vérifier avant de relayer ou d'agir",
+      "blocks": []
+    },
+    {
+      "id": "s4",
+      "title": "Réflexe collectif : qui alerter, comment",
+      "blocks": []
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "mcq",
+      "title": "Quelles réactions sont appropriées face à une demande atypique par message vocal ?"
+    },
+    {
+      "id": "ex2",
+      "type": "case",
+      "title": "Une fausse vidéo d'un dirigeant circulant en interne"
+    },
+    {
+      "id": "ex3",
+      "type": "cloze",
+      "title": "Procédure courte à afficher dans une équipe finance ou accueil"
+    }
+  ],
+  "quiz": [],
+  "recap": {
+    "points": [],
+    "next": ""
+  },
+  "narration": {
+    "theme": "Concrète et préventive, sans images sensationnelles.",
+    "audioSrc": null
+  }
+}

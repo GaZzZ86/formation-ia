@@ -1,1 +1,96 @@
-$file:/workspace/formation-ia/content/modules/n2-m3-transformers.json
+{
+  "id": "n2-m3-transformers",
+  "levelId": "n2",
+  "number": "2.3",
+  "title": "Les transformers et la naissance de l'IAG",
+  "durationMinutes": 30,
+  "status": "coming-soon",
+  "prerequisites": [
+    {
+      "id": "n2-m2-deep-learning",
+      "label": "Module 2.2",
+      "required": false
+    },
+    {
+      "id": "n1-m4-generative",
+      "label": "Module 1.4",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Expliquer, sans mathématiques, l'idée de l'attention : pondérer les liens entre éléments d'une séquence",
+    "Situer l'article fondateur de 2017 et le rôle des transformers dans l'essor des grands modèles de langage",
+    "Relier cette architecture à ce que l'utilisateur voit : contexte, texte long, multimodalité naissante"
+  ],
+  "plan": [
+    "Le problème : traiter une séquence en tenant compte du contexte",
+    "L'idée d'attention, en intuition",
+    "2017 et l'architecture transformer",
+    "De cette architecture aux grands modèles génératifs",
+    "Ce qu'il est utile de retenir, et ce que l'on peut laisser aux spécialistes"
+  ],
+  "hook": {
+    "title": "Les transformers et la naissance de l'IAG",
+    "blocks": [],
+    "video": {
+      "src": null,
+      "script": "Animation d'une phrase où le modèle relie un pronom à son antécédent, environ 75 secondes.",
+      "animation": null,
+      "title": "Vidéo à venir"
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Le problème : traiter une séquence en tenant compte du contexte",
+      "blocks": []
+    },
+    {
+      "id": "s2",
+      "title": "L'idée d'attention, en intuition",
+      "blocks": []
+    },
+    {
+      "id": "s3",
+      "title": "2017 et l'architecture transformer",
+      "blocks": []
+    },
+    {
+      "id": "s4",
+      "title": "De cette architecture aux grands modèles génératifs",
+      "blocks": []
+    },
+    {
+      "id": "s5",
+      "title": "Ce qu'il est utile de retenir, et ce que l'on peut laisser aux spécialistes",
+      "blocks": []
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "cloze",
+      "title": "Retracer le fil de 2017 aux assistants grand public"
+    },
+    {
+      "id": "ex2",
+      "type": "mcq",
+      "title": "Ce que l'attention permet, et ce qu'elle ne garantit pas"
+    },
+    {
+      "id": "ex3",
+      "type": "order",
+      "title": "Ordonner les jalons (architecture, grands modèles, interface conversationnelle)"
+    }
+  ],
+  "quiz": [],
+  "recap": {
+    "points": [],
+    "next": ""
+  },
+  "narration": {
+    "theme": "L'intuition d'abord, les dates ensuite, sans promettre une compréhension d'ingénieur.",
+    "audioSrc": null
+  }
+}

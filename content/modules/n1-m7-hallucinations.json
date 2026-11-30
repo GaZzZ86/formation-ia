@@ -1,1 +1,332 @@
-$file:/workspace/formation-ia/content/modules/n1-m7-hallucinations.json
+{
+  "id": "n1-m7-hallucinations",
+  "levelId": "n1",
+  "number": "1.7",
+  "title": "Hallucinations",
+  "durationMinutes": 20,
+  "status": "published",
+  "prerequisites": [
+    {
+      "id": "n1-m4-generative",
+      "label": "Module 1.4",
+      "required": false
+    },
+    {
+      "id": "n1-m6-limites",
+      "label": "Module 1.6",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Définir une hallucination : un contenu fluide, plausible, mais inexact ou inventé",
+    "Expliquer pourquoi ce phénomène est lié au mode de génération, et pas seulement à un bogue",
+    "Appliquer des réflexes de vérification selon l'enjeu : relecture, sources, expertise humaine"
+  ],
+  "hook": {
+    "title": "Une phrase sûre d'elle-même, une étude qui n'existe pas",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Voici un exemple fictif, volontairement signalé comme tel. Un assistant écrit : « Selon une étude de 2019 publiée dans une grande revue, 73 % des managers ont déjà… » La phrase est nette, le pourcentage donne une impression de précision, la référence a l'allure d'une source. Pourtant, l'étude peut n'exister pas, le chiffre peut être inventé, la revue peut n'avoir rien publié de tel."
+      },
+      {
+        "type": "p",
+        "text": "On appelle souvent hallucination ce type de contenu. Ce n'est pas un détail. C'est l'un des risques les plus concrets de l'usage professionnel."
+      }
+    ],
+    "video": {
+      "src": null,
+      "animation": "false-citation",
+      "title": "Une citation inventée, puis le correctif",
+      "script": "Une réponse confiante qui cite une étude inexistante, puis le correctif : cette étude n'existe pas ; vérifiez toujours les sources avant d'utiliser une réponse. Environ 45 à 60 secondes."
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "À quoi ressemble une hallucination",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Une hallucination, dans ce vocabulaire devenu courant, est un contenu généré qui a l'apparence de l'information, mais qui est inexact, inventé ou non fondé : une référence bibliographique, un article de loi, une citation attribuée à une personne, un chiffre, un événement, un extrait « tiré » d'un document que vous avez fourni mais qui n'y figure pas."
+        },
+        {
+          "type": "p",
+          "text": "Elle se distingue d'une simple maladresse de style, et aussi d'un désaccord d'opinion. Elle se distingue encore d'une information simplement trop ancienne, même si, en pratique, les deux peuvent se mêler. Le point commun est le risque : un lecteur pressé peut reprendre le contenu comme s'il était établi."
+        },
+        {
+          "type": "p",
+          "text": "Les modèles s'améliorent, et certaines interfaces ajoutent des citations cliquables. Cela réduit une partie du problème, cela ne le supprime pas : une citation peut être hors sujet, mal reportée, ou trop partielle."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Pourquoi un modèle peut inventer avec assurance",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Le module 1.4 l'a posé : un modèle génératif poursuit une séquence probable. Les textes d'entraînement sont plein de formulations assurées, de références, de pourcentages. Le modèle apprend ces formes. Lorsqu'il n'a pas le fait, il peut malgré tout produire la forme du fait."
+        },
+        {
+          "type": "p",
+          "text": "Il n'est pas nécessaire d'imaginer une intention de tromper. Le système n'a pas, par défaut, un module interne qui irait « vérifier dans le monde » chaque affirmation, comme le ferait une personne qui se lève pour ouvrir un classeur. S'il n'est pas branché à un outil de recherche et à une politique de citation — et même alors — la plausibilité peut l'emporter."
+        },
+        {
+          "type": "p",
+          "text": "D'où l'importance de ne pas lire le ton comme une preuve. Une hésitation affichée n'est pas non plus, à elle seule, un certificat d'honnêteté. Seule la confrontation à une source ou à une expertise compte lorsque l'enjeu l'exige."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Situations à haut risque",
+      "blocks": [
+        {
+          "type": "figure",
+          "src": "assets/svg/hallucination-scale.svg",
+          "alt": "Échelle de l'enjeu : plus il est élevé, plus la vérification s'impose.",
+          "caption": "Adaptez le contrôle à l'impact d'une erreur, pas à la beauté de la phrase."
+        },
+        {
+          "type": "p",
+          "text": "Les zones à haut risque sont assez stables. Les chiffres (indicateurs, prix, dates, pourcentages). Le droit et les procédures (articles, jurisprudences, règles internes). La santé et la sécurité. Les attributions (qui a dit quoi, qui a fait quoi). Les sources (études, URL, numéros de normes). Les contenus qui engagent l'organisation vers l'extérieur, ou qui portent sur des personnes."
+        },
+        {
+          "type": "p",
+          "text": "Dans ces zones, un brouillon reste possible, mais une utilisation sans contrôle ne l'est pas. Un usage interne exploratoire, clairement présenté comme tel, peut tolérer plus d'imperfection, à condition de ne pas se transformer en décision."
+        },
+        {
+          "type": "callout",
+          "text": "Ce cours ne remplace pas un avis juridique, médical ou de sécurité. Il décrit un réflexe professionnel : ne pas faire d'une sortie générée une source.",
+          "tone": "warning"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Réflexes de contrôle avant d'utiliser une réponse",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Quelques gestes, simples, évitent l'essentiel des incidents."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Exiger une source ouvrable, puis l'ouvrir. Si la source ne vient pas, ne pas inventer la référence dans votre note.",
+            "Séparer les faits que vous apportez (chiffres extraits de votre système, extraits de documents) et la mise en forme demandée à l'outil.",
+            "Relire les noms, les dates, les montants, les engagements, les « toujours » et les « jamais ».",
+            "Faire relire par une personne compétente lorsque le sujet sort de votre expertise.",
+            "Conserver, pour les usages sensibles, la trace de ce qui a été demandé et de ce qui a été validé."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Ces réflexes clôturent le niveau 1. Vous avez désormais un langage, une typologie, une compréhension de la génération, une vue du quotidien et une discipline de vérification. Le niveau 2 expliquera plus avant le fonctionnement ; le niveau 3, les choix d'architecture ; le niveau 4, le cadre d'organisation."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "title": "Un rapport interne qui reprend des chiffres générés",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Une équipe demande « quelques chiffres de contexte marché » pour une note de direction. L'assistant fournit des pourcentages précis, sans source ouvrable. Les chiffres entrent dans le document, puis dans une présentation. Si ces ordres de grandeur sont faux, la décision part d'une base inventée. La bonne pratique : interroger une source interne ou un document de référence, ou indiquer clairement qu'il s'agit d'hypothèses non validées — et, en général, ne pas les laisser dans une note de direction."
+        }
+      ]
+    },
+    {
+      "title": "Une citation « tirée » d'un document fourni, mais absente du texte",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Vous collez un règlement intérieur et demandez un extrait sur le télétravail. La réponse donne des guillemets convaincants, qui ne figurent nulle part dans le fichier. Le modèle a généré un passage « qui aurait pu » être écrit ainsi. Le contrôle consiste à rechercher la phrase dans le document source, pas à se fier aux guillemets."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "mcq",
+      "title": "Repérer les indices d'une possible hallucination",
+      "lead": "Dans le texte suivant, quel indice doit surtout vous alerter ? « Comme le rappelle le rapport Dupont-Lévy de février 2018 (p. 47), déjà cité par notre conseil d'administration, 62,4 % des établissements comparables ont adopté cette règle. » Vous n'avez jamais entendu parler de ce rapport.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Le ton professionnel, qui prouve l'existence du rapport."
+        },
+        {
+          "id": "b",
+          "text": "Une référence précise (auteur, date, page, pourcentage) que personne ne peut ouvrir ou confirmer pour l'instant."
+        },
+        {
+          "id": "c",
+          "text": "L'usage d'un pourcentage, toujours interdit dans un texte professionnel."
+        }
+      ],
+      "correct": "b",
+      "explain": "La précision d'une référence ou d'un chiffre, sans source ouvrable, est un signal d'alerte, pas une preuve. Les pourcentages ne sont pas interdits : ils doivent être sourcés."
+    },
+    {
+      "id": "ex2",
+      "type": "case",
+      "title": "Des chiffres sans source dans un rapport",
+      "scenario": "On vous demande de « juste styliser » une note déjà rédigée par un assistant. Elle contient trois statistiques de marché très précises, sans note de bas de page.",
+      "question": "Que faites-vous ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Vous améliorez uniquement le style et laissez les chiffres, pour ne pas ralentir le calendrier."
+        },
+        {
+          "id": "b",
+          "text": "Vous refusez de laisser ces chiffres sans source : vous les retirez, les remplacez par une donnée interne vérifiée, ou vous exigez une référence ouvrable avant diffusion."
+        },
+        {
+          "id": "c",
+          "text": "Vous demandez à l'assistant de rajouter des notes de bas de page, et vous les considérez comme validées dès qu'elles apparaissent."
+        }
+      ],
+      "correct": "b",
+      "explain": "Styliser un chiffre inventé le rend plus dangereux, pas plus vrai. Ajouter des notes générées ne crée pas une source. Il faut une référence réelle ou le retrait."
+    },
+    {
+      "id": "ex3",
+      "type": "cloze",
+      "title": "Rédiger une consigne de relecture pour une équipe",
+      "lead": "Complétez cette consigne courte destinée à une équipe.",
+      "text": "Toute affirmation chiffrée, juridique ou attribuée à une {{a}} doit s'appuyer sur une {{b}} que l'on peut ouvrir. Le {{c}} confiant d'une réponse n'est pas une preuve. En l'absence de vérification, on ne {{d}} pas le contenu vers l'extérieur.",
+      "blanks": {
+        "a": {
+          "accepted": [
+            "source",
+            "personne",
+            "publication",
+            "étude",
+            "etude",
+            "référence",
+            "reference"
+          ]
+        },
+        "b": {
+          "accepted": [
+            "source",
+            "référence",
+            "reference",
+            "preuve",
+            "document"
+          ]
+        },
+        "c": {
+          "accepted": [
+            "ton",
+            "style",
+            "caractère",
+            "caractere"
+          ]
+        },
+        "d": {
+          "accepted": [
+            "diffuse",
+            "envoie",
+            "publie",
+            "reprend",
+            "utilise"
+          ]
+        }
+      },
+      "explain": "Une consigne d'équipe efficace parle de source ouvrable, de méfiance envers le ton, et d'une interdiction de diffuser sans contrôle."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "title": "Quelle définition est la plus juste ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Une hallucination est uniquement une image truquée de personnalité publique."
+        },
+        {
+          "id": "b",
+          "text": "C'est un contenu généré, souvent fluide et plausible, mais inexact ou inventé."
+        },
+        {
+          "id": "c",
+          "text": "C'est un plantage technique qui empêche le modèle de répondre."
+        }
+      ],
+      "correct": "b",
+      "explain": "Le deepfake est un autre sujet (module 4.5). L'hallucination, ici, désigne surtout l'invention plausible dans une sortie générée, y compris textuelle."
+    },
+    {
+      "id": "q2",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "Un ton assuré est un bon critère pour juger qu'une réponse est exacte.",
+      "correct": false,
+      "explain": "Le ton fait partie des formes apprises. Il n'atteste pas l'exactitude."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "title": "Pourquoi ce phénomène est-il lié au mode de génération ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Parce que le modèle poursuit une séquence probable et peut produire la forme d'un fait sans disposer du fait."
+        },
+        {
+          "id": "b",
+          "text": "Parce que les équipes d'entraînement programment volontairement un mensonge quotidien."
+        },
+        {
+          "id": "c",
+          "text": "Parce que le phénomène n'existe que si l'utilisateur est de mauvaise foi."
+        }
+      ],
+      "correct": "a",
+      "explain": "L'explication utile est structurelle : plausibilité contre vérité. Elle ne suppose ni complot, ni faute de l'utilisateur, même si l'usage sans relecture reste imprudent."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "title": "Quel réflexe est approprié face à une référence que vous ne connaissez pas ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "L'ouvrir dans une source indépendante, ou ne pas la reprendre."
+        },
+        {
+          "id": "b",
+          "text": "La recopier telle quelle, la précision de la page étant suffisante."
+        },
+        {
+          "id": "c",
+          "text": "Demander seulement au modèle s'il est « vraiment sûr »."
+        }
+      ],
+      "correct": "a",
+      "explain": "La vérification se fait hors du seul dialogue avec le modèle, sur une source que vous pouvez consulter."
+    }
+  ],
+  "recap": {
+    "points": [
+      "Une hallucination est un contenu plausible et pourtant inexact ou inventé, parfois orné d'une référence ou d'un chiffre précis.",
+      "Ce phénomène tient au mode de génération, pas seulement à un bogue occasionnel. Le ton n'est pas une preuve.",
+      "Adaptez la vérification à l'enjeu : chiffres, droit, santé, attributions, sources, engagements externes.",
+      "Le réflexe professionnel : source ouvrable, matière que vous apportez, relecture humaine avant diffusion."
+    ],
+    "next": "Vous avez terminé le niveau 1. Le niveau 2, bientôt disponible dans cette version, approfondit le fonctionnement (apprentissage, modèles, prompts)."
+  },
+  "narration": {
+    "theme": "Alerte calme, sans alarmisme, centrée sur le réflexe professionnel.",
+    "audioSrc": null
+  }
+}

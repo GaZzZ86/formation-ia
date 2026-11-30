@@ -1,1 +1,90 @@
-$file:/workspace/formation-ia/content/modules/n3-m10-llmops.json
+{
+  "id": "n3-m10-llmops",
+  "levelId": "n3",
+  "number": "3.10",
+  "title": "MLOps et LLMOps",
+  "durationMinutes": 25,
+  "status": "coming-soon",
+  "prerequisites": [
+    {
+      "id": "n3-m3-evaluation",
+      "label": "Module 3.3",
+      "required": false
+    },
+    {
+      "id": "n3-m5-couts",
+      "label": "Module 3.5 recommandé",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Expliquer pourquoi un prototype d'IA n'est pas un service en production",
+    "Citer les piliers : versionnage, évaluation continue, supervision, gestion des prompts et des données, retour arrière",
+    "Distinguer MLOps classique et spécificités des LLM : prompts, hallucinations, coûts par requête, traces"
+  ],
+  "plan": [
+    "Du démonstrateur au service",
+    "Ce que l'on versionne : modèle, prompt, index, configuration",
+    "Superviser la qualité et le coût dans le temps",
+    "Organisation : rôles, alertes, revue"
+  ],
+  "hook": {
+    "title": "MLOps et LLMOps",
+    "blocks": [],
+    "video": {
+      "src": null,
+      "script": "Un assistant interne dont les réponses se dégradent après une mise à jour de documents, et comment on s'en aperçoit, environ 60 à 75 secondes.",
+      "animation": null,
+      "title": "Vidéo à venir"
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Du démonstrateur au service",
+      "blocks": []
+    },
+    {
+      "id": "s2",
+      "title": "Ce que l'on versionne : modèle, prompt, index, configuration",
+      "blocks": []
+    },
+    {
+      "id": "s3",
+      "title": "Superviser la qualité et le coût dans le temps",
+      "blocks": []
+    },
+    {
+      "id": "s4",
+      "title": "Organisation : rôles, alertes, revue",
+      "blocks": []
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "match",
+      "title": "Classer des pratiques en acceptable en prototype ou indispensable en production"
+    },
+    {
+      "id": "ex2",
+      "type": "mcq",
+      "title": "Que faut-il journaliser, et pourquoi ?"
+    },
+    {
+      "id": "ex3",
+      "type": "case",
+      "title": "Un prompt modifié en silence, sans test de régression"
+    }
+  ],
+  "quiz": [],
+  "recap": {
+    "points": [],
+    "next": ""
+  },
+  "narration": {
+    "theme": "Opérationnelle, pour nourrir le dialogue entre métier, informatique et data.",
+    "audioSrc": null
+  }
+}

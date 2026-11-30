@@ -1,1 +1,336 @@
-$file:/workspace/formation-ia/content/modules/n1-m5-quotidien.json
+{
+  "id": "n1-m5-quotidien",
+  "levelId": "n1",
+  "number": "1.5",
+  "title": "L'IA au quotidien",
+  "durationMinutes": 20,
+  "status": "published",
+  "prerequisites": [
+    {
+      "id": "n1-m4-generative",
+      "label": "Module 1.4 recommandé",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Identifier les assistants et fonctions d'IA déjà présents dans la bureautique et les métiers",
+    "Distinguer aide à la rédaction, recherche, résumé et automatisation d'une tâche",
+    "Repérer un usage utile et un usage risqué dans son propre contexte professionnel"
+  ],
+  "hook": {
+    "title": "Elle est déjà là, souvent dans une barre latérale",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Vous n'avez pas besoin d'un projet « IA » pour rencontrer l'IA. Un bouton de résumé dans la messagerie, une proposition de formule dans un tableur, un brouillon dans le traitement de texte, une transcription de réunion : ces fonctions se sont installées dans les suites bureautiques et les outils collaboratifs."
+      },
+      {
+        "type": "p",
+        "text": "Ce module vous aide à les nommer, à en tirer parti, et à reconnaître le moment où la relecture ou l'abstention s'impose."
+      }
+    ],
+    "video": {
+      "src": null,
+      "animation": "day-with-ai",
+      "title": "Une journée type",
+      "script": "Une journée type où l'IA intervient à plusieurs moments (mail, réunion, tableur), environ 45 à 60 secondes, et se termine par une relecture humaine."
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "L'IA déjà là, souvent invisible",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Avant même les assistants conversationnels, beaucoup d'outils classaient, recommandaient ou corrigeaient : filtre anti-spam, suggestion de destinataires, correcteur, recommandation de contenus. Ces fonctions relèvent souvent de l'apprentissage prédictif, pas de la génération."
+        },
+        {
+          "type": "p",
+          "text": "Ce qui a changé récemment, c'est la visibilité d'une aide rédigée en langage naturel, parfois sous le nom de Copilot ou d'assistant, intégrée à la suite bureautique. Le principe pédagogique reste le même : identifiez la tâche, le type d'aide, et le niveau de risque si la sortie est fausse ou maladroite."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Assistants et Copilot dans la bureautique",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Dans un document, un assistant peut proposer un plan, raccourcir un paragraphe, changer le ton, traduire, ou extraire des puces d'une note longue. Dans une messagerie, il peut brouillonner une réponse ou résumer un fil. Dans un tableur, il peut suggérer une formule ou expliquer une colonne. Dans un outil de réunion, il peut proposer un compte-rendu."
+        },
+        {
+          "type": "p",
+          "text": "Ces aides relèvent surtout de la rédaction, du résumé et de l'explication. Elles ne remplacent pas, à elles seules, une recherche dans une source officielle, ni une automatisation complète d'un processus (qui exigerait des droits, des contrôles et souvent d'autres systèmes)."
+        },
+        {
+          "type": "figure",
+          "src": "assets/svg/daily-ai.svg",
+          "alt": "Usages typiques d'un assistant dans la messagerie, les documents, le tableur et la réunion.",
+          "caption": "Quatre portes d'entrée fréquentes. Dans tous les cas, la version envoyée ou classée reste sous responsabilité humaine."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Rédaction : partir d'un brouillon ou de puces que vous fournissez.",
+            "Résumé : condenser un fil, une note, un relevé de décision — en vérifiant qu'aucun point critique n'a disparu.",
+            "Recherche assistée : poser une question sur un document ouvert. Ce n'est fiable que si le document est le bon, et si vous contrôlez la citation.",
+            "Automatisation : enchaîner des actions (classer, envoyer, mettre à jour). C'est un autre niveau de risque, à encadrer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Usages typiques par métier, sans promesse de gain chiffré",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Les exemples ci-dessous sont typiques, pas exhaustifs. Ils ne s'accompagnent d'aucun pourcentage de gain : ces chiffres varient trop selon le contexte, et trop de communications les inventent ou les généralisent à tort."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "RH : brouillon d'annonce, synthèse d'une trame d'entretien, aide à clarifier une consigne interne — jamais un avis définitif sur une personne sans cadre et sans relecture.",
+            "Finance et contrôle : explication d'un écart déjà chiffré, aide à structurer un commentaire de gestion. Les chiffres eux-mêmes viennent du système, pas de l'assistant.",
+            "Support : proposition de réponse à partir d'une base connue, reformulation plus claire. La procédure et le cas client doivent rester maîtres.",
+            "Marketing et communication : variantes d'un message, idées d'angles, relecture. Les affirmations factuelles et le droit à l'image restent à valider.",
+            "Fonctions techniques : explication d'un message d'erreur, amorce de documentation, aide à la revue. Le niveau 3 et le module 4.11 approfondiront ces pratiques."
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "Un usage utile est souvent un usage où vous apportez la matière et où vous relisez. Un usage risqué est un usage où l'outil invente des faits, parle à la place de l'organisation, ou touche une décision sur des personnes."
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Bonnes questions avant d'adopter un assistant",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Avant d'installer un réflexe d'usage, posez-vous quelques questions, même brèves."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Cet outil est-il autorisé par mon organisation pour ce type de contenu ?",
+            "Est-ce que je colle des informations internes, personnelles ou contractuelles dans un espace qui n'est pas prévu pour les recevoir ?",
+            "Quelle erreur serait acceptable (style maladroit) et laquelle ne le serait pas (mauvais chiffre, mauvais destinataire, mauvais droit) ?",
+            "Qui relit, et que se passe-t-il si personne ne relit un jour de charge ?"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Ces questions préparent les modules de gouvernance du niveau 4. Dès le niveau 1, elles suffisent à éviter les gestes les plus imprudents, comme envoyer sans relecture un message généré à un client, ou coller un contrat dans un outil grand public non validé."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "title": "Le commercial trop pressé",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Un commercial demande à un assistant une réponse à une réclamation, copie le texte et l'envoie. Le message est poli, mais accorde un geste commercial que la politique interne n'autorise pas, et déforme le motif de l'incident. Le problème n'est pas l'usage d'un brouillon. C'est l'absence de relecture et l'invention d'un engagement."
+        }
+      ]
+    },
+    {
+      "title": "Un bon usage de résumé de réunion",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Après une réunion, un compte-rendu proposé par l'outil sert de point de départ. La personne responsable vérifie les décisions, les noms, les dates, et publie une version validée. L'assistant a réduit le temps de mise en forme. Il n'a pas été traité comme un secrétaire infaillible."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "mcq",
+      "title": "Bon outil, outil à encadrer, ou inadapté ?",
+      "lead": "Vous devez envoyer à un client le montant exact d'un avoir, selon une règle interne précise. L'assistant n'a pas accès à votre outil de facturation. Quel jugement portez-vous ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Bon usage : l'assistant calculera le bon montant à partir de sa culture générale."
+        },
+        {
+          "id": "b",
+          "text": "Inadapté pour le chiffre lui-même ; l'outil de facturation (et une relecture) restent la source. Un brouillon de message, ensuite, peut être aidé."
+        },
+        {
+          "id": "c",
+          "text": "À encadrer seulement pour le style, le montant pouvant être inventé sans risque."
+        }
+      ],
+      "correct": "b",
+      "explain": "Le montant doit venir du système de référence. L'assistant peut tout au plus aider à formuler le message une fois le chiffre connu et vérifié."
+    },
+    {
+      "id": "ex2",
+      "type": "case",
+      "title": "Une réponse client générée sans relecture",
+      "scenario": "Une collègue colle dans un fil interne le texte généré qu'elle vient d'envoyer à un client mécontent. Vous y lisez une excuse pour « la rupture de stock de mars », alors que l'incident concernait un délai de livraison en juin, et une promesse de remboursement intégral non validée.",
+      "question": "Quel diagnostic est le plus juste ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Ce n'est pas grave : le ton est bon, le client sera satisfait."
+        },
+        {
+          "id": "b",
+          "text": "Le problème vient d'une matière insuffisante et d'une absence de relecture : l'outil a comblé les trous par un récit plausible, et un engagement a été pris sans mandat."
+        },
+        {
+          "id": "c",
+          "text": "Il faut interdire tout assistant de rédaction, même pour un brouillon relu."
+        }
+      ],
+      "correct": "b",
+      "explain": "L'outil a inventé des faits et un engagement faute d'éléments fournis et de relecture. Ce n'est pas une raison pour interdire tout brouillon assisté, à condition de reprendre la main avant l'envoi."
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "title": "Associer un métier à un usage pertinent",
+      "instruction": "Reliez le métier à l'usage le plus raisonnable parmi ceux proposés.",
+      "left": [
+        {
+          "id": "rh",
+          "text": "RH"
+        },
+        {
+          "id": "fin",
+          "text": "Contrôle de gestion"
+        },
+        {
+          "id": "sup",
+          "text": "Support"
+        },
+        {
+          "id": "com",
+          "text": "Communication"
+        }
+      ],
+      "right": [
+        {
+          "id": "r1",
+          "text": "Clarifier une trame d'annonce, puis la faire relire."
+        },
+        {
+          "id": "r2",
+          "text": "Structurer le commentaire d'un écart dont les chiffres viennent du SI."
+        },
+        {
+          "id": "r3",
+          "text": "Proposer une réponse à partir d'une procédure connue, avant validation."
+        },
+        {
+          "id": "r4",
+          "text": "Explorer des angles de message, sans publier d'affirmation non vérifiée."
+        }
+      ],
+      "pairs": {
+        "rh": "r1",
+        "fin": "r2",
+        "sup": "r3",
+        "com": "r4"
+      },
+      "explain": "Dans chaque cas, l'humain apporte le cadre et la validation. L'outil aide à formuler ou à explorer."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "On ne rencontre l'IA au travail que dans le cadre d'un projet officiel baptisé « IA ».",
+      "correct": false,
+      "explain": "Beaucoup de fonctions sont déjà intégrées aux outils du quotidien, parfois sous un autre nom."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "title": "Quelle distinction est la plus utile au quotidien ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Aide à la rédaction, résumé, recherche sur un document, automatisation d'une action."
+        },
+        {
+          "id": "b",
+          "text": "Outils gratuits contre outils payants uniquement."
+        },
+        {
+          "id": "c",
+          "text": "IA française contre IA étrangère uniquement."
+        }
+      ],
+      "correct": "a",
+      "explain": "Le type d'aide change le risque. Le prix ou l'origine peuvent compter par ailleurs, mais ne remplacent pas cette typologie d'usage."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "title": "Quel usage est typiquement le plus risqué ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Demander une reformulation d'un paragraphe que vous avez écrit, puis relire."
+        },
+        {
+          "id": "b",
+          "text": "Envoyer à un client, sans relecture, un message généré qui contient un engagement."
+        },
+        {
+          "id": "c",
+          "text": "Demander un plan pour une note interne, que vous réécrirez."
+        }
+      ],
+      "correct": "b",
+      "explain": "L'engagement non relu vers l'extérieur est le cas typique à éviter. Les deux autres usages restent raisonnables avec une relecture."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "title": "Que faire avant de coller un contrat dans un assistant ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Vérifier que l'outil est autorisé pour ce type de document, ou ne pas le coller."
+        },
+        {
+          "id": "b",
+          "text": "Rien : plus le texte est long, plus c'est sûr."
+        },
+        {
+          "id": "c",
+          "text": "Le coller uniquement le week-end, lorsque les serveurs sont moins chargés."
+        }
+      ],
+      "correct": "a",
+      "explain": "La question est celle de l'autorisation et de la confidentialité, pas du jour de la semaine ni de la longueur."
+    }
+  ],
+  "recap": {
+    "points": [
+      "L'IA du quotidien se trouve déjà dans la bureautique : rédaction, résumé, explication, parfois recherche sur un document ouvert.",
+      "Distinguez ces aides d'une automatisation d'actions, plus exigeante en contrôles.",
+      "Les usages par métier sont utiles lorsqu'ils partent de votre matière et se terminent par une relecture.",
+      "Les questions d'autorisation, de confidentialité et d'engagement externe se posent dès aujourd'hui, pas seulement au niveau 4."
+    ],
+    "next": "Le module 1.6 compare les familles d'outils génératifs et précise leurs limites, au-delà des classements marketing."
+  },
+  "narration": {
+    "theme": "Concrète et terre-à-terre, centrée sur le quotidien de bureau.",
+    "audioSrc": null
+  }
+}

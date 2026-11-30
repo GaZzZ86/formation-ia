@@ -1,1 +1,90 @@
-$file:/workspace/formation-ia/content/modules/n4-m6-ecologie.json
+{
+  "id": "n4-m6-ecologie",
+  "levelId": "n4",
+  "number": "4.6",
+  "title": "L'impact écologique de l'IA",
+  "durationMinutes": 20,
+  "status": "coming-soon",
+  "prerequisites": [
+    {
+      "id": "n2-m4-llm",
+      "label": "Module 2.4",
+      "required": false
+    },
+    {
+      "id": "n3-m5-couts",
+      "label": "Module 3.5 recommandé",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Distinguer l'empreinte de l'entraînement, de l'inférence et du matériel (serveurs, terminaux)",
+    "Comprendre que les ordres de grandeur varient fortement selon le modèle, le matériel et le volume d'usage, sans chiffres inventés",
+    "Identifier des leviers : modèle plus petit adapté à la tâche, moins d'appels inutiles, allongement de la vie des équipements"
+  ],
+  "plan": [
+    "Où se situe l'impact : calcul, électricité, matériel, refroidissement",
+    "Entraînement plus rare mais intense, inférence plus répandue : deux logiques",
+    "Pourquoi les chiffres publiés divergent",
+    "Leviers d'un usage plus sobre en organisation"
+  ],
+  "hook": {
+    "title": "L'impact écologique de l'IA",
+    "blocks": [],
+    "video": {
+      "src": null,
+      "script": "Deux manières de traiter une tâche simple, petit modèle adapté ou grand modèle systématique, environ 45 à 60 secondes.",
+      "animation": null,
+      "title": "Vidéo à venir"
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Où se situe l'impact : calcul, électricité, matériel, refroidissement",
+      "blocks": []
+    },
+    {
+      "id": "s2",
+      "title": "Entraînement plus rare mais intense, inférence plus répandue : deux logiques",
+      "blocks": []
+    },
+    {
+      "id": "s3",
+      "title": "Pourquoi les chiffres publiés divergent",
+      "blocks": []
+    },
+    {
+      "id": "s4",
+      "title": "Leviers d'un usage plus sobre en organisation",
+      "blocks": []
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "mcq",
+      "title": "Quels leviers un utilisateur ou un chef de projet peut actionner ?"
+    },
+    {
+      "id": "ex2",
+      "type": "case",
+      "title": "Un déploiement d'assistant pour toute l'entreprise, sans politique d'usage"
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "title": "Classer des gestes selon leur effet probable"
+    }
+  ],
+  "quiz": [],
+  "recap": {
+    "points": [],
+    "next": ""
+  },
+  "narration": {
+    "theme": "Factuelle, ni minimisation ni catastrophisme ; le cours s'abstient de chiffres non sourcés.",
+    "audioSrc": null
+  }
+}

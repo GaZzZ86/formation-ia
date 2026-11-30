@@ -1,1 +1,20 @@
-$file:/workspace/formation-ia/assets/svg/generative-vs-search.svg
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-label="Comparaison entre un moteur de recherche et un modèle génératif">
+  <rect width="800" height="420" fill="#f7f3ea"/>
+  
+  <text x="40" y="48" fill="#0f5c56" font-size="20" font-weight="700" font-family="Segoe UI, sans-serif">Rechercher n’est pas générer</text>
+  <g font-family="Segoe UI, sans-serif">
+    <rect x="40" y="90" width="330" height="250" rx="16" fill="#fffdf8" stroke="#cfc4b2"/>
+    <text x="205" y="130" text-anchor="middle" font-size="16" font-weight="700" fill="#0f5c56">Moteur de recherche</text>
+    <text x="60" y="170" font-size="14" fill="#1c1917">1. Vous posez une requête</text>
+    <text x="60" y="200" font-size="14" fill="#1c1917">2. L’outil range des pages</text>
+    <text x="60" y="230" font-size="14" fill="#1c1917">3. Vous ouvrez une source</text>
+    <text x="60" y="270" font-size="13" fill="#57534e">La page existait déjà.</text>
+    <rect x="430" y="90" width="330" height="250" rx="16" fill="#fffdf8" stroke="#cfc4b2"/>
+    <text x="595" y="130" text-anchor="middle" font-size="16" font-weight="700" fill="#0f5c56">Modèle génératif</text>
+    <text x="450" y="170" font-size="14" fill="#1c1917">1. Vous donnez un prompt</text>
+    <text x="450" y="200" font-size="14" fill="#1c1917">2. Le modèle prédit la suite</text>
+    <text x="450" y="230" font-size="14" fill="#1c1917">3. Un texte nouveau apparaît</text>
+    <text x="450" y="270" font-size="13" fill="#57534e">La phrase n’était pas stockée telle quelle.</text>
+  </g>
+
+</svg>

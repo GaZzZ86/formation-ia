@@ -1,1 +1,85 @@
-$file:/workspace/formation-ia/content/modules/n2-m5-embeddings.json
+{
+  "id": "n2-m5-embeddings",
+  "levelId": "n2",
+  "number": "2.5",
+  "title": "Embeddings et bases vectorielles",
+  "durationMinutes": 25,
+  "status": "coming-soon",
+  "prerequisites": [
+    {
+      "id": "n2-m4-llm",
+      "label": "Module 2.4",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Expliquer qu'un embedding est une représentation numérique d'un contenu, qui rapproche les sens voisins",
+    "Décrire le rôle d'une base vectorielle dans la recherche sémantique",
+    "Préparer le module RAG en montrant la différence avec une recherche par mots-clés"
+  ],
+  "plan": [
+    "Représenter le sens par un vecteur",
+    "Proximité sémantique, à partir d'exemples concrets",
+    "Indexer des documents dans une base vectorielle",
+    "Recherche par similarité, et ses limites : proximité n'est pas vérité"
+  ],
+  "hook": {
+    "title": "Embeddings et bases vectorielles",
+    "blocks": [],
+    "video": {
+      "src": null,
+      "script": "Une recherche sur les congés qui trouve un texte parlant de jours de RTT, pour illustrer le sémantique, environ 60 à 75 secondes.",
+      "animation": null,
+      "title": "Vidéo à venir"
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Représenter le sens par un vecteur",
+      "blocks": []
+    },
+    {
+      "id": "s2",
+      "title": "Proximité sémantique, à partir d'exemples concrets",
+      "blocks": []
+    },
+    {
+      "id": "s3",
+      "title": "Indexer des documents dans une base vectorielle",
+      "blocks": []
+    },
+    {
+      "id": "s4",
+      "title": "Recherche par similarité, et ses limites : proximité n'est pas vérité",
+      "blocks": []
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "mcq",
+      "title": "Quelle paire de phrases est sémantiquement la plus proche ?"
+    },
+    {
+      "id": "ex2",
+      "type": "order",
+      "title": "Étapes d'une recherche vectorielle dans le bon ordre"
+    },
+    {
+      "id": "ex3",
+      "type": "case",
+      "title": "Un document hors sujet remonté parce que le vocabulaire est proche"
+    }
+  ],
+  "quiz": [],
+  "recap": {
+    "points": [],
+    "next": ""
+  },
+  "narration": {
+    "theme": "Intuitive, avec la métaphore d'une carte, en rappelant que c'est une simplification.",
+    "audioSrc": null
+  }
+}

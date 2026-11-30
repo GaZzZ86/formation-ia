@@ -1,1 +1,85 @@
-$file:/workspace/formation-ia/content/modules/n2-m4-llm.json
+{
+  "id": "n2-m4-llm",
+  "levelId": "n2",
+  "number": "2.4",
+  "title": "Les LLM",
+  "durationMinutes": 25,
+  "status": "coming-soon",
+  "prerequisites": [
+    {
+      "id": "n2-m3-transformers",
+      "label": "Module 2.3",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Définir un grand modèle de langage et son fonctionnement général : préentraînement, puis adaptation à l'usage",
+    "Expliquer tokens, fenêtre de contexte et température de façon opérationnelle",
+    "Distinguer préentraînement, alignement ou instruction, et ce que l'utilisateur configure"
+  ],
+  "plan": [
+    "Un modèle entraîné à poursuivre du texte, à grande échelle",
+    "Tokens et fenêtre de contexte : ce qui rentre, ce qui est laissé de côté",
+    "De l'entraînement à l'assistant : instructions et garde-fous",
+    "Paramètres d'usage que l'on peut ajuster : température, longueur"
+  ],
+  "hook": {
+    "title": "Les LLM",
+    "blocks": [],
+    "video": {
+      "src": null,
+      "script": "Un long document collé dans un chat, et ce qui se passe lorsqu'on dépasse la fenêtre, environ 60 secondes.",
+      "animation": null,
+      "title": "Vidéo à venir"
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Un modèle entraîné à poursuivre du texte, à grande échelle",
+      "blocks": []
+    },
+    {
+      "id": "s2",
+      "title": "Tokens et fenêtre de contexte : ce qui rentre, ce qui est laissé de côté",
+      "blocks": []
+    },
+    {
+      "id": "s3",
+      "title": "De l'entraînement à l'assistant : instructions et garde-fous",
+      "blocks": []
+    },
+    {
+      "id": "s4",
+      "title": "Paramètres d'usage que l'on peut ajuster : température, longueur",
+      "blocks": []
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "mcq",
+      "title": "Que se passe-t-il si le contexte est trop long, ou si la température est élevée ?"
+    },
+    {
+      "id": "ex2",
+      "type": "cloze",
+      "title": "Expliquer token et contexte à un décideur"
+    },
+    {
+      "id": "ex3",
+      "type": "case",
+      "title": "Une consigne système contradictoire avec la question de l'utilisateur"
+    }
+  ],
+  "quiz": [],
+  "recap": {
+    "points": [],
+    "next": ""
+  },
+  "narration": {
+    "theme": "Mode d'emploi conceptuel, utile avant les modules sur les coûts et le RAG.",
+    "audioSrc": null
+  }
+}

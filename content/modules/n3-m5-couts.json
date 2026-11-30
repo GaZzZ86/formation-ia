@@ -1,1 +1,96 @@
-$file:/workspace/formation-ia/content/modules/n3-m5-couts.json
+{
+  "id": "n3-m5-couts",
+  "levelId": "n3",
+  "number": "3.5",
+  "title": "Coûts et choix d'un modèle",
+  "durationMinutes": 25,
+  "status": "coming-soon",
+  "prerequisites": [
+    {
+      "id": "n2-m4-llm",
+      "label": "Module 2.4",
+      "required": false
+    },
+    {
+      "id": "n3-m4-open-source",
+      "label": "Module 3.4 recommandé",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Identifier les principaux postes de coût : tokens d'entrée et de sortie, taille de contexte, appels d'outils, hébergement local",
+    "Comparer, qualitativement, API externe et exécution locale, par exemple via Ollama",
+    "Choisir un modèle assez bon pour un usage, plutôt que le plus visible"
+  ],
+  "plan": [
+    "Ce qui fait le prix d'un usage",
+    "Fenêtre de contexte : utile, mais pas gratuite",
+    "API : simplicité, dépendance, données qui sortent",
+    "Local : maîtrise, matériel, qualité parfois moindre selon la machine",
+    "Une méthode de choix en cinq questions"
+  ],
+  "hook": {
+    "title": "Coûts et choix d'un modèle",
+    "blocks": [],
+    "video": {
+      "src": null,
+      "script": "Une tâche courte et une tâche à long document, et pourquoi la facture n'est pas la même, environ 60 à 75 secondes.",
+      "animation": null,
+      "title": "Vidéo à venir"
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Ce qui fait le prix d'un usage",
+      "blocks": []
+    },
+    {
+      "id": "s2",
+      "title": "Fenêtre de contexte : utile, mais pas gratuite",
+      "blocks": []
+    },
+    {
+      "id": "s3",
+      "title": "API : simplicité, dépendance, données qui sortent",
+      "blocks": []
+    },
+    {
+      "id": "s4",
+      "title": "Local : maîtrise, matériel, qualité parfois moindre selon la machine",
+      "blocks": []
+    },
+    {
+      "id": "s5",
+      "title": "Une méthode de choix en cinq questions",
+      "blocks": []
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "mcq",
+      "title": "Quels leviers réduisent typiquement la facture, sans chiffres ?"
+    },
+    {
+      "id": "ex2",
+      "type": "case",
+      "title": "Un prototype passé en usage intensif sans suivi des volumes"
+    },
+    {
+      "id": "ex3",
+      "type": "cloze",
+      "title": "Grille de choix à compléter"
+    }
+  ],
+  "quiz": [],
+  "recap": {
+    "points": [],
+    "next": ""
+  },
+  "narration": {
+    "theme": "Pragmatique, pour outiller un choix, pas pour afficher un prix.",
+    "audioSrc": null
+  }
+}

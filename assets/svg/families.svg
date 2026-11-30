@@ -1,1 +1,23 @@
-$file:/workspace/formation-ia/assets/svg/families.svg
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-label="Trois familles d'approches : règles, apprentissage, génération">
+  <rect width="800" height="420" fill="#f7f3ea"/>
+  
+  <text x="40" y="48" fill="#0f5c56" font-size="20" font-weight="700" font-family="Segoe UI, sans-serif">Plusieurs familles, pas une seule « IA »</text>
+  <g font-family="Segoe UI, sans-serif">
+    <rect x="40" y="80" width="220" height="250" rx="16" fill="#fffdf8" stroke="#cfc4b2"/>
+    <text x="150" y="120" text-anchor="middle" font-size="16" font-weight="700" fill="#0f5c56">Règles</text>
+    <text x="56" y="160" font-size="13" fill="#1c1917">Systèmes experts,</text>
+    <text x="56" y="180" font-size="13" fill="#1c1917">conditions, arbres</text>
+    <text x="56" y="200" font-size="13" fill="#1c1917">de décision métiers.</text>
+    <rect x="290" y="80" width="220" height="250" rx="16" fill="#fffdf8" stroke="#cfc4b2"/>
+    <text x="400" y="120" text-anchor="middle" font-size="16" font-weight="700" fill="#0f5c56">Apprentissage</text>
+    <text x="306" y="160" font-size="13" fill="#1c1917">Modèles entraînés</text>
+    <text x="306" y="180" font-size="13" fill="#1c1917">sur des exemples :</text>
+    <text x="306" y="200" font-size="13" fill="#1c1917">classer, prévoir.</text>
+    <rect x="540" y="80" width="220" height="250" rx="16" fill="#fffdf8" stroke="#cfc4b2"/>
+    <text x="650" y="120" text-anchor="middle" font-size="16" font-weight="700" fill="#0f5c56">Génération</text>
+    <text x="556" y="160" font-size="13" fill="#1c1917">Poursuivre une</text>
+    <text x="556" y="180" font-size="13" fill="#1c1917">séquence probable :</text>
+    <text x="556" y="200" font-size="13" fill="#1c1917">texte, image, code.</text>
+  </g>
+
+</svg>
