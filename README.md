@@ -8,6 +8,14 @@ Le niveau 1 (Découvrir, 7 modules) est rédigé intégralement. Les niveaux 2 �
 
 L'application est prévue pour GitHub Pages (dépôt public, branche `main`, racine du dépôt, fichier `.nojekyll`). Les chemins d'assets sont résolus par rapport à la racine de l'application, y compris sous un sous-chemin du type `/formation-ia/`.
 
+Adresse prévue : <https://gazzz86.github.io/formation-ia/>
+
+Pour activer la publication, une seule fois :
+
+1. Ouvrir [le dépôt](https://github.com/GaZzZ86/formation-ia), puis **Settings → Pages**.
+2. Dans **Source**, choisir **GitHub Actions**.
+3. Dans l'onglet **Actions**, relancer le workflow **Deploy GitHub Pages**.
+
 ## Lancer le site en local
 
 À la racine du projet :
