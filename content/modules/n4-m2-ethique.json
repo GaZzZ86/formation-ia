@@ -4,87 +4,89 @@
   "number": "4.2",
   "title": "Biais, éthique et IA responsable",
   "durationMinutes": 25,
-  "status": "coming-soon",
-  "prerequisites": [
-    {
-      "id": "n2-m1-machine-learning",
-      "label": "Module 2.1",
-      "required": false
-    },
-    {
-      "id": "n1-m3-types",
-      "label": "Module 1.3",
-      "required": false
-    }
-  ],
+  "status": "published",
+  "prerequisites": [],
   "objectives": [
-    "Expliquer d'où viennent les biais : données, objectifs, usage, interprétation",
-    "Distinguer éthique, conformité et démarche d'IA responsable, comme un travail continu",
-    "Proposer des questions concrètes avant de lancer ou d'étendre un usage"
-  ],
-  "plan": [
-    "Un système peut être discriminant sans intention",
-    "Sources de biais, avec des exemples typiques : recrutement, crédit, vision",
-    "Principes utiles : équité, transparence, responsabilité, humain dans la boucle",
-    "Une mini-grille éthique de projet"
+    "Comprendre d'où viennent les biais dans les systèmes d'IA",
+    "Identifier les principaux risques éthiques",
+    "Connaître des leviers pour une utilisation plus responsable"
   ],
   "hook": {
-    "title": "Biais, éthique et IA responsable",
-    "blocks": [],
-    "video": {
-      "src": null,
-      "script": "Un scoring de candidatures qui défavorise un parcours atypique, et le moment où l'on s'en aperçoit, environ 60 secondes.",
-      "animation": null,
-      "title": "Vidéo à venir"
-    }
+    "title": "Les modèles apprennent aussi nos biais",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Un modèle entraîné sur des données historiques peut reproduire, voire amplifier, les biais présents dans ces données. Ce n'est pas une fatalité, mais cela demande une attention explicite."
+      }
+    ]
   },
   "sections": [
     {
       "id": "s1",
-      "title": "Un système peut être discriminant sans intention",
-      "blocks": []
+      "title": "Origines des biais",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Les biais peuvent venir des données d'entraînement (sous-représentation, stéréotypes historiques), des choix de conception, ou de la façon dont le système est utilisé. Un modèle qui prédit « bien » sur des données passées peut être injuste pour certains groupes."
+        }
+      ]
     },
     {
       "id": "s2",
-      "title": "Sources de biais, avec des exemples typiques : recrutement, crédit, vision",
-      "blocks": []
-    },
-    {
-      "id": "s3",
-      "title": "Principes utiles : équité, transparence, responsabilité, humain dans la boucle",
-      "blocks": []
-    },
-    {
-      "id": "s4",
-      "title": "Une mini-grille éthique de projet",
-      "blocks": []
+      "title": "Leviers",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Examiner les données et les métriques par sous-groupes.",
+            "Prévoir une supervision humaine sur les décisions importantes.",
+            "Documenter les limites connues du système.",
+            "Permettre la contestation et la correction."
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "L'éthique n'est pas un module que l'on ajoute à la fin. Elle se pense dès la conception du cas d'usage."
+        }
+      ]
     }
   ],
-  "examples": [],
   "exercises": [
     {
       "id": "ex1",
-      "type": "case",
-      "title": "Un outil de tri de CV, à analyser sous l'angle des biais"
-    },
-    {
-      "id": "ex2",
       "type": "mcq",
-      "title": "Quelle mesure réduit typiquement un risque éthique, laquelle ne suffit pas ?"
-    },
-    {
-      "id": "ex3",
-      "type": "cloze",
-      "title": "Compléter une fiche d'éthique de projet"
+      "title": "Un modèle de recrutement entraîné sur les embauches passées risque surtout…",
+      "choices": [
+        {"id": "a", "text": "De reproduire les biais historiques de recrutement."},
+        {"id": "b", "text": "D'être parfaitement équitable par construction."},
+        {"id": "c", "text": "De ne jamais pouvoir être utilisé."}
+      ],
+      "correct": "a",
+      "explain": "Les données historiques contiennent souvent des biais que le modèle apprend."
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "Un modèle très performant globalement est nécessairement équitable pour tous les groupes.",
+      "correct": false,
+      "explain": "La performance moyenne peut masquer des écarts importants entre sous-groupes."
+    }
+  ],
   "recap": {
-    "points": [],
-    "next": ""
+    "points": [
+      "Les biais viennent souvent des données et des usages historiques.",
+      "Il faut les mesurer, pas seulement les déclarer absents.",
+      "La supervision humaine et la possibilité de contestation sont des garde-fous importants.",
+      "L'éthique se conçoit dès le début du projet."
+    ],
+    "next": "Le module suivant traite de la propriété intellectuelle."
   },
   "narration": {
-    "theme": "Concrète, sans leçon de morale, centrée sur la responsabilité professionnelle.",
+    "theme": "Approche pragmatique des biais et de la responsabilité.",
     "audioSrc": null
   }
 }
