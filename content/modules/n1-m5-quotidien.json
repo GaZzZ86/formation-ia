@@ -35,7 +35,7 @@
       "title": "Une journée type",
       "script": "Une journée type où l'IA intervient à plusieurs moments (mail, réunion, tableur), environ 45 à 60 secondes, et se termine par une relecture humaine."
     },
-    "audioSrc": "assets/audio/n1-m5-narration.mp3"
+    "audioSrc": "assets/audio/n1-m5-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -332,6 +332,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n1-m5-narration.mp3"
+    "audioSrc": "assets/audio/n1-m5-narration.mp3?v=2"
   }
 }
