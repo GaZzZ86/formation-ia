@@ -24,7 +24,8 @@
         "type": "p",
         "text": "Le coût d'un système d'IA dépend du volume de tokens, du modèle choisi, de la fréquence d'usage, et parfois de l'infrastructure. Un modèle moins cher par token peut devenir plus coûteux s'il nécessite beaucoup plus de contexte ou de tentatives."
       }
-    ]
+    ],
+    "audioSrc": "assets/audio/n3-m5-narration.mp3"
   },
   "sections": [
     {
@@ -64,9 +65,18 @@
       "type": "mcq",
       "title": "Quel levier réduit souvent fortement le coût d'un RAG ?",
       "choices": [
-        {"id": "a", "text": "Augmenter systématiquement la taille du contexte."},
-        {"id": "b", "text": "Récupérer seulement les passages les plus pertinents et limiter leur nombre."},
-        {"id": "c", "text": "Utiliser toujours le modèle le plus grand."}
+        {
+          "id": "a",
+          "text": "Augmenter systématiquement la taille du contexte."
+        },
+        {
+          "id": "b",
+          "text": "Récupérer seulement les passages les plus pertinents et limiter leur nombre."
+        },
+        {
+          "id": "c",
+          "text": "Utiliser toujours le modèle le plus grand."
+        }
       ],
       "correct": "b",
       "explain": "Moins de tokens inutiles dans le contexte = moins de coût et souvent une meilleure réponse."
@@ -92,7 +102,7 @@
     "next": "Les modules suivants abordent les agents, les protocoles et les pratiques de production."
   },
   "narration": {
-    "theme": "Approche pragmatique des coûts.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n3-m5-narration.mp3"
   }
 }
