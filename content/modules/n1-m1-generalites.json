@@ -29,7 +29,7 @@
       "title": "Frise animée des grandes dates",
       "script": "Frise animée d'environ 60 secondes, de 1950 et 1956 jusqu'à l'arrivée des assistants grand public en 2022, en passant par les hivers de l'IA, Deep Blue, AlexNet et les transformers."
     },
-    "audioSrc": "assets/audio/n1-m1-narration.mp3"
+    "audioSrc": "assets/audio/n1-m1-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -393,6 +393,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n1-m1-narration.mp3"
+    "audioSrc": "assets/audio/n1-m1-narration.mp3?v=2"
   }
 }
