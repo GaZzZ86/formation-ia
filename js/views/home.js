@@ -5,6 +5,7 @@
 import { el } from "../dom.js";
 import { navigate, modulePath, levelPath } from "../router.js";
 import { getModuleProgress, summarizeModules } from "../progress.js";
+import { appUrl } from "../base.js";
 
 /**
  * Rend la page d'accueil du parcours.
@@ -17,24 +18,37 @@ export function renderHome(catalog) {
   const published = (catalog.levels || []).flatMap((level) => level.modules || []).filter((item) => item.status === "published");
   const summary = summarizeModules(published);
 
+  const heroContent = el(
+    "div",
+    { class: "hero-content" },
+    el("p", { class: "kicker" }, "Parcours de formation"),
+    el("h1", {}, catalog.app?.name || "Formation IA"),
+    el("p", { class: "lede" }, catalog.app?.tagline || ""),
+    el(
+      "p",
+      { class: "muted" },
+      "Quatre niveaux et 37 modules. Chaque cours combine texte, schémas, narration vocale et une courte animation. Les exercices sont corrigés à l'avance, sans appel à une IA en ligne.",
+    ),
+    el(
+      "div",
+      { class: "progress-row" },
+      progressBar(summary.percent, "Progression globale"),
+      el("span", {}, `${summary.completed} / ${summary.published} modules publiés terminés`),
+    ),
+  );
+
+  const heroIllu = el("img", {
+    class: "hero-illustration",
+    src: appUrl("assets/svg/hero-illustration.svg"),
+    alt: "Illustration d'un réseau de neurones stylisé représentant l'apprentissage de l'IA",
+  });
+
   page.append(
     el(
       "section",
       { class: "hero" },
-      el("p", { class: "kicker" }, "Parcours de formation"),
-      el("h1", {}, catalog.app?.name || "Formation IA"),
-      el("p", { class: "lede" }, catalog.app?.tagline || ""),
-      el(
-        "p",
-        { class: "muted" },
-        "Quatre niveaux et 37 modules. Chaque cours combine texte, schémas, narration vocale et une courte animation. Les exercices sont corrigés à l'avance, sans appel à une IA en ligne.",
-      ),
-      el(
-        "div",
-        { class: "progress-row" },
-        progressBar(summary.percent, "Progression globale"),
-        el("span", {}, `${summary.completed} / ${summary.published} modules publiés terminés`),
-      ),
+      heroContent,
+      heroIllu,
     ),
   );
 
