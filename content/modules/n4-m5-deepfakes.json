@@ -18,7 +18,8 @@
         "type": "p",
         "text": "Les deepfakes sont des contenus audio ou vidéo générés ou modifiés par IA pour faire dire ou faire faire quelque chose à une personne. Ils rendent plus difficile de se fier uniquement à une image ou à un enregistrement."
       }
-    ]
+    ],
+    "audioSrc": "assets/audio/n4-m5-narration.mp3"
   },
   "sections": [
     {
@@ -59,9 +60,18 @@
       "type": "mcq",
       "title": "Face à une vidéo surprenante d'une personnalité, quelle est la meilleure première réaction ?",
       "choices": [
-        {"id": "a", "text": "La partager immédiatement."},
-        {"id": "b", "text": "Vérifier auprès de sources fiables avant de la considérer comme authentique."},
-        {"id": "c", "text": "Considérer qu'elle est forcément vraie parce qu'elle est réaliste."}
+        {
+          "id": "a",
+          "text": "La partager immédiatement."
+        },
+        {
+          "id": "b",
+          "text": "Vérifier auprès de sources fiables avant de la considérer comme authentique."
+        },
+        {
+          "id": "c",
+          "text": "Considérer qu'elle est forcément vraie parce qu'elle est réaliste."
+        }
       ],
       "correct": "b",
       "explain": "La vérification croisée est le réflexe le plus sûr."
@@ -87,7 +97,7 @@
     "next": "Les modules suivants abordent l'impact écologique, la gouvernance des données et la valeur."
   },
   "narration": {
-    "theme": "Sensibilisation aux deepfakes et réflexes de vérification.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n4-m5-narration.mp3"
   }
 }
