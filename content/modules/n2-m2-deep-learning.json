@@ -29,7 +29,7 @@
         "text": "Ce module explique ce que change le deep learning par rapport aux méthodes d'apprentissage automatique plus classiques, sans entrer dans les formules. Vous y verrez pourquoi il excelle sur le texte, l'image ou la voix, et pourquoi il n'est pas toujours le meilleur choix."
       }
     ],
-    "audioSrc": "assets/audio/n2-m2-narration.mp3"
+    "audioSrc": "assets/audio/n2-m2-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -186,6 +186,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n2-m2-narration.mp3"
+    "audioSrc": "assets/audio/n2-m2-narration.mp3?v=2"
   }
 }
