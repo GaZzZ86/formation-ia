@@ -180,7 +180,7 @@
           "number": "3.3",
           "title": "Évaluation des modèles",
           "durationMinutes": 25,
-          "status": "coming-soon"
+          "status": "published"
         },
         {
           "id": "n3-m4-open-source",
@@ -188,7 +188,7 @@
           "number": "3.4",
           "title": "Modèles open source (Qwen, Llama, Mistral, Gemma…)",
           "durationMinutes": 25,
-          "status": "coming-soon"
+          "status": "published"
         },
         {
           "id": "n3-m5-couts",
@@ -196,7 +196,7 @@
           "number": "3.5",
           "title": "Coûts et choix d'un modèle",
           "durationMinutes": 25,
-          "status": "coming-soon"
+          "status": "published"
         },
         {
           "id": "n3-m6-agents",
