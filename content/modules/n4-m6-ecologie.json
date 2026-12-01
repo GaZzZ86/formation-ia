@@ -18,7 +18,8 @@
         "type": "p",
         "text": "L'entraînement de grands modèles et, dans une moindre mesure, leur utilisation consomment de l'électricité et des ressources. Cet impact doit être mis en regard des bénéfices attendus et des alternatives."
       }
-    ]
+    ],
+    "audioSrc": "assets/audio/n4-m6-narration.mp3"
   },
   "sections": [
     {
@@ -58,9 +59,18 @@
       "type": "mcq",
       "title": "Quel levier réduit l'impact d'un usage quotidien ?",
       "choices": [
-        {"id": "a", "text": "Utiliser systématiquement le plus grand modèle disponible."},
-        {"id": "b", "text": "Choisir un modèle adapté à la tâche et limiter les tokens inutiles."},
-        {"id": "c", "text": "Relancer l'entraînement complet chaque semaine."}
+        {
+          "id": "a",
+          "text": "Utiliser systématiquement le plus grand modèle disponible."
+        },
+        {
+          "id": "b",
+          "text": "Choisir un modèle adapté à la tâche et limiter les tokens inutiles."
+        },
+        {
+          "id": "c",
+          "text": "Relancer l'entraînement complet chaque semaine."
+        }
       ],
       "correct": "b",
       "explain": "Adapter la taille du modèle et optimiser les requêtes réduit la consommation."
@@ -86,7 +96,7 @@
     "next": "Le module suivant traite de la gouvernance des données."
   },
   "narration": {
-    "theme": "Présentation factuelle de l'impact et des leviers de sobriété.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n4-m6-narration.mp3"
   }
 }
