@@ -25,7 +25,7 @@
         "text": "Un modèle, aussi sophistiqué soit-il, ne peut pas compenser complètement des données de mauvaise qualité. La qualité des données d'entraînement ou des documents utilisés en RAG conditionne fortement les résultats."
       }
     ],
-    "audioSrc": "assets/audio/n4-m8-narration.mp3"
+    "audioSrc": "assets/audio/n4-m8-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -104,6 +104,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n4-m8-narration.mp3"
+    "audioSrc": "assets/audio/n4-m8-narration.mp3?v=2"
   }
 }
