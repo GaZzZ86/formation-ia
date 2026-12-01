@@ -18,7 +18,8 @@
         "type": "p",
         "text": "Un modèle entraîné sur des données historiques peut reproduire, voire amplifier, les biais présents dans ces données. Ce n'est pas une fatalité, mais cela demande une attention explicite."
       }
-    ]
+    ],
+    "audioSrc": "assets/audio/n4-m2-narration.mp3"
   },
   "sections": [
     {
@@ -58,9 +59,18 @@
       "type": "mcq",
       "title": "Un modèle de recrutement entraîné sur les embauches passées risque surtout…",
       "choices": [
-        {"id": "a", "text": "De reproduire les biais historiques de recrutement."},
-        {"id": "b", "text": "D'être parfaitement équitable par construction."},
-        {"id": "c", "text": "De ne jamais pouvoir être utilisé."}
+        {
+          "id": "a",
+          "text": "De reproduire les biais historiques de recrutement."
+        },
+        {
+          "id": "b",
+          "text": "D'être parfaitement équitable par construction."
+        },
+        {
+          "id": "c",
+          "text": "De ne jamais pouvoir être utilisé."
+        }
       ],
       "correct": "a",
       "explain": "Les données historiques contiennent souvent des biais que le modèle apprend."
@@ -86,7 +96,7 @@
     "next": "Le module suivant traite de la propriété intellectuelle."
   },
   "narration": {
-    "theme": "Approche pragmatique des biais et de la responsabilité.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n4-m2-narration.mp3"
   }
 }
