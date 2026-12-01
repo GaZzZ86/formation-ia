@@ -25,7 +25,7 @@
         "text": "Le RAG (Retrieval-Augmented Generation) consiste à retrouver d'abord les passages pertinents dans vos documents, puis à les fournir au modèle de langage en contexte pour qu'il réponde en s'appuyant dessus. Cela permet d'utiliser des informations à jour ou internes sans réentraîner le modèle."
       }
     ],
-    "audioSrc": "assets/audio/n3-m1-narration.mp3"
+    "audioSrc": "assets/audio/n3-m1-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -118,6 +118,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n3-m1-narration.mp3"
+    "audioSrc": "assets/audio/n3-m1-narration.mp3?v=2"
   }
 }
