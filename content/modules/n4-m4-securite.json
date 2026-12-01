@@ -4,87 +4,89 @@
   "number": "4.4",
   "title": "La sécurité et l'IA",
   "durationMinutes": 25,
-  "status": "coming-soon",
-  "prerequisites": [
-    {
-      "id": "n2-m4-llm",
-      "label": "Module 2.4",
-      "required": false
-    },
-    {
-      "id": "n3-m6-agents",
-      "label": "Module 3.6 recommandé",
-      "required": false
-    }
-  ],
+  "status": "published",
+  "prerequisites": [],
   "objectives": [
-    "Identifier les risques typiques : fuite de données dans un prompt, consignes malveillantes, données altérées, usurpation, dépendance à un fournisseur",
-    "Appliquer des mesures de base : classification des données, outils approuvés, minimisation, journalisation",
-    "Relier sécurité de l'IA et sécurité informatique déjà en place"
-  ],
-  "plan": [
-    "L'IA agrandit la surface d'exposition, et crée de nouveaux gestes risqués",
-    "Ce que l'on ne doit pas coller dans un outil non validé",
-    "Manipulations du modèle et des documents qu'il lit, présentées côté défense seulement",
-    "Mesures concrètes pour une équipe"
+    "Identifier les principaux risques de sécurité liés aux systèmes d'IA",
+    "Comprendre les notions de prompt injection et de fuite de données",
+    "Connaître des mesures de protection de base"
   ],
   "hook": {
-    "title": "La sécurité et l'IA",
-    "blocks": [],
-    "video": {
-      "src": null,
-      "script": "Un salarié qui colle un contrat client dans un assistant grand public, et ce que cela implique, environ 60 à 75 secondes.",
-      "animation": null,
-      "title": "Vidéo à venir"
-    }
+    "title": "L'IA introduit de nouvelles surfaces d'attaque",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "En plus des risques classiques de cybersécurité, les systèmes d'IA ajoutent des vecteurs spécifiques : manipulation du prompt, exfiltration de données via le modèle, ou usage malveillant des capacités de génération."
+      }
+    ]
   },
   "sections": [
     {
       "id": "s1",
-      "title": "L'IA agrandit la surface d'exposition, et crée de nouveaux gestes risqués",
-      "blocks": []
+      "title": "Risques spécifiques",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Prompt injection : un utilisateur malveillant tente de faire ignorer les consignes du système.",
+            "Fuite de données : le modèle révèle des informations qu'il n'aurait pas dû voir ou mémoriser.",
+            "Usage détourné : génération de contenus malveillants ou contournement de filtres.",
+            "Dépendance à un fournisseur : risque si l'API change ou devient indisponible."
+          ]
+        }
+      ]
     },
     {
       "id": "s2",
-      "title": "Ce que l'on ne doit pas coller dans un outil non validé",
-      "blocks": []
-    },
-    {
-      "id": "s3",
-      "title": "Manipulations du modèle et des documents qu'il lit, présentées côté défense seulement",
-      "blocks": []
-    },
-    {
-      "id": "s4",
-      "title": "Mesures concrètes pour une équipe",
-      "blocks": []
+      "title": "Mesures de base",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Limiter les données envoyées au modèle, filtrer les entrées et sorties, journaliser les interactions sensibles, appliquer le principe du moindre privilège pour les agents, et prévoir une supervision humaine sur les actions critiques."
+        },
+        {
+          "type": "callout",
+          "text": "La sécurité d'un système d'IA se conçoit dès le départ, pas uniquement après un incident."
+        }
+      ]
     }
   ],
-  "examples": [],
   "exercises": [
     {
       "id": "ex1",
       "type": "mcq",
-      "title": "Quelles informations n'ont rien à faire dans un outil non validé ?"
-    },
-    {
-      "id": "ex2",
-      "type": "case",
-      "title": "Une fuite via les prompts, à analyser sous l'angle des causes et des mesures"
-    },
-    {
-      "id": "ex3",
-      "type": "cloze",
-      "title": "Rédiger trois règles simples d'une charte d'usage"
+      "title": "Qu'est-ce qu'une prompt injection ?",
+      "choices": [
+        {"id": "a", "text": "Une tentative de faire ignorer ou contourner les consignes du système via le prompt utilisateur."},
+        {"id": "b", "text": "Une technique d'optimisation des coûts."},
+        {"id": "c", "text": "Un type de fine-tuning."}
+      ],
+      "correct": "a",
+      "explain": "La prompt injection vise à manipuler le comportement du modèle via les entrées."
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "Envoyer l'intégralité d'une base de données confidentielle dans le contexte d'un LLM public est une pratique sans risque.",
+      "correct": false,
+      "explain": "Cela expose les données. Il faut minimiser ce qui est envoyé et privilégier des environnements maîtrisés."
+    }
+  ],
   "recap": {
-    "points": [],
-    "next": ""
+    "points": [
+      "Les systèmes d'IA ajoutent des risques spécifiques (prompt injection, fuites, usages détournés).",
+      "Il faut limiter les données exposées et contrôler les actions des agents.",
+      "La journalisation et la supervision humaine sont des protections importantes.",
+      "La sécurité se pense dès la conception."
+    ],
+    "next": "Les modules suivants abordent l'écologie, la gouvernance des données et la valeur."
   },
   "narration": {
-    "theme": "Sécurité accessible, uniquement sous l'angle de la prévention et des bonnes pratiques.",
+    "theme": "Sensibilisation aux risques de sécurité spécifiques à l'IA.",
     "audioSrc": null
   }
 }
