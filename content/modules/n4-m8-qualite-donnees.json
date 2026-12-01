@@ -24,7 +24,8 @@
         "type": "p",
         "text": "Un modèle, aussi sophistiqué soit-il, ne peut pas compenser complètement des données de mauvaise qualité. La qualité des données d'entraînement ou des documents utilisés en RAG conditionne fortement les résultats."
       }
-    ]
+    ],
+    "audioSrc": "assets/audio/n4-m8-narration.mp3"
   },
   "sections": [
     {
@@ -65,9 +66,18 @@
       "type": "mcq",
       "title": "Pourquoi des données obsolètes posent-elles problème ?",
       "choices": [
-        {"id": "a", "text": "Le modèle ou le RAG peut s'appuyer sur des informations qui ne sont plus valides."},
-        {"id": "b", "text": "Elles n'ont aucun impact."},
-        {"id": "c", "text": "Elles rendent toujours le modèle plus petit."}
+        {
+          "id": "a",
+          "text": "Le modèle ou le RAG peut s'appuyer sur des informations qui ne sont plus valides."
+        },
+        {
+          "id": "b",
+          "text": "Elles n'ont aucun impact."
+        },
+        {
+          "id": "c",
+          "text": "Elles rendent toujours le modèle plus petit."
+        }
       ],
       "correct": "a",
       "explain": "Des données périmées conduisent à des réponses incorrectes ou dépassées."
@@ -93,7 +103,7 @@
     "next": "Le module suivant aborde les cas d'usage et le ROI."
   },
   "narration": {
-    "theme": "Importance de la qualité des données.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n4-m8-narration.mp3"
   }
 }
