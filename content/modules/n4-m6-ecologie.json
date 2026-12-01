@@ -4,87 +4,89 @@
   "number": "4.6",
   "title": "L'impact écologique de l'IA",
   "durationMinutes": 20,
-  "status": "coming-soon",
-  "prerequisites": [
-    {
-      "id": "n2-m4-llm",
-      "label": "Module 2.4",
-      "required": false
-    },
-    {
-      "id": "n3-m5-couts",
-      "label": "Module 3.5 recommandé",
-      "required": false
-    }
-  ],
+  "status": "published",
+  "prerequisites": [],
   "objectives": [
-    "Distinguer l'empreinte de l'entraînement, de l'inférence et du matériel (serveurs, terminaux)",
-    "Comprendre que les ordres de grandeur varient fortement selon le modèle, le matériel et le volume d'usage, sans chiffres inventés",
-    "Identifier des leviers : modèle plus petit adapté à la tâche, moins d'appels inutiles, allongement de la vie des équipements"
-  ],
-  "plan": [
-    "Où se situe l'impact : calcul, électricité, matériel, refroidissement",
-    "Entraînement plus rare mais intense, inférence plus répandue : deux logiques",
-    "Pourquoi les chiffres publiés divergent",
-    "Leviers d'un usage plus sobre en organisation"
+    "Comprendre les principaux postes d'impact environnemental de l'IA",
+    "Distinguer entraînement et inférence",
+    "Identifier des leviers de sobriété"
   ],
   "hook": {
-    "title": "L'impact écologique de l'IA",
-    "blocks": [],
-    "video": {
-      "src": null,
-      "script": "Deux manières de traiter une tâche simple, petit modèle adapté ou grand modèle systématique, environ 45 à 60 secondes.",
-      "animation": null,
-      "title": "Vidéo à venir"
-    }
+    "title": "L'IA a un coût énergétique",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "L'entraînement de grands modèles et, dans une moindre mesure, leur utilisation consomment de l'électricité et des ressources. Cet impact doit être mis en regard des bénéfices attendus et des alternatives."
+      }
+    ]
   },
   "sections": [
     {
       "id": "s1",
-      "title": "Où se situe l'impact : calcul, électricité, matériel, refroidissement",
-      "blocks": []
+      "title": "Où se situe l'impact",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "L'entraînement initial d'un grand modèle est très consommateur. L'inférence (l'usage quotidien) l'est moins par requête, mais le volume d'usage peut rendre le total significatif. La fabrication du matériel (GPU) a également un impact."
+        }
+      ]
     },
     {
       "id": "s2",
-      "title": "Entraînement plus rare mais intense, inférence plus répandue : deux logiques",
-      "blocks": []
-    },
-    {
-      "id": "s3",
-      "title": "Pourquoi les chiffres publiés divergent",
-      "blocks": []
-    },
-    {
-      "id": "s4",
-      "title": "Leviers d'un usage plus sobre en organisation",
-      "blocks": []
+      "title": "Leviers de sobriété",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Choisir le plus petit modèle suffisant pour la tâche.",
+            "Éviter les requêtes inutiles et optimiser les prompts et le contexte.",
+            "Mutualiser les usages et mettre en cache lorsque c'est pertinent.",
+            "Questionner la nécessité réelle du cas d'usage."
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "La sobriété commence par se demander si l'IA est vraiment la bonne solution pour le problème."
+        }
+      ]
     }
   ],
-  "examples": [],
   "exercises": [
     {
       "id": "ex1",
       "type": "mcq",
-      "title": "Quels leviers un utilisateur ou un chef de projet peut actionner ?"
-    },
-    {
-      "id": "ex2",
-      "type": "case",
-      "title": "Un déploiement d'assistant pour toute l'entreprise, sans politique d'usage"
-    },
-    {
-      "id": "ex3",
-      "type": "match",
-      "title": "Classer des gestes selon leur effet probable"
+      "title": "Quel levier réduit l'impact d'un usage quotidien ?",
+      "choices": [
+        {"id": "a", "text": "Utiliser systématiquement le plus grand modèle disponible."},
+        {"id": "b", "text": "Choisir un modèle adapté à la tâche et limiter les tokens inutiles."},
+        {"id": "c", "text": "Relancer l'entraînement complet chaque semaine."}
+      ],
+      "correct": "b",
+      "explain": "Adapter la taille du modèle et optimiser les requêtes réduit la consommation."
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "L'impact environnemental de l'IA se limite à l'entraînement des modèles ; l'usage quotidien est négligeable.",
+      "correct": false,
+      "explain": "L'inférence à grande échelle a également un impact non négligeable."
+    }
+  ],
   "recap": {
-    "points": [],
-    "next": ""
+    "points": [
+      "L'entraînement est très consommateur ; l'inférence l'est moins par requête mais s'accumule.",
+      "Choisir le bon modèle et optimiser les usages sont des leviers efficaces.",
+      "La question de la nécessité du cas d'usage fait partie de la sobriété.",
+      "L'impact doit être mis en balance avec les bénéfices attendus."
+    ],
+    "next": "Le module suivant traite de la gouvernance des données."
   },
   "narration": {
-    "theme": "Factuelle, ni minimisation ni catastrophisme ; le cours s'abstient de chiffres non sourcés.",
+    "theme": "Présentation factuelle de l'impact et des leviers de sobriété.",
     "audioSrc": null
   }
 }
