@@ -4,87 +4,90 @@
   "number": "4.10",
   "title": "Conduite du changement et impact sur les métiers",
   "durationMinutes": 25,
-  "status": "coming-soon",
-  "prerequisites": [
-    {
-      "id": "n1-m5-quotidien",
-      "label": "Module 1.5",
-      "required": false
-    },
-    {
-      "id": "n4-m9-roi",
-      "label": "Module 4.9 recommandé",
-      "required": false
-    }
-  ],
+  "status": "published",
+  "prerequisites": [],
   "objectives": [
-    "Anticiper les impacts sur les tâches, les compétences et l'organisation, au-delà de l'outil",
-    "Identifier leviers d'adoption et freins typiques : peur, surcharge, manque de sens, qualité irrégulière",
-    "Esquisser un plan simple : sponsors, pilotes, formation, règles d'usage, écoute des équipes"
-  ],
-  "plan": [
-    "L'outil ne change rien si le travail ne change pas",
-    "Ce qui se transforme dans un métier, avec des exemples : support, RH, marketing, finance",
-    "Résistances et conditions de confiance",
-    "Un plan d'accompagnement réaliste"
+    "Comprendre les impacts organisationnels de l'introduction de l'IA",
+    "Identifier les freins et les leviers d'adoption",
+    "Savoir accompagner les équipes"
   ],
   "hook": {
-    "title": "Conduite du changement et impact sur les métiers",
-    "blocks": [],
-    "video": {
-      "src": null,
-      "script": "Un déploiement brutal face à un pilote accompagné, et les écarts d'adoption, environ 60 secondes.",
-      "animation": null,
-      "title": "Vidéo à venir"
-    }
+    "title": "La technique ne suffit pas",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Même un outil d'IA techniquement réussi peut échouer s'il n'est pas adopté. La conduite du changement, la formation et la clarté sur l'évolution des métiers sont déterminantes."
+      }
+    ]
   },
   "sections": [
     {
       "id": "s1",
-      "title": "L'outil ne change rien si le travail ne change pas",
-      "blocks": []
+      "title": "Impacts typiques",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Certaines tâches répétitives diminuent, d'autres apparaissent (supervision, validation, prompt engineering, gouvernance). Les métiers évoluent plus qu'ils ne disparaissent dans la plupart des cas observés à ce jour."
+        }
+      ]
     },
     {
       "id": "s2",
-      "title": "Ce qui se transforme dans un métier, avec des exemples : support, RH, marketing, finance",
-      "blocks": []
-    },
-    {
-      "id": "s3",
-      "title": "Résistances et conditions de confiance",
-      "blocks": []
-    },
-    {
-      "id": "s4",
-      "title": "Un plan d'accompagnement réaliste",
-      "blocks": []
+      "title": "Leviers d'adoption",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Impliquer les utilisateurs dès le cadrage.",
+            "Former et accompagner, pas seulement déployer.",
+            "Clarifier ce qui change et ce qui ne change pas dans les responsabilités.",
+            "Mesurer l'adoption réelle, pas seulement le déploiement technique.",
+            "Prévoir des espaces pour remonter les difficultés."
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "L'adoption est un projet en soi, pas un effet secondaire automatique de la technique."
+        }
+      ]
     }
   ],
-  "examples": [],
   "exercises": [
     {
       "id": "ex1",
-      "type": "case",
-      "title": "Un outil imposé sans formation, à diagnostiquer"
-    },
-    {
-      "id": "ex2",
       "type": "mcq",
-      "title": "Quelles actions favorisent une adoption durable ?"
-    },
-    {
-      "id": "ex3",
-      "type": "cloze",
-      "title": "Message de lancement à une équipe"
+      "title": "Quel est un facteur fréquent d'échec d'un projet d'IA en entreprise ?",
+      "choices": [
+        {"id": "a", "text": "Négliger l'accompagnement des utilisateurs et la conduite du changement."},
+        {"id": "b", "text": "Avoir trop bien cadré le cas d'usage."},
+        {"id": "c", "text": "Former les équipes."}
+      ],
+      "correct": "a",
+      "explain": "La dimension humaine et organisationnelle est souvent sous-estimée."
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "Dès qu'un outil d'IA est techniquement disponible, les équipes l'adoptent naturellement et correctement.",
+      "correct": false,
+      "explain": "L'adoption nécessite formation, accompagnement et clarification des rôles."
+    }
+  ],
   "recap": {
-    "points": [],
-    "next": ""
+    "points": [
+      "L'introduction de l'IA modifie des tâches et des responsabilités.",
+      "La conduite du changement est essentielle au succès.",
+      "Impliquer, former et mesurer l'adoption réelle sont des leviers clés.",
+      "La technique seule ne garantit pas l'usage."
+    ],
+    "next": "Le dernier module traite spécifiquement de l'impact sur le métier de développeur."
   },
   "narration": {
-    "theme": "Humaine et organisationnelle, respectueuse des métiers.",
+    "theme": "Dimension humaine et organisationnelle de l'adoption de l'IA.",
     "audioSrc": null
   }
 }
