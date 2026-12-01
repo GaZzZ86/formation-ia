@@ -1,1 +1,397 @@
-See full content in previous local file - this is a placeholder to fix, but I will use proper method
+{
+  "id": "n1-m1-generalites",
+  "levelId": "n1",
+  "number": "1.1",
+  "title": "Généralités et histoire de l'IA",
+  "durationMinutes": 25,
+  "status": "published",
+  "prerequisites": [],
+  "objectives": [
+    "Situer l'IA dans son histoire, des premiers travaux à l'essor de l'IA générative",
+    "Distinguer les vagues successives : systèmes experts, apprentissage automatique, deep learning, IA générative",
+    "Relier les annonces actuelles à des cycles déjà connus : promesses, hivers, reprises"
+  ],
+  "hook": {
+    "title": "Une nouveauté qui a déjà plusieurs hivers derrière elle",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Depuis la fin de l'année 2022, beaucoup d'organisations ont l'impression que l'intelligence artificielle vient d'apparaître. Les assistants conversationnels ont rendu visible, en quelques semaines, une technique que des laboratoires et des entreprises travaillaient depuis des décennies."
+      },
+      {
+        "type": "p",
+        "text": "Ce module vous donne des repères. Vous n'avez pas besoin de retenir toutes les dates. Vous devez surtout reconnaître un rythme déjà vu : une promesse forte, des financements, une déception, puis une reprise sur des bases plus solides. Ce rythme n'enlève rien à l'intérêt des outils actuels. Il vous aide à les regarder sans naïveté."
+      }
+    ],
+    "video": {
+      "src": null,
+      "animation": "timeline-1956",
+      "title": "Frise animée des grandes dates",
+      "script": "Frise animée d'environ 60 secondes, de 1950 et 1956 jusqu'à l'arrivée des assistants grand public en 2022, en passant par les hivers de l'IA, Deep Blue, AlexNet et les transformers."
+    }
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Qu'appelle-t-on intelligence artificielle ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Le terme « intelligence artificielle » est proposé au milieu des années 1950, autour de la conférence d'été organisée à Dartmouth en 1956 par John McCarthy, Marvin Minsky, Nathaniel Rochester et Claude Shannon. L'ambition affichée était de faire exécuter par des machines des tâches que l'on associe d'ordinaire à l'intelligence humaine : raisonner, apprendre, percevoir, dialoguer."
+        },
+        {
+          "type": "p",
+          "text": "Cette définition est large, et c'est précisément ce qui la rend glissante. Un filtre anti-spam, un moteur de recommandation, un système expert des années 1980 et un assistant qui rédige un e-mail relèvent tous, selon les contextes, de « l'IA ». En entreprise, le mot sert parfois de label marketing plus que de description technique."
+        },
+        {
+          "type": "figure",
+          "src": "assets/svg/waves-modern.svg",
+          "alt": "Courbe stylisée des vagues successives de l'IA, de 1956 à 2022",
+          "caption": "Les promesses montent, refluent, puis reprennent sur de nouvelles bases. Le rythme n'est pas nouveau."
+        },
+        {
+          "type": "p",
+          "text": "Pour travailler sérieusement, il est plus utile de demander : quelle tâche est automatisée, à partir de quelles données ou de quelles règles, et avec quelle garantie ? Nous reviendrons sur les familles d'approches dans le module 1.3. Retenez déjà qu'il n'existe pas une seule IA, mais un ensemble de méthodes, dont les plus visibles aujourd'hui sont génératives."
+        },
+        {
+          "type": "callout",
+          "text": "Dans ce parcours, « IA » désigne l'ensemble des techniques informatiques conçues pour réaliser des tâches qui, autrement, demanderaient une forme de jugement, de perception ou de langage. Lorsque nous parlons d'IA générative, nous le précisons."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Repères historiques : de Turing à Dartmouth, puis aux systèmes experts",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "En 1950, Alan Turing publie « Computing Machinery and Intelligence » et pose une question devenue célèbre : une machine peut-elle penser ? Il y propose un test de conversation, souvent appelé test de Turing, qui déplace le débat vers un critère observable : peut-on distinguer, par le seul dialogue, une machine d'un humain ?"
+        },
+        {
+          "type": "p",
+          "text": "Les années 1950 et 1960 voient des programmes pionniers, comme le Logic Theorist d'Allen Newell et Herbert Simon, capables de démontrer certains théorèmes. L'optimisme est alors très élevé. On imagine des progrès rapides vers une intelligence générale. Les ressources de calcul et de données de l'époque, ainsi que la difficulté réelle des problèmes, ne suivent pas ces espoirs."
+        },
+        {
+          "type": "p",
+          "text": "Au Royaume-Uni, le rapport Lighthill de 1973 dresse un bilan sévère de certains programmes de recherche. Dans plusieurs pays, les financements se contractent. On parle plus tard d'un premier « hiver » de l'IA : non pas la disparition des travaux, mais un reflux des promesses et des budgets."
+        },
+        {
+          "type": "p",
+          "text": "Dans les années 1970 et 1980, une autre approche gagne les organisations : les systèmes experts. On encode le savoir de spécialistes sous forme de règles. MYCIN, conçu dans les années 1970 pour aider au diagnostic d'infections, est un exemple souvent cité dans les manuels. Dans l'industrie, des systèmes comme XCON, utilisé par Digital Equipment Corporation pour configurer des commandes, ont montré qu'une IA « à règles » pouvait avoir une valeur opérationnelle."
+        },
+        {
+          "type": "p",
+          "text": "Ces systèmes sont coûteux à maintenir : chaque exception métier devient une nouvelle règle, et le monde réel en produit beaucoup. À la fin des années 1980 et au début des années 1990, l'enthousiasme retombe à nouveau. C'est le second hiver souvent décrit dans les histoires de l'IA."
+        },
+        {
+          "type": "figure",
+          "src": "assets/svg/timeline.svg",
+          "alt": "Frise des jalons de l'intelligence artificielle, de 1950 à 2022.",
+          "caption": "Les dates sont des repères. Entre elles, la recherche et l'industrie n'ont jamais complètement cessé."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Le tournant de l'apprentissage automatique et du deep learning",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Parallèlement aux règles, une autre idée s'impose progressivement : au lieu d'écrire toutes les consignes, on laisse un programme ajuster ses paramètres à partir d'exemples. C'est le cœur de l'apprentissage automatique (machine learning). Les méthodes statistiques, les arbres, les SVM ou les forêts aléatoires ont longtemps suffi, et suffisent encore, à de nombreux problèmes d'entreprise : scoring, détection d'anomalies, prévision."
+        },
+        {
+          "type": "p",
+          "text": "En 1997, Deep Blue, un système d'IBM spécialisé dans les échecs, bat Garry Kasparov en match officiel. L'événement marque les esprits. Il ne s'agit pas encore de l'IA générative d'aujourd'hui, mais d'une recherche combinatoire très spécialisée, avec une puissance de calcul importante et une connaissance fine du jeu. La leçon utile est déjà là : une machine peut dépasser un expert humain sur une tâche étroite, sans « comprendre » le monde."
+        },
+        {
+          "type": "p",
+          "text": "Le tournant le plus cité des années 2010 concerne la perception. En 2012, le réseau AlexNet, présenté par Alex Krizhevsky, Ilya Sutskever et Geoffrey Hinton, obtient un résultat remarquable au défi ImageNet. L'architecture s'appuie sur des réseaux de neurones profonds et sur le calcul parallèle (GPU). Cette démonstration relance fortement l'intérêt pour le deep learning, en particulier pour l'image, puis pour la parole et la langue."
+        },
+        {
+          "type": "p",
+          "text": "Cette période change la donne pratique : des tâches autrefois réservées à des règles fragiles (lire un document scanné, transcrire de la voix, détecter un objet) deviennent abordables, à condition d'avoir des données, du calcul et une évaluation honnête. Elle prépare aussi, sans que le grand public s'en aperçoive encore, les modèles de langage."
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "L'emballement génératif depuis 2017, et surtout depuis 2022",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "En 2017, l'article « Attention Is All You Need », signé Ashish Vaswani et ses coauteurs, décrit l'architecture transformer. L'idée centrale, que le niveau 2 expliquera sans mathématiques, est de mieux tenir compte des relations entre les éléments d'une séquence. Cette architecture devient le socle de nombreux grands modèles de langage."
+        },
+        {
+          "type": "p",
+          "text": "Les années suivantes voient s'enchaîner des modèles de plus en plus capables de générer du texte, puis des images. En 2020, OpenAI publie GPT-3, un modèle de langage de grande taille — l'article mentionne 175 milliards de paramètres. Le 30 novembre 2022, le même éditeur met en ligne ChatGPT, une interface conversationnelle accessible au plus grand nombre. L'adoption est extrêmement rapide, et d'autres assistants suivent."
+        },
+        {
+          "type": "p",
+          "text": "Ce moment n'invente pas l'IA. Il change l'interface : on parle à un modèle dans un langage naturel, et l'on obtient un texte, un plan, un bout de code, parfois une image. La facilité d'accès explique une partie de l'emballement. Elle explique aussi un risque : prendre une réponse fluide pour une réponse sûre."
+        },
+        {
+          "type": "callout",
+          "text": "Les noms de produits évoluent vite. Dans ce parcours, nous privilégions les familles d'outils et les principes, et nous datons les jalons lorsqu'ils sont bien établis. Un classement d'assistants de 2024 ou 2025 ne doit pas être gravé dans un cours comme une vérité durable.",
+          "tone": "warning"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Ce que cette histoire change pour un professionnel aujourd'hui",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Trois leçons se dégagent, plus utiles qu'une liste de dates."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Les vagues se répètent. Une démonstration impressionnante n'est pas encore un usage industriel fiable, maintenable et gouverné.",
+            "Les approches s'empilent plus qu'elles ne s'annulent. Les règles métier, les modèles prédictifs classiques et la génération peuvent coexister dans le même logiciel.",
+            "Le goulot d'étranglement n'est pas seulement technique. Il est aussi documentaire, organisationnel et juridique : données, relecture, responsabilité."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Lorsque vous entendez qu'un outil « va tout remplacer », souvenez-vous des systèmes experts et des hivers. Lorsque vous entendez que « ce n'est qu'une mode », souvenez-vous qu'après chaque reflux, certaines méthodes sont restées, mieux cernées. Votre rôle, dans ce parcours, est d'apprendre à situer un usage : utile, à encadrer, ou inadapté."
+        },
+        {
+          "type": "p",
+          "text": "Les modules suivants construisent le vocabulaire, distinguent les types d'IA, puis entrent dans l'IA générative, ses limites et le phénomène des hallucinations."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "title": "Un article enthousiaste des années 1980, et un discours actuel",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Dans les années 1980, la presse économique et les revues techniques ont parfois présenté les systèmes experts comme le seuil d'une révolution administrative et industrielle imminente. Certains déploiements ont réellement créé de la valeur. Beaucoup d'autres se sont heurtés au coût de maintenance des règles et à la difficulté de saisir le savoir humain."
+        },
+        {
+          "type": "p",
+          "text": "Aujourd'hui, des formulations très proches circulent à propos des assistants génératifs : gain de temps immédiat, remplacement de tâches entières, bascule inévitable. La bonne lecture n'est ni le rejet, ni l'adhésion automatique. C'est la question : sur quelle tâche précise, avec quelle relecture, et après quel pilote mesuré ?"
+        }
+      ]
+    },
+    {
+      "title": "Deep Blue n'est pas ChatGPT",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "On compare parfois toute IA à une machine qui « bat des champions ». Deep Blue était conçu pour les échecs. Un assistant génératif de 2022 ou 2023 est conçu pour poursuivre du langage, sur des tâches très variées, sans garantir l'exactitude. Les deux peuvent impressionner. Ils ne règlent pas le même problème, et leurs erreurs n'ont pas la même forme."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "match",
+      "title": "Associer un jalon à sa période",
+      "lead": "Reliez chaque jalon à la période ou à la date la plus juste.",
+      "instruction": "Cliquez d'abord sur un jalon, puis sur la période correspondante.",
+      "left": [
+        {
+          "id": "dartmouth",
+          "text": "Conférence de Dartmouth"
+        },
+        {
+          "id": "lighthill",
+          "text": "Rapport Lighthill, souvent associé à un premier hiver"
+        },
+        {
+          "id": "alexnet",
+          "text": "AlexNet au défi ImageNet"
+        },
+        {
+          "id": "attention",
+          "text": "Article « Attention Is All You Need »"
+        },
+        {
+          "id": "chatgpt",
+          "text": "Mise en ligne de ChatGPT"
+        }
+      ],
+      "right": [
+        {
+          "id": "y1956",
+          "text": "1956"
+        },
+        {
+          "id": "y1973",
+          "text": "1973"
+        },
+        {
+          "id": "y2012",
+          "text": "2012"
+        },
+        {
+          "id": "y2017",
+          "text": "2017"
+        },
+        {
+          "id": "y2022",
+          "text": "30 novembre 2022"
+        }
+      ],
+      "pairs": {
+        "dartmouth": "y1956",
+        "lighthill": "y1973",
+        "alexnet": "y2012",
+        "attention": "y2017",
+        "chatgpt": "y2022"
+      },
+      "explain": "Ces dates sont des repères établis. Elles ne racontent pas toute la recherche, mais elles structurent le récit des vagues successives."
+    },
+    {
+      "id": "ex2",
+      "type": "order",
+      "title": "Remettre les vagues dans l'ordre",
+      "instruction": "Ordonnez ces épisodes, du plus ancien au plus récent.",
+      "items": [
+        {
+          "id": "gen",
+          "text": "Assistants génératifs grand public"
+        },
+        {
+          "id": "winter",
+          "text": "Premier reflux important des financements (années 1970)"
+        },
+        {
+          "id": "dart",
+          "text": "Formalisation du champ à Dartmouth"
+        },
+        {
+          "id": "dl",
+          "text": "Percée visible du deep learning en vision (AlexNet)"
+        },
+        {
+          "id": "expert",
+          "text": "Essor des systèmes experts en organisation"
+        }
+      ],
+      "correctOrder": [
+        "dart",
+        "winter",
+        "expert",
+        "dl",
+        "gen"
+      ],
+      "explain": "Dartmouth ouvre le champ, un premier hiver suit les promesses trop rapides, les systèmes experts marquent les années 1970-1980, le deep learning s'impose dans les années 2010, l'interface générative grand public arrive surtout à partir de 2022."
+    },
+    {
+      "id": "ex3",
+      "type": "case",
+      "title": "Lire un discours enthousiaste avec un peu d'histoire",
+      "scenario": "Une note interne affirme : « L'IA générative va remplacer d'ici un an la plupart des rédactions et des analyses dans l'entreprise, comme l'ont déjà fait les systèmes experts dans les années 1980, avec un succès total. »",
+      "question": "Quelle lecture est la plus juste ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "L'affirmation est exacte : les systèmes experts ont tout remplacé, et l'IA générative fera de même."
+        },
+        {
+          "id": "b",
+          "text": "L'affirmation mélange une analogie historique mal posée et une promesse trop générale : certains usages créeront de la valeur, mais ni le passé ni le présent ne justifient un remplacement quasi total à un an."
+        },
+        {
+          "id": "c",
+          "text": "Il faut ignorer l'IA générative, puisque les hivers passés prouvent que tout cela disparaîtra."
+        }
+      ],
+      "correct": "b",
+      "explain": "Les systèmes experts n'ont pas « tout remplacé », et les hivers n'ont pas tout effacé. Un discours utile parle de tâches précises, de pilotes et de relecture, pas d'un basculement total à échéance courte."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "title": "Où le terme « intelligence artificielle » se formalise-t-il comme projet de recherche ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Dans l'article de Turing de 1950 exclusivement."
+        },
+        {
+          "id": "b",
+          "text": "Autour de la conférence de Dartmouth, en 1956."
+        },
+        {
+          "id": "c",
+          "text": "Lors de la mise en ligne de ChatGPT, en 2022."
+        }
+      ],
+      "correct": "b",
+      "explain": "Turing pose une question fondatrice en 1950, mais le terme et le programme de recherche se formalisent notamment à Dartmouth en 1956."
+    },
+    {
+      "id": "q2",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "Un « hiver de l'IA » désigne une période où toute recherche a cessé.",
+      "correct": false,
+      "explain": "Un hiver désigne surtout un reflux des promesses, des financements et de la visibilité. Des travaux se sont poursuivis, parfois sous d'autres noms."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "title": "Quel événement de 2012 est souvent cité comme un tournant du deep learning en vision ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "La victoire de Deep Blue contre Kasparov."
+        },
+        {
+          "id": "b",
+          "text": "Le résultat d'AlexNet au défi ImageNet."
+        },
+        {
+          "id": "c",
+          "text": "La publication de GPT-3."
+        }
+      ],
+      "correct": "b",
+      "explain": "Deep Blue date de 1997, GPT-3 de 2020. AlexNet, en 2012, marque une percée très commentée en reconnaissance d'images."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "title": "Que change surtout l'arrivée des assistants conversationnels grand public en 2022 ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Elle invente l'intelligence artificielle, jusqu'alors inexistante."
+        },
+        {
+          "id": "b",
+          "text": "Elle rend visible et facile d'accès une génération de texte à partir d'un langage naturel, sans garantir l'exactitude."
+        },
+        {
+          "id": "c",
+          "text": "Elle rend inutiles toutes les approches antérieures (règles, modèles prédictifs)."
+        }
+      ],
+      "correct": "b",
+      "explain": "L'IA existait déjà. Ce qui change massivement, c'est l'interface et la diffusion, pas l'effacement des autres méthodes."
+    }
+  ],
+  "recap": {
+    "points": [
+      "L'IA est un champ ancien, formalisé notamment à Dartmouth en 1956, après des questions posées dès 1950 par Turing.",
+      "L'histoire avance par vagues : systèmes experts, hivers, apprentissage automatique, deep learning, puis IA générative visible au grand public à partir de 2022.",
+      "Une démonstration impressionnante n'est pas encore un usage fiable. Les approches s'empilent plus qu'elles ne se remplacent.",
+      "Votre réflexe utile : quelle tâche, quelles données ou règles, quelle garantie, quelle relecture ?"
+    ],
+    "next": "Le module 1.2 pose le vocabulaire de base, pour parler de modèle, d'inférence, de token ou de prompt sans malentendu."
+  },
+  "narration": {
+    "theme": "Une promenade dans le temps, au ton posé, pour dédramatiser l'impression de nouveauté absolue.",
+    "audioSrc": null
+  }
+}
