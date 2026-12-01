@@ -24,7 +24,8 @@
         "type": "p",
         "text": "Les modèles de diffusion et les modèles multimodaux permettent aujourd'hui de générer des images réalistes à partir d'une simple description textuelle. La génération de vidéos progresse rapidement, même si elle reste plus coûteuse et moins contrôlable."
       }
-    ]
+    ],
+    "audioSrc": "assets/audio/n2-m8-narration.mp3"
   },
   "sections": [
     {
@@ -83,9 +84,18 @@
       "type": "mcq",
       "title": "Quel est un risque spécifique de la génération d'images ?",
       "choices": [
-        {"id": "a", "text": "Les modèles ne peuvent jamais produire d'images réalistes."},
-        {"id": "b", "text": "Production possible de deepfakes et questions de droits sur les données d'entraînement."},
-        {"id": "c", "text": "Les images générées sont toujours parfaitement cohérentes."}
+        {
+          "id": "a",
+          "text": "Les modèles ne peuvent jamais produire d'images réalistes."
+        },
+        {
+          "id": "b",
+          "text": "Production possible de deepfakes et questions de droits sur les données d'entraînement."
+        },
+        {
+          "id": "c",
+          "text": "Les images générées sont toujours parfaitement cohérentes."
+        }
       ],
       "correct": "b",
       "explain": "Les questions de droits et de désinformation sont centrales avec ces outils."
@@ -111,7 +121,7 @@
     "next": "Le dernier module du niveau 2 aborde la synthèse et la reconnaissance vocale."
   },
   "narration": {
-    "theme": "Présentation des capacités et des limites de la génération visuelle.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n2-m8-narration.mp3"
   }
 }
