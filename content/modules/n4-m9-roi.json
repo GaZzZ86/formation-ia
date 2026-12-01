@@ -19,7 +19,7 @@
         "text": "Beaucoup de projets d'IA commencent par une démo impressionnante et peinent ensuite à démontrer une valeur durable. Un bon cadrage dès le départ augmente fortement les chances de succès."
       }
     ],
-    "audioSrc": "assets/audio/n4-m9-narration.mp3"
+    "audioSrc": "assets/audio/n4-m9-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -98,6 +98,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n4-m9-narration.mp3"
+    "audioSrc": "assets/audio/n4-m9-narration.mp3?v=2"
   }
 }
