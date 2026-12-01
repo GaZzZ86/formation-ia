@@ -25,7 +25,7 @@
         "text": "Un agent est un système qui peut, à partir d'un objectif, décider d'utiliser des outils (recherche, calcul, appel d'API, envoi d'e-mail…) et enchaîner plusieurs actions. Ce n'est plus seulement un chat qui répond."
       }
     ],
-    "audioSrc": "assets/audio/n3-m6-narration.mp3"
+    "audioSrc": "assets/audio/n3-m6-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -97,6 +97,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n3-m6-narration.mp3"
+    "audioSrc": "assets/audio/n3-m6-narration.mp3?v=2"
   }
 }
