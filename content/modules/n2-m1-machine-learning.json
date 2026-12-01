@@ -35,7 +35,7 @@
       "title": "Trier des e-mails : règles vs apprentissage",
       "script": "Animation courte montrant d'abord une liste de règles qui se complexifie, puis un système qui s'améliore en voyant des exemples étiquetés."
     },
-    "audioSrc": "assets/audio/n2-m1-narration.mp3"
+    "audioSrc": "assets/audio/n2-m1-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -290,6 +290,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n2-m1-narration.mp3"
+    "audioSrc": "assets/audio/n2-m1-narration.mp3?v=2"
   }
 }
