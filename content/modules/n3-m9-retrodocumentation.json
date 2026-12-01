@@ -18,7 +18,8 @@
         "type": "p",
         "text": "La rétrodocumentation consiste à produire ou à mettre à jour de la documentation à partir du code existant. L'IA peut accélérer fortement cette tâche, à condition de garder un contrôle humain."
       }
-    ]
+    ],
+    "audioSrc": "assets/audio/n3-m9-narration.mp3"
   },
   "sections": [
     {
@@ -52,9 +53,18 @@
       "type": "mcq",
       "title": "Quelle est la bonne attitude face à de la documentation générée par IA ?",
       "choices": [
-        {"id": "a", "text": "La publier directement."},
-        {"id": "b", "text": "La relire et la valider par une personne qui connaît le code."},
-        {"id": "c", "text": "Ne jamais l'utiliser."}
+        {
+          "id": "a",
+          "text": "La publier directement."
+        },
+        {
+          "id": "b",
+          "text": "La relire et la valider par une personne qui connaît le code."
+        },
+        {
+          "id": "c",
+          "text": "Ne jamais l'utiliser."
+        }
       ],
       "correct": "b",
       "explain": "La relecture humaine reste indispensable."
@@ -80,7 +90,7 @@
     "next": "Le dernier module du niveau 3 aborde MLOps et LLMOps."
   },
   "narration": {
-    "theme": "Usages et précautions de la rétrodocumentation assistée.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n3-m9-narration.mp3"
   }
 }
