@@ -4,87 +4,83 @@
   "number": "3.9",
   "title": "Rétrodocumentation",
   "durationMinutes": 20,
-  "status": "coming-soon",
-  "prerequisites": [
-    {
-      "id": "n2-m7-prompts",
-      "label": "Module 2.7",
-      "required": false
-    },
-    {
-      "id": "n3-m8-vibe-coding",
-      "label": "Module 3.8 recommandé",
-      "required": false
-    }
-  ],
+  "status": "published",
+  "prerequisites": [],
   "objectives": [
-    "Définir la rétrodocumentation assistée : partir du code, des tickets ou des écrans existants pour produire une documentation",
-    "Savoir ce que l'IA fait bien (brouillon, structure, synthèse) et ce qu'il faut valider (règles métier, cas limites)",
-    "Organiser une démarche : sources, public de la documentation, relecture par un expert"
-  ],
-  "plan": [
-    "Documenter ce qui existe déjà, un besoin fréquent",
-    "Les sources utiles, et celles qui manquent",
-    "Produire un brouillon, puis le faire valider",
-    "Limites : une documentation fluide peut être fausse ou incomplète"
+    "Comprendre l'intérêt de la rétrodocumentation assistée par IA",
+    "Savoir ce que l'on peut automatiser et ce qui doit rester humain",
+    "Identifier les limites et les risques"
   ],
   "hook": {
-    "title": "Rétrodocumentation",
-    "blocks": [],
-    "video": {
-      "src": null,
-      "script": "Un extrait de code ou d'écran transformé en paragraphe de documentation, avec une erreur volontaire à repérer, environ 45 à 60 secondes.",
-      "animation": null,
-      "title": "Vidéo à venir"
-    }
+    "title": "Faire parler le code existant",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "La rétrodocumentation consiste à produire ou à mettre à jour de la documentation à partir du code existant. L'IA peut accélérer fortement cette tâche, à condition de garder un contrôle humain."
+      }
+    ]
   },
   "sections": [
     {
       "id": "s1",
-      "title": "Documenter ce qui existe déjà, un besoin fréquent",
-      "blocks": []
+      "title": "Ce que l'IA peut faire",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Générer des commentaires, des résumés de fonctions, des diagrammes de flux approximatifs ou des README à partir du code. Cela est particulièrement utile sur des bases de code anciennes ou mal documentées."
+        }
+      ]
     },
     {
       "id": "s2",
-      "title": "Les sources utiles, et celles qui manquent",
-      "blocks": []
-    },
-    {
-      "id": "s3",
-      "title": "Produire un brouillon, puis le faire valider",
-      "blocks": []
-    },
-    {
-      "id": "s4",
-      "title": "Limites : une documentation fluide peut être fausse ou incomplète",
-      "blocks": []
+      "title": "Limites",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "L'IA peut se tromper sur l'intention réelle, inventer des comportements ou manquer des effets de bord. La documentation générée doit être relue par quelqu'un qui connaît le système."
+        },
+        {
+          "type": "callout",
+          "text": "Une documentation incorrecte est parfois pire que pas de documentation."
+        }
+      ]
     }
   ],
-  "examples": [],
   "exercises": [
     {
       "id": "ex1",
       "type": "mcq",
-      "title": "Quelles sources faut-il fournir pour une documentation fiable ?"
-    },
-    {
-      "id": "ex2",
-      "type": "case",
-      "title": "Une documentation générée qui omet une exception métier critique"
-    },
-    {
-      "id": "ex3",
-      "type": "prompt",
-      "title": "Demander une documentation utilisateur à partir d'éléments techniques"
+      "title": "Quelle est la bonne attitude face à de la documentation générée par IA ?",
+      "choices": [
+        {"id": "a", "text": "La publier directement."},
+        {"id": "b", "text": "La relire et la valider par une personne qui connaît le code."},
+        {"id": "c", "text": "Ne jamais l'utiliser."}
+      ],
+      "correct": "b",
+      "explain": "La relecture humaine reste indispensable."
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "L'IA peut parfaitement reconstruire l'intention métier d'un code sans aucune erreur.",
+      "correct": false,
+      "explain": "Elle peut proposer des hypothèses utiles, mais elle peut aussi se tromper. La validation humaine est nécessaire."
+    }
+  ],
   "recap": {
-    "points": [],
-    "next": ""
+    "points": [
+      "L'IA accélère la rétrodocumentation.",
+      "Elle peut se tromper sur l'intention ou les effets de bord.",
+      "La relecture par un connaisseur du système est obligatoire.",
+      "C'est un excellent point de départ, pas un livrable final."
+    ],
+    "next": "Le dernier module du niveau 3 aborde MLOps et LLMOps."
   },
   "narration": {
-    "theme": "Utile et terre-à-terre, destinée aux équipes qui héritent de systèmes peu documentés.",
+    "theme": "Usages et précautions de la rétrodocumentation assistée.",
     "audioSrc": null
   }
 }
