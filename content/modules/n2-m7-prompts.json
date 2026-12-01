@@ -24,7 +24,8 @@
         "type": "p",
         "text": "Un bon prompt ressemble à une consigne professionnelle précise. Un mauvais prompt ressemble à un mot-clé de moteur de recherche. La différence de qualité de réponse est souvent spectaculaire, sans changer de modèle."
       }
-    ]
+    ],
+    "audioSrc": "assets/audio/n2-m7-narration.mp3"
   },
   "sections": [
     {
@@ -98,9 +99,18 @@
       "type": "mcq",
       "title": "Quel élément améliore le plus souvent un prompt ?",
       "choices": [
-        {"id": "a", "text": "Ajouter le plus de mots possible sans structure."},
-        {"id": "b", "text": "Préciser la tâche, le format attendu et les contraintes."},
-        {"id": "c", "text": "Utiliser uniquement des majuscules."}
+        {
+          "id": "a",
+          "text": "Ajouter le plus de mots possible sans structure."
+        },
+        {
+          "id": "b",
+          "text": "Préciser la tâche, le format attendu et les contraintes."
+        },
+        {
+          "id": "c",
+          "text": "Utiliser uniquement des majuscules."
+        }
       ],
       "correct": "b",
       "explain": "La clarté de la consigne et du format demandé est déterminante."
@@ -116,7 +126,7 @@
     "next": "Les modules suivants abordent la génération d'images et de vidéos, puis la voix."
   },
   "narration": {
-    "theme": "Conseils pratiques et exemples concrets de prompts.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n2-m7-narration.mp3"
   }
 }
