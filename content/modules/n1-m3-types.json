@@ -39,7 +39,8 @@
       "animation": "three-situations",
       "title": "Trois situations métiers",
       "script": "Trois situations métiers (filtrage d'un CV, prévision d'un stock, rédaction d'un e-mail) et le type d'IA correspondant, environ 60 secondes."
-    }
+    },
+    "audioSrc": "assets/audio/n1-m3-types-narration.mp3"
   },
   "sections": [
     {
@@ -343,7 +344,7 @@
     "next": "Le module 1.4 entre dans l'IA générative : ce qu'elle fait, et ce qu'elle ne garantit pas."
   },
   "narration": {
-    "theme": "Typologie claire, portée par des exemples concrets plutôt que par des étiquettes abstraites.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n1-m3-types-narration.mp3"
   }
 }
