@@ -4,82 +4,112 @@
   "number": "2.9",
   "title": "TTS et STT",
   "durationMinutes": 20,
-  "status": "coming-soon",
+  "status": "published",
   "prerequisites": [
     {
-      "id": "n1-m4-generative",
-      "label": "Module 1.4",
+      "id": "n2-m4-llm",
+      "label": "Module 2.4 recommandé",
       "required": false
     }
   ],
   "objectives": [
-    "Distinguer synthèse vocale (TTS) et reconnaissance de la parole (STT)",
-    "Identifier des usages professionnels : accessibilité, compte-rendu, formation, support",
-    "Anticiper les limites : accents, bruit, homophones, confidentialité des enregistrements"
-  ],
-  "plan": [
-    "Deux sens : de la voix au texte, du texte à la voix",
-    "Usages concrets en entreprise et en formation",
-    "Qualité, langue et conditions d'enregistrement",
-    "Données vocales et confidentialité"
+    "Distinguer synthèse vocale (TTS) et reconnaissance vocale (STT)",
+    "Connaître les usages courants et les limites actuelles",
+    "Identifier les enjeux de qualité, d'accent et de confidentialité"
   ],
   "hook": {
-    "title": "TTS et STT",
-    "blocks": [],
-    "video": {
-      "src": null,
-      "script": "Un même extrait transcrit correctement, puis dans un contexte bruyant, pour montrer l'écart, environ 45 à 60 secondes.",
-      "animation": null,
-      "title": "Vidéo à venir"
-    }
+    "title": "Parler et écouter avec les machines",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "La synthèse vocale (Text-to-Speech, TTS) transforme du texte en parole. La reconnaissance vocale (Speech-to-Text, STT) fait l'inverse : elle transforme de la parole en texte. Les deux technologies ont beaucoup progressé grâce au deep learning et sont désormais intégrées dans de nombreux outils."
+      }
+    ]
   },
   "sections": [
     {
       "id": "s1",
-      "title": "Deux sens : de la voix au texte, du texte à la voix",
-      "blocks": []
+      "title": "Synthèse vocale (TTS)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Les systèmes modernes de TTS produisent une voix naturelle, avec des intonations et des pauses. On peut souvent choisir le genre, l'accent ou même cloner une voix à partir de quelques secondes d'enregistrement (avec les questions éthiques que cela pose)."
+        },
+        {
+          "type": "p",
+          "text": "Usages : lecture de documents, assistants vocaux, accessibilité, contenus audio générés. Limites : parfois encore un peu « artificielle » sur les textes complexes, et risque de clonage de voix non consenti."
+        }
+      ]
     },
     {
       "id": "s2",
-      "title": "Usages concrets en entreprise et en formation",
-      "blocks": []
-    },
-    {
-      "id": "s3",
-      "title": "Qualité, langue et conditions d'enregistrement",
-      "blocks": []
-    },
-    {
-      "id": "s4",
-      "title": "Données vocales et confidentialité",
-      "blocks": []
+      "title": "Reconnaissance vocale (STT)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Les systèmes de STT transcrivent la parole en texte avec une précision souvent très élevée en conditions favorables. Les performances baissent avec le bruit, les accents forts, le jargon technique ou les langues moins représentées dans les données d'entraînement."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Usages : comptes-rendus de réunions, sous-titrage, commande vocale, accessibilité.",
+            "Points de vigilance : confidentialité des enregistrements, erreurs sur les noms propres ou les chiffres, biais selon les accents."
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "Une transcription automatique doit toujours être relue avant d'être utilisée dans un document officiel."
+        }
+      ]
     }
   ],
-  "examples": [],
+  "examples": [
+    {
+      "title": "Compte-rendu de réunion",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Un outil de STT peut produire un premier jet de transcription très utile. Il reste indispensable de corriger les noms, les décisions et les chiffres avant diffusion."
+        }
+      ]
+    }
+  ],
   "exercises": [
     {
       "id": "ex1",
       "type": "mcq",
-      "title": "TTS ou STT dans chacune de ces situations ?"
-    },
-    {
-      "id": "ex2",
-      "type": "case",
-      "title": "Un compte-rendu de réunion généré avec des noms propres erronés"
-    },
-    {
-      "id": "ex3",
-      "type": "match",
-      "title": "Relier un risque à une mesure simple"
+      "title": "Que signifie TTS ?",
+      "choices": [
+        {"id": "a", "text": "Text-to-Speech : transformation de texte en parole."},
+        {"id": "b", "text": "Speech-to-Text : transformation de parole en texte."},
+        {"id": "c", "text": "Un type de LLM."}
+      ],
+      "correct": "a",
+      "explain": "TTS = Text-to-Speech. STT = Speech-to-Text."
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "La reconnaissance vocale fonctionne parfaitement quel que soit l'accent ou le niveau de bruit.",
+      "correct": false,
+      "explain": "Les performances varient fortement selon les conditions acoustiques et les accents."
+    }
+  ],
   "recap": {
-    "points": [],
-    "next": ""
+    "points": [
+      "TTS transforme du texte en parole ; STT transforme de la parole en texte.",
+      "Les deux technologies sont désormais très performantes dans de bonnes conditions.",
+      "Elles restent sensibles au bruit, aux accents et au jargon.",
+      "La confidentialité et la relecture humaine sont des points de vigilance importants."
+    ],
+    "next": "Le niveau 3 aborde les techniques pour mettre ces modèles au service de cas d'usage concrets : RAG, agents, évaluation, etc."
   },
   "narration": {
-    "theme": "Pédagogique et pratique ; cette voix est elle-même un exemple de synthèse, à signaler dans le cours.",
+    "theme": "Présentation claire des deux technologies vocales et de leurs limites.",
     "audioSrc": null
   }
 }
