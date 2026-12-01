@@ -24,7 +24,8 @@
         "type": "p",
         "text": "Le vibe coding désigne une façon de développer où l'on décrit l'intention à un assistant et on accepte rapidement le code généré, en itérant peu. C'est très productif pour des prototypes, mais risqué pour du code qui doit durer."
       }
-    ]
+    ],
+    "audioSrc": "assets/audio/n3-m8-narration.mp3"
   },
   "sections": [
     {
@@ -64,9 +65,18 @@
       "type": "mcq",
       "title": "Quelle est une bonne pratique avec le code généré par IA ?",
       "choices": [
-        {"id": "a", "text": "Le merger directement en production s'il compile."},
-        {"id": "b", "text": "Le relire, le tester et comprendre ce qu'il fait avant de l'intégrer."},
-        {"id": "c", "text": "Ne jamais l'utiliser."}
+        {
+          "id": "a",
+          "text": "Le merger directement en production s'il compile."
+        },
+        {
+          "id": "b",
+          "text": "Le relire, le tester et comprendre ce qu'il fait avant de l'intégrer."
+        },
+        {
+          "id": "c",
+          "text": "Ne jamais l'utiliser."
+        }
       ],
       "correct": "b",
       "explain": "La relecture et les tests restent indispensables."
@@ -92,7 +102,7 @@
     "next": "Le module suivant traite de la rétrodocumentation."
   },
   "narration": {
-    "theme": "Équilibre entre vitesse et qualité dans le développement assisté par IA.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n3-m8-narration.mp3"
   }
 }
