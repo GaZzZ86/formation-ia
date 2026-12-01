@@ -4,93 +4,94 @@
   "number": "3.2",
   "title": "Prompt, RAG ou fine-tuning : que choisir ?",
   "durationMinutes": 25,
-  "status": "coming-soon",
+  "status": "published",
   "prerequisites": [
     {
       "id": "n3-m1-rag",
-      "label": "Module 3.1",
-      "required": false
-    },
-    {
-      "id": "n2-m7-prompts",
-      "label": "Module 2.7",
+      "label": "Module 3.1 recommandé",
       "required": false
     }
   ],
   "objectives": [
-    "Comparer les trois leviers selon l'objectif : comportement, connaissances internes, style, volume",
-    "Appliquer une grille de décision simple, en tenant compte du coût et de la maintenance",
-    "Reconnaître les cas où l'on combine les approches, plutôt que d'en choisir une seule"
-  ],
-  "plan": [
-    "Trois leviers, trois problèmes différents",
-    "Le prompt suffit souvent au début",
-    "Le RAG pour les connaissances qui changent",
-    "Le fine-tuning : quand y recourir, et à quelles conditions",
-    "Une grille pour décider"
+    "Comparer les trois approches principales pour adapter un LLM à un besoin",
+    "Savoir choisir selon le type de connaissance, la fréquence de mise à jour et le budget",
+    "Éviter le sur-engineering"
   ],
   "hook": {
-    "title": "Prompt, RAG ou fine-tuning : que choisir ?",
-    "blocks": [],
-    "video": {
-      "src": null,
-      "script": "Trois besoins d'entreprise, trois choix différents commentés, environ 60 à 75 secondes.",
-      "animation": null,
-      "title": "Vidéo à venir"
-    }
+    "title": "Trois leviers, pas une seule bonne réponse",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Pour faire répondre un modèle sur vos sujets, on dispose principalement de trois leviers : un bon prompt, un RAG, ou un fine-tuning. Chacun a ses forces, ses coûts et ses limites."
+      }
+    ]
   },
   "sections": [
     {
       "id": "s1",
-      "title": "Trois leviers, trois problèmes différents",
-      "blocks": []
+      "title": "Les trois approches",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Prompt seul : rapide, gratuit, suffisant si la connaissance est déjà dans le modèle ou très simple à décrire.",
+            "RAG : idéal pour des documents internes ou qui changent souvent. Pas de réentraînement.",
+            "Fine-tuning : utile pour apprendre un style, un format très spécifique ou des comportements. Plus coûteux et moins flexible pour les connaissances factuelles."
+          ]
+        }
+      ]
     },
     {
       "id": "s2",
-      "title": "Le prompt suffit souvent au début",
-      "blocks": []
-    },
-    {
-      "id": "s3",
-      "title": "Le RAG pour les connaissances qui changent",
-      "blocks": []
-    },
-    {
-      "id": "s4",
-      "title": "Le fine-tuning : quand y recourir, et à quelles conditions",
-      "blocks": []
-    },
-    {
-      "id": "s5",
-      "title": "Une grille pour décider",
-      "blocks": []
+      "title": "Critères de choix",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Posez-vous ces questions : les informations changent-elles souvent ? Ai-je besoin de citer des sources ? Le style ou le format est-il très particulier ? Quel est mon budget et mon délai ?"
+        },
+        {
+          "type": "callout",
+          "text": "Dans la majorité des cas d'entreprise, un bon prompt + un RAG bien conçu suffit. Le fine-tuning est rarement la première étape."
+        }
+      ]
     }
   ],
-  "examples": [],
   "exercises": [
     {
       "id": "ex1",
       "type": "mcq",
-      "title": "Pour chaque besoin, prompt, RAG, fine-tuning ou combinaison ?"
-    },
-    {
-      "id": "ex2",
-      "type": "case",
-      "title": "Une équipe qui veut entraîner le modèle sur tout le SharePoint"
-    },
-    {
-      "id": "ex3",
-      "type": "match",
-      "title": "Relier un symptôme au levier le plus pertinent"
+      "title": "Vous avez une base de procédures internes qui change tous les mois. Quelle approche privilégier en premier ?",
+      "choices": [
+        {"id": "a", "text": "Fine-tuning du modèle sur toutes les procédures."},
+        {"id": "b", "text": "RAG sur les documents à jour."},
+        {"id": "c", "text": "Un prompt très long qui contient toutes les procédures."}
+      ],
+      "correct": "b",
+      "explain": "Le RAG est particulièrement adapté aux connaissances qui évoluent."
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "Le fine-tuning est généralement la solution la plus simple et la moins coûteuse pour intégrer des documents internes.",
+      "correct": false,
+      "explain": "Le RAG est souvent plus simple et plus adapté pour les connaissances documentaires."
+    }
+  ],
   "recap": {
-    "points": [],
-    "next": ""
+    "points": [
+      "Prompt : rapide et suffisant pour beaucoup de cas simples.",
+      "RAG : excellent pour les documents internes ou à jour.",
+      "Fine-tuning : utile pour le style ou les comportements, moins pour les faits changeants.",
+      "Commencer simple et complexifier seulement si nécessaire."
+    ],
+    "next": "Le module suivant traite de l'évaluation des modèles."
   },
   "narration": {
-    "theme": "Conseil de méthode, pour éviter le fine-tuning par réflexe.",
+    "theme": "Aide à la décision entre les trois approches.",
     "audioSrc": null
   }
 }
