@@ -18,7 +18,8 @@
         "type": "p",
         "text": "Les modèles sont entraînés sur de grandes quantités de textes, d'images et de codes, dont une partie est protégée par le droit d'auteur. Les sorties générées soulèvent également des questions de propriété et de responsabilité."
       }
-    ]
+    ],
+    "audioSrc": "assets/audio/n4-m3-narration.mp3"
   },
   "sections": [
     {
@@ -53,9 +54,18 @@
       "type": "mcq",
       "title": "Quelle est une bonne pratique avant d'utiliser des documents internes pour un RAG ou un fine-tuning ?",
       "choices": [
-        {"id": "a", "text": "Vérifier que l'on a le droit de les utiliser dans ce contexte."},
-        {"id": "b", "text": "Supposer que tout document interne peut être utilisé librement."},
-        {"id": "c", "text": "Ignorer la question des droits."}
+        {
+          "id": "a",
+          "text": "Vérifier que l'on a le droit de les utiliser dans ce contexte."
+        },
+        {
+          "id": "b",
+          "text": "Supposer que tout document interne peut être utilisé librement."
+        },
+        {
+          "id": "c",
+          "text": "Ignorer la question des droits."
+        }
       ],
       "correct": "a",
       "explain": "Les droits sur les contenus doivent être clarifiés avant usage."
@@ -81,7 +91,7 @@
     "next": "Le module suivant aborde la sécurité."
   },
   "narration": {
-    "theme": "Repères sur la propriété intellectuelle, sans se substituer à un conseil juridique.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n4-m3-narration.mp3"
   }
 }
