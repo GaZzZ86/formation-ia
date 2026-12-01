@@ -19,7 +19,7 @@
         "text": "En plus des risques classiques de cybersécurité, les systèmes d'IA ajoutent des vecteurs spécifiques : manipulation du prompt, exfiltration de données via le modèle, ou usage malveillant des capacités de génération."
       }
     ],
-    "audioSrc": "assets/audio/n4-m4-narration.mp3"
+    "audioSrc": "assets/audio/n4-m4-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -97,6 +97,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n4-m4-narration.mp3"
+    "audioSrc": "assets/audio/n4-m4-narration.mp3?v=2"
   }
 }
