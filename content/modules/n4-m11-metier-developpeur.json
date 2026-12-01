@@ -4,87 +4,89 @@
   "number": "4.11",
   "title": "IA et métier de développeur : impacts et nouvelles pratiques",
   "durationMinutes": 25,
-  "status": "coming-soon",
-  "prerequisites": [
-    {
-      "id": "n3-m8-vibe-coding",
-      "label": "Module 3.8",
-      "required": false
-    },
-    {
-      "id": "n4-m10-conduite-changement",
-      "label": "Module 4.10",
-      "required": false
-    }
-  ],
+  "status": "published",
+  "prerequisites": [],
   "objectives": [
-    "Décrire ce que l'IA change dans le travail de développement : écriture, revue, tests, documentation, conception",
-    "Distinguer compétences qui restent centrales et compétences qui se déplacent",
-    "Proposer des pratiques d'équipe : standards d'usage, revue, formation, évaluation des livrables"
-  ],
-  "plan": [
-    "Un métier déjà transformé, à des degrés inégaux",
-    "Ce qui s'accélère, ce qui ne se délègue pas",
-    "Compétences : spécifier, relire, tester, architecturer, assumer",
-    "Faire évoluer l'équipe sans dévaloriser l'expérience"
+    "Comprendre comment l'IA modifie le quotidien du développement",
+    "Identifier les nouvelles compétences utiles",
+    "Adopter des pratiques qui restent professionnelles"
   ],
   "hook": {
-    "title": "IA et métier de développeur : impacts et nouvelles pratiques",
-    "blocks": [],
-    "video": {
-      "src": null,
-      "script": "Un binôme junior et senior avec assistant de code, et le rôle de la revue, environ 60 à 75 secondes.",
-      "animation": null,
-      "title": "Vidéo à venir"
-    }
+    "title": "Le développeur augmenté, pas remplacé",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Les assistants de code accélèrent l'écriture, la recherche et le débogage. Ils ne suppriment pas le besoin de comprendre, de concevoir, de tester et de maintenir."
+      }
+    ]
   },
   "sections": [
     {
       "id": "s1",
-      "title": "Un métier déjà transformé, à des degrés inégaux",
-      "blocks": []
+      "title": "Ce qui change",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Génération de boilerplate, explication de code existant, proposition de tests, aide à la recherche de documentation. Le temps passé à taper du code répétitif diminue ; le temps passé à relire, concevoir et valider reste central."
+        }
+      ]
     },
     {
       "id": "s2",
-      "title": "Ce qui s'accélère, ce qui ne se délègue pas",
-      "blocks": []
-    },
-    {
-      "id": "s3",
-      "title": "Compétences : spécifier, relire, tester, architecturer, assumer",
-      "blocks": []
-    },
-    {
-      "id": "s4",
-      "title": "Faire évoluer l'équipe sans dévaloriser l'expérience",
-      "blocks": []
+      "title": "Nouvelles pratiques",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Savoir prompter efficacement pour le code.",
+            "Relire systématiquement ce qui est généré.",
+            "Maintenir une compréhension globale de l'architecture.",
+            "Utiliser l'IA pour accélérer les tests et la documentation, pas pour les éviter."
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "La responsabilité du code livré reste celle du développeur, même si une IA a participé à l'écrire."
+        }
+      ]
     }
   ],
-  "examples": [],
   "exercises": [
     {
       "id": "ex1",
-      "type": "case",
-      "title": "Une équipe qui mesure la productivité au seul volume de code généré"
-    },
-    {
-      "id": "ex2",
       "type": "mcq",
-      "title": "Quelles compétences deviennent plus critiques, lesquelles moins exclusives ?"
-    },
-    {
-      "id": "ex3",
-      "type": "cloze",
-      "title": "Charte courte d'usage de l'IA dans une équipe de développement"
+      "title": "Quelle compétence devient particulièrement importante avec les assistants de code ?",
+      "choices": [
+        {"id": "a", "text": "La capacité à relire, comprendre et valider le code généré."},
+        {"id": "b", "text": "La vitesse de frappe pure."},
+        {"id": "c", "text": "L'évitement total des tests."}
+      ],
+      "correct": "a",
+      "explain": "La relecture et la compréhension restent essentielles."
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "Avec les assistants de code, il n'est plus nécessaire de comprendre l'architecture du système.",
+      "correct": false,
+      "explain": "La compréhension globale reste indispensable pour prendre de bonnes décisions et maintenir le système."
+    }
+  ],
   "recap": {
-    "points": [],
-    "next": ""
+    "points": [
+      "L'IA accélère certaines tâches de développement mais ne supprime pas la responsabilité.",
+      "La relecture, les tests et la compréhension de l'architecture restent centraux.",
+      "Savoir bien collaborer avec un assistant devient une compétence utile.",
+      "Le métier évolue vers plus de conception, de validation et de supervision."
+    ],
+    "next": "Fin du parcours. Vous disposez maintenant de repères pour comprendre, utiliser et gouverner l'IA en contexte professionnel."
   },
   "narration": {
-    "theme": "Parallèle assumé avec le module 4.10, au ton d'un échange entre pairs professionnels.",
+    "theme": "Impact réaliste de l'IA sur le métier de développeur.",
     "audioSrc": null
   }
 }
