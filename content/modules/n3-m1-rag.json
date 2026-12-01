@@ -4,87 +4,110 @@
   "number": "3.1",
   "title": "Le RAG",
   "durationMinutes": 30,
-  "status": "coming-soon",
+  "status": "published",
   "prerequisites": [
     {
-      "id": "n2-m4-llm",
-      "label": "Module 2.4",
-      "required": false
-    },
-    {
       "id": "n2-m5-embeddings",
-      "label": "Module 2.5",
+      "label": "Module 2.5 recommandé",
       "required": false
     }
   ],
   "objectives": [
-    "Expliquer le RAG : récupérer des extraits pertinents, puis les fournir au modèle pour ancrer la réponse",
-    "Décrire la chaîne type : découpage, indexation, recherche, génération, citation",
-    "Citer les conditions de succès et les échecs classiques : mauvais découpage, documents obsolètes, source absente"
-  ],
-  "plan": [
-    "Pourquoi le modèle seul ne connaît pas vos documents",
-    "La chaîne RAG, étape par étape",
-    "Citer ses sources, et vérifier qu'elles ont bien été utilisées",
-    "Limites : le RAG ne corrige pas tout, et un mauvais extrait induit une mauvaise réponse"
+    "Comprendre le principe du Retrieval-Augmented Generation (RAG)",
+    "Savoir quand le RAG est préférable à un simple prompt ou à un fine-tuning",
+    "Identifier les composants clés : découpage, embeddings, recherche, génération"
   ],
   "hook": {
-    "title": "Le RAG",
-    "blocks": [],
-    "video": {
-      "src": null,
-      "script": "Animation d'une question RH qui va chercher le bon paragraphe du règlement intérieur, puis rédige, environ 75 à 90 secondes.",
-      "animation": null,
-      "title": "Vidéo à venir"
-    }
+    "title": "Donner au modèle vos documents, sans le réentraîner",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Le RAG (Retrieval-Augmented Generation) consiste à retrouver d'abord les passages pertinents dans vos documents, puis à les fournir au modèle de langage en contexte pour qu'il réponde en s'appuyant dessus. Cela permet d'utiliser des informations à jour ou internes sans réentraîner le modèle."
+      }
+    ]
   },
   "sections": [
     {
       "id": "s1",
-      "title": "Pourquoi le modèle seul ne connaît pas vos documents",
-      "blocks": []
+      "title": "Le principe en quatre étapes",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Découpage des documents en passages (chunks).",
+            "Transformation de chaque passage en embedding et stockage dans une base vectorielle.",
+            "À la question de l'utilisateur : recherche des passages les plus proches.",
+            "Construction d'un prompt qui contient la question + les passages récupérés, puis génération de la réponse par le LLM."
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "Le modèle ne « mémorise » pas vos documents. Il les voit uniquement au moment de la question, dans le contexte."
+        }
+      ]
     },
     {
       "id": "s2",
-      "title": "La chaîne RAG, étape par étape",
-      "blocks": []
-    },
-    {
-      "id": "s3",
-      "title": "Citer ses sources, et vérifier qu'elles ont bien été utilisées",
-      "blocks": []
-    },
-    {
-      "id": "s4",
-      "title": "Limites : le RAG ne corrige pas tout, et un mauvais extrait induit une mauvaise réponse",
-      "blocks": []
+      "title": "Forces et limites",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Forces : informations à jour, citations possibles, pas besoin de réentraîner le modèle, contrôle sur les sources."
+        },
+        {
+          "type": "p",
+          "text": "Limites : la qualité dépend du découpage et de la recherche ; le modèle peut encore halluciner en dehors des passages fournis ; le contexte a une taille limitée."
+        }
+      ]
     }
   ],
-  "examples": [],
+  "examples": [
+    {
+      "title": "Assistant sur une base documentaire interne",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Un RAG permet de répondre à des questions sur des procédures internes, des contrats ou des fiches techniques en citant les passages sources, sans avoir à fine-tuner un modèle."
+        }
+      ]
+    }
+  ],
   "exercises": [
     {
       "id": "ex1",
-      "type": "order",
-      "title": "Remettre les étapes du RAG dans l'ordre"
-    },
-    {
-      "id": "ex2",
       "type": "mcq",
-      "title": "Dans quel cas le RAG est-il inadapté ou insuffisant ?"
-    },
-    {
-      "id": "ex3",
-      "type": "case",
-      "title": "Une réponse qui s'appuie sur un document périmé"
+      "title": "Quel est l'avantage principal du RAG par rapport au fine-tuning ?",
+      "choices": [
+        {"id": "a", "text": "Il permet d'utiliser des documents à jour sans réentraîner le modèle."},
+        {"id": "b", "text": "Il rend le modèle plus petit."},
+        {"id": "c", "text": "Il supprime tout risque d'hallucination."}
+      ],
+      "correct": "a",
+      "explain": "Le RAG injecte l'information au moment de la question, sans modifier les poids du modèle."
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "Dans un RAG, le modèle de langage est réentraîné sur vos documents.",
+      "correct": false,
+      "explain": "Non. Les documents sont récupérés et placés dans le contexte au moment de l'inférence."
+    }
+  ],
   "recap": {
-    "points": [],
-    "next": ""
+    "points": [
+      "Le RAG combine recherche documentaire et génération.",
+      "Il est particulièrement utile pour les connaissances internes ou à jour.",
+      "La qualité du découpage et de la recherche est déterminante.",
+      "Il ne supprime pas complètement le risque d'hallucination."
+    ],
+    "next": "Le module suivant aide à choisir entre prompt simple, RAG et fine-tuning."
   },
   "narration": {
-    "theme": "Fil rouge d'un cas documentaire d'entreprise, très concret.",
+    "theme": "Explication pas à pas du RAG avec ses forces et limites.",
     "audioSrc": null
   }
 }
