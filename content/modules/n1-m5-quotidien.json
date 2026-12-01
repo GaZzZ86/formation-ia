@@ -34,7 +34,8 @@
       "animation": "day-with-ai",
       "title": "Une journée type",
       "script": "Une journée type où l'IA intervient à plusieurs moments (mail, réunion, tableur), environ 45 à 60 secondes, et se termine par une relecture humaine."
-    }
+    },
+    "audioSrc": "assets/audio/n1-m5-quotidien-narration.mp3"
   },
   "sections": [
     {
@@ -330,7 +331,7 @@
     "next": "Le module 1.6 compare les familles d'outils génératifs et précise leurs limites, au-delà des classements marketing."
   },
   "narration": {
-    "theme": "Concrète et terre-à-terre, centrée sur le quotidien de bureau.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n1-m5-quotidien-narration.mp3"
   }
 }
