@@ -18,7 +18,8 @@
         "type": "p",
         "text": "Même un outil d'IA techniquement réussi peut échouer s'il n'est pas adopté. La conduite du changement, la formation et la clarté sur l'évolution des métiers sont déterminantes."
       }
-    ]
+    ],
+    "audioSrc": "assets/audio/n4-m10-narration.mp3"
   },
   "sections": [
     {
@@ -59,9 +60,18 @@
       "type": "mcq",
       "title": "Quel est un facteur fréquent d'échec d'un projet d'IA en entreprise ?",
       "choices": [
-        {"id": "a", "text": "Négliger l'accompagnement des utilisateurs et la conduite du changement."},
-        {"id": "b", "text": "Avoir trop bien cadré le cas d'usage."},
-        {"id": "c", "text": "Former les équipes."}
+        {
+          "id": "a",
+          "text": "Négliger l'accompagnement des utilisateurs et la conduite du changement."
+        },
+        {
+          "id": "b",
+          "text": "Avoir trop bien cadré le cas d'usage."
+        },
+        {
+          "id": "c",
+          "text": "Former les équipes."
+        }
       ],
       "correct": "a",
       "explain": "La dimension humaine et organisationnelle est souvent sous-estimée."
@@ -87,7 +97,7 @@
     "next": "Le dernier module traite spécifiquement de l'impact sur le métier de développeur."
   },
   "narration": {
-    "theme": "Dimension humaine et organisationnelle de l'adoption de l'IA.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n4-m10-narration.mp3"
   }
 }
