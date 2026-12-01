@@ -4,18 +4,8 @@
   "number": "3.6",
   "title": "Les agents et le multi-agentique",
   "durationMinutes": 30,
-  "status": "coming-soon",
+  "status": "published",
   "prerequisites": [
-    {
-      "id": "n2-m4-llm",
-      "label": "Module 2.4",
-      "required": false
-    },
-    {
-      "id": "n2-m7-prompts",
-      "label": "Module 2.7",
-      "required": false
-    },
     {
       "id": "n3-m1-rag",
       "label": "Module 3.1 recommandé",
@@ -23,73 +13,80 @@
     }
   ],
   "objectives": [
-    "Définir un agent : un modèle qui peut planifier, appeler des outils et enchaîner des actions vers un objectif",
-    "Distinguer un simple chat, un agent outillé et un système multi-agents",
-    "Citer les bénéfices et les risques : boucles, actions non souhaitées, coût, supervision"
-  ],
-  "plan": [
-    "Du dialogue à l'action",
-    "Outils, mémoire, boucle de décision",
-    "Plusieurs agents : quand cela aide, quand cela complique",
-    "Gouvernance d'un agent : périmètre, validation humaine, traces"
+    "Comprendre ce qu'est un agent IA",
+    "Distinguer un simple chat d'un agent capable d'utiliser des outils",
+    "Situer les systèmes multi-agents et leurs enjeux"
   ],
   "hook": {
-    "title": "Les agents et le multi-agentique",
-    "blocks": [],
-    "video": {
-      "src": null,
-      "script": "Un agent qui cherche un créneau, rédige un message, puis demande une validation avant envoi, environ 75 à 90 secondes.",
-      "animation": null,
-      "title": "Vidéo à venir"
-    }
+    "title": "Quand le modèle ne se contente plus de répondre",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Un agent est un système qui peut, à partir d'un objectif, décider d'utiliser des outils (recherche, calcul, appel d'API, envoi d'e-mail…) et enchaîner plusieurs actions. Ce n'est plus seulement un chat qui répond."
+      }
+    ]
   },
   "sections": [
     {
       "id": "s1",
-      "title": "Du dialogue à l'action",
-      "blocks": []
+      "title": "Agent vs chat",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Un chat classique génère du texte. Un agent peut en plus appeler des fonctions, consulter une base, exécuter du code ou naviguer. Il dispose généralement d'une boucle : observer, réfléchir, agir, observer le résultat, et recommencer jusqu'à atteindre l'objectif ou s'arrêter."
+        },
+        {
+          "type": "callout",
+          "text": "Plus un agent a de liberté d'action, plus il faut encadrer ce qu'il a le droit de faire (garde-fous, validation humaine, logs)."
+        }
+      ]
     },
     {
       "id": "s2",
-      "title": "Outils, mémoire, boucle de décision",
-      "blocks": []
-    },
-    {
-      "id": "s3",
-      "title": "Plusieurs agents : quand cela aide, quand cela complique",
-      "blocks": []
-    },
-    {
-      "id": "s4",
-      "title": "Gouvernance d'un agent : périmètre, validation humaine, traces",
-      "blocks": []
+      "title": "Multi-agents",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Dans un système multi-agents, plusieurs agents spécialisés collaborent (un qui recherche, un qui rédige, un qui critique…). Cela peut améliorer la qualité sur des tâches complexes, mais augmente la complexité, le coût et le risque d'erreurs en cascade."
+        }
+      ]
     }
   ],
-  "examples": [],
   "exercises": [
     {
       "id": "ex1",
       "type": "mcq",
-      "title": "Chat, agent ou multi-agents dans ces scénarios ?"
-    },
-    {
-      "id": "ex2",
-      "type": "case",
-      "title": "Un agent autorisé à envoyer des e-mails sans relecture"
-    },
-    {
-      "id": "ex3",
-      "type": "match",
-      "title": "Relier chaque risque à une mesure de contrôle"
+      "title": "Quelle est la principale différence entre un chat et un agent ?",
+      "choices": [
+        {"id": "a", "text": "L'agent peut utiliser des outils et enchaîner des actions."},
+        {"id": "b", "text": "L'agent est toujours plus petit."},
+        {"id": "c", "text": "L'agent ne peut pas faire d'erreurs."}
+      ],
+      "correct": "a",
+      "explain": "La capacité à agir via des outils est ce qui distingue un agent d'un simple générateur de texte."
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "Un agent doit toujours être supervisé lorsqu'il peut effectuer des actions ayant un impact réel (envoi d'e-mail, modification de données…).",
+      "correct": true,
+      "explain": "Les garde-fous et la validation humaine sont essentiels dès que l'agent peut agir sur le monde réel."
+    }
+  ],
   "recap": {
-    "points": [],
-    "next": ""
+    "points": [
+      "Un agent peut utiliser des outils et enchaîner des actions pour atteindre un objectif.",
+      "Les systèmes multi-agents permettent la spécialisation mais complexifient le système.",
+      "Plus l'agent a de pouvoir d'action, plus les garde-fous sont nécessaires.",
+      "Ce n'est pas une solution magique : la conception et le contrôle restent centraux."
+    ],
+    "next": "Les modules suivants abordent les protocoles, le vibe coding et les pratiques de production."
   },
   "narration": {
-    "theme": "Claire sur le potentiel, insistante sur le contrôle humain.",
+    "theme": "Présentation claire des agents et de leurs enjeux de contrôle.",
     "audioSrc": null
   }
 }
