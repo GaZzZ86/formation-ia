@@ -19,7 +19,7 @@
         "text": "La rétrodocumentation consiste à produire ou à mettre à jour de la documentation à partir du code existant. L'IA peut accélérer fortement cette tâche, à condition de garder un contrôle humain."
       }
     ],
-    "audioSrc": "assets/audio/n3-m9-narration.mp3"
+    "audioSrc": "assets/audio/n3-m9-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -91,6 +91,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n3-m9-narration.mp3"
+    "audioSrc": "assets/audio/n3-m9-narration.mp3?v=2"
   }
 }
