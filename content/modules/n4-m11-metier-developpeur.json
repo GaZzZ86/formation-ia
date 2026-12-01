@@ -19,7 +19,7 @@
         "text": "Les assistants de code accélèrent l'écriture, la recherche et le débogage. Ils ne suppriment pas le besoin de comprendre, de concevoir, de tester et de maintenir."
       }
     ],
-    "audioSrc": "assets/audio/n4-m11-narration.mp3"
+    "audioSrc": "assets/audio/n4-m11-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -97,6 +97,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n4-m11-narration.mp3"
+    "audioSrc": "assets/audio/n4-m11-narration.mp3?v=2"
   }
 }
