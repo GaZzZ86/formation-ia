@@ -228,7 +228,7 @@
           "number": "3.9",
           "title": "Rétrodocumentation",
           "durationMinutes": 20,
-          "status": "coming-soon"
+          "status": "published"
         },
         {
           "id": "n3-m10-llmops",
@@ -236,7 +236,7 @@
           "number": "3.10",
           "title": "MLOps et LLMOps",
           "durationMinutes": 25,
-          "status": "coming-soon"
+          "status": "published"
         }
       ]
     },
