@@ -25,7 +25,7 @@
         "text": "MLOps désigne l'ensemble des pratiques pour développer, déployer et maintenir des systèmes de machine learning de façon fiable. LLMOps en est l'adaptation aux systèmes qui utilisent des grands modèles de langage."
       }
     ],
-    "audioSrc": "assets/audio/n3-m10-narration.mp3"
+    "audioSrc": "assets/audio/n3-m10-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -104,6 +104,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n3-m10-narration.mp3"
+    "audioSrc": "assets/audio/n3-m10-narration.mp3?v=2"
   }
 }
