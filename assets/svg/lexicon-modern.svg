@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 220" role="img" aria-label="Lexique essentiel de l'IA">
+  <rect width="700" height="220" fill="#f8fafc" rx="16"/>
+  <g font-family="system-ui, sans-serif">
+    <rect x="30" y="40" width="140" height="60" rx="12" fill="#e0e7ff" stroke="#6366f1"/>
+    <text x="100" y="75" text-anchor="middle" fill="#4f46e5" font-size="15" font-weight="700">Modèle</text>
+    <rect x="190" y="40" width="140" height="60" rx="12" fill="#ede9fe" stroke="#8b5cf6"/>
+    <text x="260" y="75" text-anchor="middle" fill="#7c3aed" font-size="15" font-weight="700">Donnée</text>
+    <rect x="350" y="40" width="140" height="60" rx="12" fill="#f3e8ff" stroke="#a78bfa"/>
+    <text x="420" y="75" text-anchor="middle" fill="#7c3aed" font-size="15" font-weight="700">Inférence</text>
+    <rect x="510" y="40" width="140" height="60" rx="12" fill="#e0e7ff" stroke="#6366f1"/>
+    <text x="580" y="75" text-anchor="middle" fill="#4f46e5" font-size="15" font-weight="700">Token</text>
+    <rect x="110" y="120" width="140" height="60" rx="12" fill="#ede9fe" stroke="#8b5cf6"/>
+    <text x="180" y="155" text-anchor="middle" fill="#7c3aed" font-size="15" font-weight="700">Prompt</text>
+    <rect x="270" y="120" width="140" height="60" rx="12" fill="#f3e8ff" stroke="#a78bfa"/>
+    <text x="340" y="155" text-anchor="middle" fill="#7c3aed" font-size="15" font-weight="700">Hallucination</text>
+    <rect x="430" y="120" width="140" height="60" rx="12" fill="#e0e7ff" stroke="#6366f1"/>
+    <text x="500" y="155" text-anchor="middle" fill="#4f46e5" font-size="15" font-weight="700">Contexte</text>
+  </g>
+  <text x="350" y="205" text-anchor="middle" fill="#64748b" font-family="system-ui" font-size="13">Six termes pour éviter les malentendus en réunion</text>
+</svg>
