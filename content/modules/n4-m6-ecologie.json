@@ -19,7 +19,7 @@
         "text": "L'entraînement de grands modèles et, dans une moindre mesure, leur utilisation consomment de l'électricité et des ressources. Cet impact doit être mis en regard des bénéfices attendus et des alternatives."
       }
     ],
-    "audioSrc": "assets/audio/n4-m6-narration.mp3"
+    "audioSrc": "assets/audio/n4-m6-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -97,6 +97,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n4-m6-narration.mp3"
+    "audioSrc": "assets/audio/n4-m6-narration.mp3?v=2"
   }
 }
