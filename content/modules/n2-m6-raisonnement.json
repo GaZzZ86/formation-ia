@@ -25,7 +25,7 @@
         "text": "Les premiers grands modèles de langage produisaient du texte très fluide, mais peinaient sur des tâches qui demandent plusieurs étapes de raisonnement. Des modèles plus récents intègrent des techniques pour « penser » avant de répondre, et beaucoup sont devenus multimodaux : ils acceptent du texte, des images, parfois de l'audio."
       }
     ],
-    "audioSrc": "assets/audio/n2-m6-narration.mp3"
+    "audioSrc": "assets/audio/n2-m6-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -116,6 +116,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n2-m6-narration.mp3"
+    "audioSrc": "assets/audio/n2-m6-narration.mp3?v=2"
   }
 }
