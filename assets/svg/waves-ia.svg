@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="Illustration des vagues successives de l'IA">
+  <defs>
+    <linearGradient id="w1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="w2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="300" fill="#f1f5f9"/>
+  <path d="M0 200 Q100 120 200 180 T400 160 T600 190 T800 140 V300 H0 Z" fill="url(#w1)"/>
+  <path d="M0 220 Q150 150 300 200 T550 170 T800 210 V300 H0 Z" fill="url(#w2)" opacity="0.6"/>
+  <text x="40" y="50" fill="#6366f1" font-size="22" font-weight="700" font-family="system-ui, sans-serif">Les vagues de l'IA</text>
+  <text x="40" y="80" fill="#64748b" font-size="14" font-family="system-ui, sans-serif">Promesses → Reflux → Reprise — un cycle qui se répète</text>
+  <g font-family="system-ui, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">
+    <text x="120" y="250">Systèmes experts</text>
+    <text x="320" y="240">Deep learning</text>
+    <text x="520" y="260">IA générative</text>
+    <text x="680" y="230">Prochaines étapes</text>
+  </g>
+</svg>
