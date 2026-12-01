@@ -28,7 +28,8 @@
         "type": "p",
         "text": "Ce module explique, sans mathématiques, ce que cette architecture a changé et pourquoi elle a permis le bond vers l'IA générative grand public."
       }
-    ]
+    ],
+    "audioSrc": "assets/audio/n2-m3-narration.mp3"
   },
   "sections": [
     {
@@ -95,9 +96,18 @@
       "type": "mcq",
       "title": "Quel est le principal apport du mécanisme d'attention ?",
       "choices": [
-        {"id": "a", "text": "Il permet au modèle de relier des éléments éloignés dans une séquence sans les oublier progressivement."},
-        {"id": "b", "text": "Il réduit toujours la taille du modèle."},
-        {"id": "c", "text": "Il rend le modèle complètement interprétable."}
+        {
+          "id": "a",
+          "text": "Il permet au modèle de relier des éléments éloignés dans une séquence sans les oublier progressivement."
+        },
+        {
+          "id": "b",
+          "text": "Il réduit toujours la taille du modèle."
+        },
+        {
+          "id": "c",
+          "text": "Il rend le modèle complètement interprétable."
+        }
       ],
       "correct": "a",
       "explain": "L'attention résout le problème de mémoire à long terme des architectures séquentielles précédentes."
@@ -123,7 +133,7 @@
     "next": "Le module suivant détaille ce que sont les grands modèles de langage (LLM)."
   },
   "narration": {
-    "theme": "Explication conceptuelle de l'attention, avec un exemple concret.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n2-m3-narration.mp3"
   }
 }
