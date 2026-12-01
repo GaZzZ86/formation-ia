@@ -25,7 +25,7 @@
         "text": "Le coût d'un système d'IA dépend du volume de tokens, du modèle choisi, de la fréquence d'usage, et parfois de l'infrastructure. Un modèle moins cher par token peut devenir plus coûteux s'il nécessite beaucoup plus de contexte ou de tentatives."
       }
     ],
-    "audioSrc": "assets/audio/n3-m5-narration.mp3"
+    "audioSrc": "assets/audio/n3-m5-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -103,6 +103,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n3-m5-narration.mp3"
+    "audioSrc": "assets/audio/n3-m5-narration.mp3?v=2"
   }
 }
