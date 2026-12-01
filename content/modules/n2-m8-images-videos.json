@@ -4,87 +4,114 @@
   "number": "2.8",
   "title": "Génération d'images et de vidéos",
   "durationMinutes": 25,
-  "status": "coming-soon",
+  "status": "published",
   "prerequisites": [
     {
-      "id": "n1-m4-generative",
-      "label": "Module 1.4",
-      "required": false
-    },
-    {
-      "id": "n2-m7-prompts",
-      "label": "Module 2.7 recommandé",
+      "id": "n2-m4-llm",
+      "label": "Module 2.4 recommandé",
       "required": false
     }
   ],
   "objectives": [
-    "Décrire le principe général de la génération d'images et de vidéos à partir d'un texte ou d'une image",
-    "Citer les usages professionnels typiques et les limites : fidélité, texte dans l'image, droits, personnes réelles",
-    "Rédiger une consigne visuelle plus précise : sujet, cadrage, style, exclusions"
-  ],
-  "plan": [
-    "Du texte à l'image, puis à la vidéo courte",
-    "Ce qui marche souvent, ce qui reste fragile",
-    "Usages : illustration, storyboard, prototype, pas un reportage",
-    "Précautions : ressemblance, deepfake (renvoi au module 4.5), droits"
+    "Comprendre à haut niveau comment les modèles génèrent des images",
+    "Connaître les principaux usages et limites (cohérence, droits, deepfakes)",
+    "Situer la génération vidéo par rapport à la génération d'images"
   ],
   "hook": {
-    "title": "Génération d'images et de vidéos",
-    "blocks": [],
-    "video": {
-      "src": null,
-      "script": "Un prompt visuel précisé en trois itérations, et le changement obtenu, environ 60 à 90 secondes.",
-      "animation": null,
-      "title": "Vidéo à venir"
-    }
+    "title": "Du texte à l'image, puis à la vidéo",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Les modèles de diffusion et les modèles multimodaux permettent aujourd'hui de générer des images réalistes à partir d'une simple description textuelle. La génération de vidéos progresse rapidement, même si elle reste plus coûteuse et moins contrôlable."
+      }
+    ]
   },
   "sections": [
     {
       "id": "s1",
-      "title": "Du texte à l'image, puis à la vidéo courte",
-      "blocks": []
+      "title": "Comment une image est générée",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La plupart des modèles actuels de génération d'images partent d'un bruit aléatoire et le transforment progressivement en une image qui correspond à la description (le prompt). Le modèle a appris, sur des millions d'images légendées, quels motifs visuels correspondent à quels mots."
+        },
+        {
+          "type": "p",
+          "text": "La qualité dépend fortement du prompt (précision, style, composition) et du modèle choisi. Même les meilleurs modèles peuvent produire des incohérences (mains, texte dans l'image, perspective)."
+        }
+      ]
     },
     {
       "id": "s2",
-      "title": "Ce qui marche souvent, ce qui reste fragile",
-      "blocks": []
-    },
-    {
-      "id": "s3",
-      "title": "Usages : illustration, storyboard, prototype, pas un reportage",
-      "blocks": []
-    },
-    {
-      "id": "s4",
-      "title": "Précautions : ressemblance, deepfake (renvoi au module 4.5), droits",
-      "blocks": []
+      "title": "Vidéo, usages et précautions",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La génération vidéo s'appuie souvent sur les mêmes principes, avec une contrainte temporelle supplémentaire : la cohérence entre les images successives. Les résultats sont impressionnants pour des clips courts, mais restent limités en durée et en contrôle fin."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Usages professionnels : illustrations, storyboards, prototypes visuels, contenus marketing.",
+            "Limites : droits d'auteur sur les données d'entraînement, risque de deepfakes, cohérence imparfaite.",
+            "Bonne pratique : toujours vérifier les droits et ne pas présenter une image générée comme une photographie réelle sans le préciser."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "text": "La génération d'images de personnes réelles ou de contenus sensibles soulève des questions juridiques et éthiques importantes. Le niveau 4 y revient."
+        }
+      ]
     }
   ],
-  "examples": [],
+  "examples": [
+    {
+      "title": "Illustration pour une présentation",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "On peut générer rapidement une illustration conceptuelle pour un slide. Il reste prudent de la relire, de vérifier qu'elle ne contient pas d'éléments incohérents, et de s'assurer que l'usage est conforme aux conditions du service."
+        }
+      ]
+    }
+  ],
   "exercises": [
     {
       "id": "ex1",
-      "type": "prompt",
-      "title": "Description trop vague d'une illustration de formation, avec corrigé"
-    },
-    {
-      "id": "ex2",
       "type": "mcq",
-      "title": "Quelles demandes sont inadaptées ou risquées ?"
-    },
-    {
-      "id": "ex3",
-      "type": "case",
-      "title": "Une image générée utilisée comme photo d'actualité interne"
+      "title": "Quel est un risque spécifique de la génération d'images ?",
+      "choices": [
+        {"id": "a", "text": "Les modèles ne peuvent jamais produire d'images réalistes."},
+        {"id": "b", "text": "Production possible de deepfakes et questions de droits sur les données d'entraînement."},
+        {"id": "c", "text": "Les images générées sont toujours parfaitement cohérentes."}
+      ],
+      "correct": "b",
+      "explain": "Les questions de droits et de désinformation sont centrales avec ces outils."
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "Un prompt plus précis améliore généralement la qualité et la pertinence d'une image générée.",
+      "correct": true,
+      "explain": "Comme pour le texte, la qualité de la consigne est déterminante."
+    }
+  ],
   "recap": {
-    "points": [],
-    "next": ""
+    "points": [
+      "Les modèles de diffusion génèrent des images en transformant progressivement du bruit selon un prompt.",
+      "La génération vidéo progresse mais reste plus limitée en contrôle et en durée.",
+      "Les usages sont nombreux, mais les questions de droits et de deepfakes doivent être anticipées.",
+      "La relecture et la transparence restent nécessaires."
+    ],
+    "next": "Le dernier module du niveau 2 aborde la synthèse et la reconnaissance vocale."
   },
   "narration": {
-    "theme": "Créative mais prudente, avec un rappel clair sur les personnes et les marques.",
+    "theme": "Présentation des capacités et des limites de la génération visuelle.",
     "audioSrc": null
   }
 }
