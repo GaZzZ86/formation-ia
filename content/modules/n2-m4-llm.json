@@ -25,7 +25,7 @@
         "text": "Un grand modèle de langage (Large Language Model, LLM) est un réseau de neurones, le plus souvent de type transformer, entraîné sur d'énormes quantités de texte pour prédire le mot (ou le token) suivant. Cette tâche simple, répétée à très grande échelle, produit des capacités surprenantes : répondre à des questions, résumer, traduire, écrire du code, raisonner de façon limitée."
       }
     ],
-    "audioSrc": "assets/audio/n2-m4-narration.mp3"
+    "audioSrc": "assets/audio/n2-m4-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -117,6 +117,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n2-m4-narration.mp3"
+    "audioSrc": "assets/audio/n2-m4-narration.mp3?v=2"
   }
 }
