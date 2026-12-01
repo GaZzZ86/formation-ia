@@ -145,26 +145,29 @@ export function speakText(text, options = {}) {
   emit("speech");
 }
 
-export function playAudioFile(src) {
+export function playAudioFile(src, fallbackText) {
   stopSpeech();
-  if (!src) return null;
-  // Cache buster to avoid stale responses
+  if (!src) {
+    if (fallbackText) speakText(fallbackText);
+    return null;
+  }
   const busted = src + (src.includes("?") ? "&" : "?") + "v=" + Date.now();
   const audio = new Audio(appUrl(busted));
   audio.playbackRate = rate;
-  audio.addEventListener("ended", () => { currentAudio = null; emit(null); });
-  audio.addEventListener("error", () => {
-    console.warn("Audio failed, falling back to speech:", src);
+  const fail = () => {
+    console.warn("Audio failed, falling back to speech synthesis:", src);
     currentAudio = null;
     emit(null);
-  });
+    if (fallbackText) speakText(fallbackText);
+  };
+  audio.addEventListener("ended", () => { currentAudio = null; emit(null); });
+  audio.addEventListener("error", fail);
   currentAudio = audio;
   const playPromise = audio.play();
   if (playPromise && typeof playPromise.catch === "function") {
     playPromise.catch((err) => {
       console.warn("Audio play rejected:", err);
-      currentAudio = null;
-      emit(null);
+      fail();
     });
   }
   emit("audio");
@@ -173,7 +176,7 @@ export function playAudioFile(src) {
 
 export function startNarration(payload) {
   if (payload.audioSrc) {
-    playAudioFile(payload.audioSrc);
+    playAudioFile(payload.audioSrc, payload.text);
     return;
   }
   speakText(payload.text);
