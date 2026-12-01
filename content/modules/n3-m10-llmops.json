@@ -4,87 +4,96 @@
   "number": "3.10",
   "title": "MLOps et LLMOps",
   "durationMinutes": 25,
-  "status": "coming-soon",
+  "status": "published",
   "prerequisites": [
     {
       "id": "n3-m3-evaluation",
-      "label": "Module 3.3",
-      "required": false
-    },
-    {
-      "id": "n3-m5-couts",
-      "label": "Module 3.5 recommandé",
+      "label": "Module 3.3 recommandé",
       "required": false
     }
   ],
   "objectives": [
-    "Expliquer pourquoi un prototype d'IA n'est pas un service en production",
-    "Citer les piliers : versionnage, évaluation continue, supervision, gestion des prompts et des données, retour arrière",
-    "Distinguer MLOps classique et spécificités des LLM : prompts, hallucinations, coûts par requête, traces"
-  ],
-  "plan": [
-    "Du démonstrateur au service",
-    "Ce que l'on versionne : modèle, prompt, index, configuration",
-    "Superviser la qualité et le coût dans le temps",
-    "Organisation : rôles, alertes, revue"
+    "Comprendre ce que recouvrent MLOps et LLMOps",
+    "Identifier les pratiques essentielles pour passer en production",
+    "Situer les spécificités des systèmes à base de LLM"
   ],
   "hook": {
-    "title": "MLOps et LLMOps",
-    "blocks": [],
-    "video": {
-      "src": null,
-      "script": "Un assistant interne dont les réponses se dégradent après une mise à jour de documents, et comment on s'en aperçoit, environ 60 à 75 secondes.",
-      "animation": null,
-      "title": "Vidéo à venir"
-    }
+    "title": "De la démo à un système qui tourne",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "MLOps désigne l'ensemble des pratiques pour développer, déployer et maintenir des systèmes de machine learning de façon fiable. LLMOps en est l'adaptation aux systèmes qui utilisent des grands modèles de langage."
+      }
+    ]
   },
   "sections": [
     {
       "id": "s1",
-      "title": "Du démonstrateur au service",
-      "blocks": []
+      "title": "Les piliers",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Versioning des données, des prompts, des modèles et du code.",
+            "Évaluation continue et détection de régressions.",
+            "Monitoring en production (latence, coût, qualité, erreurs).",
+            "Gestion des accès, des secrets et de la sécurité.",
+            "Possibilité de revenir en arrière rapidement."
+          ]
+        }
+      ]
     },
     {
       "id": "s2",
-      "title": "Ce que l'on versionne : modèle, prompt, index, configuration",
-      "blocks": []
-    },
-    {
-      "id": "s3",
-      "title": "Superviser la qualité et le coût dans le temps",
-      "blocks": []
-    },
-    {
-      "id": "s4",
-      "title": "Organisation : rôles, alertes, revue",
-      "blocks": []
+      "title": "Spécificités LLM",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Avec les LLM, on versionne aussi les prompts et les configurations de RAG. Le monitoring doit inclure des signaux de qualité (hallucinations, refus inappropriés, coût par requête). Les mises à jour du modèle fournisseur peuvent changer le comportement sans que vous ayez modifié votre code."
+        },
+        {
+          "type": "callout",
+          "text": "Un système en production a besoin de logs, d'alertes et d'une procédure de rollback, même s'il « marche » en démo."
+        }
+      ]
     }
   ],
-  "examples": [],
   "exercises": [
     {
       "id": "ex1",
-      "type": "match",
-      "title": "Classer des pratiques en acceptable en prototype ou indispensable en production"
-    },
-    {
-      "id": "ex2",
       "type": "mcq",
-      "title": "Que faut-il journaliser, et pourquoi ?"
-    },
-    {
-      "id": "ex3",
-      "type": "case",
-      "title": "Un prompt modifié en silence, sans test de régression"
+      "title": "Pourquoi versionner les prompts dans un système LLM ?",
+      "choices": [
+        {"id": "a", "text": "Parce qu'un changement de prompt peut modifier fortement le comportement, au même titre qu'un changement de code."},
+        {"id": "b", "text": "Parce que les prompts sont toujours secrets."},
+        {"id": "c", "text": "Ce n'est pas nécessaire."}
+      ],
+      "correct": "a",
+      "explain": "Le prompt fait partie du système. Le versionner permet de tracer et de revenir en arrière."
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "Une fois qu'un assistant IA fonctionne en démo, il peut être mis en production sans monitoring particulier.",
+      "correct": false,
+      "explain": "Le monitoring, l'évaluation continue et les procédures de rollback sont indispensables en production."
+    }
+  ],
   "recap": {
-    "points": [],
-    "next": ""
+    "points": [
+      "MLOps/LLMOps regroupent les pratiques pour industrialiser les systèmes d'IA.",
+      "Versioning, évaluation, monitoring et sécurité sont essentiels.",
+      "Avec les LLM, les prompts et les configurations de RAG doivent aussi être gérés.",
+      "La production demande plus que une démo qui fonctionne."
+    ],
+    "next": "Le niveau 4 aborde la gouvernance, le droit, l'éthique et le déploiement responsable."
   },
   "narration": {
-    "theme": "Opérationnelle, pour nourrir le dialogue entre métier, informatique et data.",
+    "theme": "Pratiques essentielles pour passer du prototype à la production.",
     "audioSrc": null
   }
 }
