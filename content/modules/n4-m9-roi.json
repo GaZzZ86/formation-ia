@@ -18,7 +18,8 @@
         "type": "p",
         "text": "Beaucoup de projets d'IA commencent par une démo impressionnante et peinent ensuite à démontrer une valeur durable. Un bon cadrage dès le départ augmente fortement les chances de succès."
       }
-    ]
+    ],
+    "audioSrc": "assets/audio/n4-m9-narration.mp3"
   },
   "sections": [
     {
@@ -59,9 +60,18 @@
       "type": "mcq",
       "title": "Quelle est une bonne façon de démarrer un projet d'IA en entreprise ?",
       "choices": [
-        {"id": "a", "text": "Viser immédiatement la transformation complète d'un métier."},
-        {"id": "b", "text": "Choisir un cas d'usage précis, mesurable, avec un périmètre limité."},
-        {"id": "c", "text": "Acheter le modèle le plus puissant sans cas d'usage défini."}
+        {
+          "id": "a",
+          "text": "Viser immédiatement la transformation complète d'un métier."
+        },
+        {
+          "id": "b",
+          "text": "Choisir un cas d'usage précis, mesurable, avec un périmètre limité."
+        },
+        {
+          "id": "c",
+          "text": "Acheter le modèle le plus puissant sans cas d'usage défini."
+        }
       ],
       "correct": "b",
       "explain": "Un périmètre étroit et mesurable permet d'apprendre et de démontrer de la valeur rapidement."
@@ -87,7 +97,7 @@
     "next": "Les derniers modules abordent la conduite du changement et l'impact sur les métiers."
   },
   "narration": {
-    "theme": "Approche pragmatique du cadrage et de la valeur.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n4-m9-narration.mp3"
   }
 }
