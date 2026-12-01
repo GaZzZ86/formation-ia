@@ -28,7 +28,8 @@
       "animation": "timeline-1956",
       "title": "Frise animée des grandes dates",
       "script": "Frise animée d'environ 60 secondes, de 1950 et 1956 jusqu'à l'arrivée des assistants grand public en 2022, en passant par les hivers de l'IA, Deep Blue, AlexNet et les transformers."
-    }
+    },
+    "audioSrc": "assets/audio/n1-m1-narration.mp3"
   },
   "sections": [
     {
@@ -391,7 +392,7 @@
     "next": "Le module 1.2 pose le vocabulaire de base, pour parler de modèle, d'inférence, de token ou de prompt sans malentendu."
   },
   "narration": {
-    "theme": "Une promenade dans le temps, au ton posé, pour dédramatiser l'impression de nouveauté absolue.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n1-m1-narration.mp3"
   }
 }
