@@ -29,7 +29,7 @@
         "text": "Ce module explique, sans mathématiques, ce que cette architecture a changé et pourquoi elle a permis le bond vers l'IA générative grand public."
       }
     ],
-    "audioSrc": "assets/audio/n2-m3-narration.mp3"
+    "audioSrc": "assets/audio/n2-m3-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -134,6 +134,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n2-m3-narration.mp3"
+    "audioSrc": "assets/audio/n2-m3-narration.mp3?v=2"
   }
 }
