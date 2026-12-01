@@ -24,7 +24,8 @@
         "type": "p",
         "text": "Deux modèles peuvent produire des réponses fluides et pourtant avoir des niveaux de fiabilité très différents sur votre cas d'usage. Sans évaluation structurée, on risque de choisir sur la base d'impressions ou de démos."
       }
-    ]
+    ],
+    "audioSrc": "assets/audio/n3-m3-narration.mp3"
   },
   "sections": [
     {
@@ -64,9 +65,18 @@
       "type": "mcq",
       "title": "Quelle est la meilleure pratique pour évaluer un assistant sur vos procédures internes ?",
       "choices": [
-        {"id": "a", "text": "Se fier uniquement au classement public du modèle."},
-        {"id": "b", "text": "Construire un jeu de questions-réponses tirées de vos documents et faire évaluer par des experts."},
-        {"id": "c", "text": "Demander au modèle s'il est bon."}
+        {
+          "id": "a",
+          "text": "Se fier uniquement au classement public du modèle."
+        },
+        {
+          "id": "b",
+          "text": "Construire un jeu de questions-réponses tirées de vos documents et faire évaluer par des experts."
+        },
+        {
+          "id": "c",
+          "text": "Demander au modèle s'il est bon."
+        }
       ],
       "correct": "b",
       "explain": "L'évaluation sur vos propres cas d'usage est bien plus informative qu'un benchmark général."
@@ -92,7 +102,7 @@
     "next": "Le module suivant présente les modèles open source."
   },
   "narration": {
-    "theme": "Importance et méthodes d'évaluation pragmatiques.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n3-m3-narration.mp3"
   }
 }
