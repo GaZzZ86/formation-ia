@@ -1,81 +1,340 @@
 {
   "app": {
     "name": "Formation IA",
-    "tagline": "Comprendre l'intelligence artificielle, de la d\u00e9couverte \u00e0 la gouvernance.",
+    "tagline": "Comprendre l'intelligence artificielle, de la découverte à la gouvernance.",
     "version": "1.0.0"
   },
   "levels": [
     {
       "id": "n1",
       "number": 1,
-      "title": "D\u00e9couvrir",
-      "intention": "Acqu\u00e9rir un langage commun et des rep\u00e8res solides, pour suivre une conversation professionnelle et \u00e9viter les malentendus.",
+      "title": "Découvrir",
+      "intention": "Acquérir un langage commun et des repères solides, pour suivre une conversation professionnelle et éviter les malentendus.",
       "durationLabel": "environ 2 h 40",
       "modules": [
-        {"id": "n1-m1-generalites", "file": "modules/n1-m1-generalites.json", "number": "1.1", "title": "G\u00e9n\u00e9ralit\u00e9s et histoire de l'IA", "durationMinutes": 25, "status": "published"},
-        {"id": "n1-m2-termes", "file": "modules/n1-m2-termes.json", "number": "1.2", "title": "Les diff\u00e9rents termes utilis\u00e9s dans l'IA", "durationMinutes": 20, "status": "published"},
-        {"id": "n1-m3-types", "file": "modules/n1-m3-types.json", "number": "1.3", "title": "Les diff\u00e9rents types d'IA", "durationMinutes": 25, "status": "published"},
-        {"id": "n1-m4-generative", "file": "modules/n1-m4-generative.json", "number": "1.4", "title": "L'IA g\u00e9n\u00e9rative", "durationMinutes": 25, "status": "published"},
-        {"id": "n1-m5-quotidien", "file": "modules/n1-m5-quotidien.json", "number": "1.5", "title": "L'IA au quotidien", "durationMinutes": 20, "status": "published"},
-        {"id": "n1-m6-limites", "file": "modules/n1-m6-limites.json", "number": "1.6", "title": "Les diff\u00e9rentes IA g\u00e9n\u00e9ratives et leurs limites", "durationMinutes": 25, "status": "published"},
-        {"id": "n1-m7-hallucinations", "file": "modules/n1-m7-hallucinations.json", "number": "1.7", "title": "Hallucinations", "durationMinutes": 20, "status": "published"}
+        {
+          "id": "n1-m1-generalites",
+          "file": "modules/n1-m1-generalites.json",
+          "number": "1.1",
+          "title": "Généralités et histoire de l'IA",
+          "durationMinutes": 25,
+          "status": "published"
+        },
+        {
+          "id": "n1-m2-termes",
+          "file": "modules/n1-m2-termes.json",
+          "number": "1.2",
+          "title": "Les différents termes utilisés dans l'IA",
+          "durationMinutes": 20,
+          "status": "published"
+        },
+        {
+          "id": "n1-m3-types",
+          "file": "modules/n1-m3-types.json",
+          "number": "1.3",
+          "title": "Les différents types d'IA",
+          "durationMinutes": 25,
+          "status": "published"
+        },
+        {
+          "id": "n1-m4-generative",
+          "file": "modules/n1-m4-generative.json",
+          "number": "1.4",
+          "title": "L'IA générative",
+          "durationMinutes": 25,
+          "status": "published"
+        },
+        {
+          "id": "n1-m5-quotidien",
+          "file": "modules/n1-m5-quotidien.json",
+          "number": "1.5",
+          "title": "L'IA au quotidien",
+          "durationMinutes": 20,
+          "status": "published"
+        },
+        {
+          "id": "n1-m6-limites",
+          "file": "modules/n1-m6-limites.json",
+          "number": "1.6",
+          "title": "Les différentes IA génératives et leurs limites",
+          "durationMinutes": 25,
+          "status": "published"
+        },
+        {
+          "id": "n1-m7-hallucinations",
+          "file": "modules/n1-m7-hallucinations.json",
+          "number": "1.7",
+          "title": "Hallucinations",
+          "durationMinutes": 20,
+          "status": "published"
+        }
       ]
     },
     {
       "id": "n2",
       "number": 2,
       "title": "Comprendre",
-      "intention": "Se faire une repr\u00e9sentation juste du fonctionnement, sans devenir ing\u00e9nieur.",
+      "intention": "Se faire une représentation juste du fonctionnement, sans devenir ingénieur.",
       "durationLabel": "environ 3 h 55",
       "modules": [
-        {"id": "n2-m1-machine-learning", "file": "modules/n2-m1-machine-learning.json", "number": "2.1", "title": "Bases du machine learning", "durationMinutes": 30, "status": "published"},
-        {"id": "n2-m2-deep-learning", "file": "modules/n2-m2-deep-learning.json", "number": "2.2", "title": "Deep learning vs IA classique", "durationMinutes": 25, "status": "coming-soon"},
-        {"id": "n2-m3-transformers", "file": "modules/n2-m3-transformers.json", "number": "2.3", "title": "Les transformers et la naissance de l'IAG", "durationMinutes": 30, "status": "coming-soon"},
-        {"id": "n2-m4-llm", "file": "modules/n2-m4-llm.json", "number": "2.4", "title": "Les LLM", "durationMinutes": 25, "status": "coming-soon"},
-        {"id": "n2-m5-embeddings", "file": "modules/n2-m5-embeddings.json", "number": "2.5", "title": "Embeddings et bases vectorielles", "durationMinutes": 25, "status": "coming-soon"},
-        {"id": "n2-m6-raisonnement", "file": "modules/n2-m6-raisonnement.json", "number": "2.6", "title": "Mod\u00e8les de raisonnement et multimodalit\u00e9", "durationMinutes": 25, "status": "coming-soon"},
-        {"id": "n2-m7-prompts", "file": "modules/n2-m7-prompts.json", "number": "2.7", "title": "Cr\u00e9ation et optimisation des prompts", "durationMinutes": 30, "status": "coming-soon"},
-        {"id": "n2-m8-images-videos", "file": "modules/n2-m8-images-videos.json", "number": "2.8", "title": "G\u00e9n\u00e9ration d'images et de vid\u00e9os", "durationMinutes": 25, "status": "coming-soon"},
-        {"id": "n2-m9-tts-stt", "file": "modules/n2-m9-tts-stt.json", "number": "2.9", "title": "TTS et STT", "durationMinutes": 20, "status": "coming-soon"}
+        {
+          "id": "n2-m1-machine-learning",
+          "file": "modules/n2-m1-machine-learning.json",
+          "number": "2.1",
+          "title": "Bases du machine learning",
+          "durationMinutes": 30,
+          "status": "published"
+        },
+        {
+          "id": "n2-m2-deep-learning",
+          "file": "modules/n2-m2-deep-learning.json",
+          "number": "2.2",
+          "title": "Deep learning vs IA classique",
+          "durationMinutes": 25,
+          "status": "published"
+        },
+        {
+          "id": "n2-m3-transformers",
+          "file": "modules/n2-m3-transformers.json",
+          "number": "2.3",
+          "title": "Les transformers et la naissance de l'IAG",
+          "durationMinutes": 30,
+          "status": "coming-soon"
+        },
+        {
+          "id": "n2-m4-llm",
+          "file": "modules/n2-m4-llm.json",
+          "number": "2.4",
+          "title": "Les LLM",
+          "durationMinutes": 25,
+          "status": "coming-soon"
+        },
+        {
+          "id": "n2-m5-embeddings",
+          "file": "modules/n2-m5-embeddings.json",
+          "number": "2.5",
+          "title": "Embeddings et bases vectorielles",
+          "durationMinutes": 25,
+          "status": "coming-soon"
+        },
+        {
+          "id": "n2-m6-raisonnement",
+          "file": "modules/n2-m6-raisonnement.json",
+          "number": "2.6",
+          "title": "Modèles de raisonnement et multimodalité",
+          "durationMinutes": 25,
+          "status": "coming-soon"
+        },
+        {
+          "id": "n2-m7-prompts",
+          "file": "modules/n2-m7-prompts.json",
+          "number": "2.7",
+          "title": "Création et optimisation des prompts",
+          "durationMinutes": 30,
+          "status": "coming-soon"
+        },
+        {
+          "id": "n2-m8-images-videos",
+          "file": "modules/n2-m8-images-videos.json",
+          "number": "2.8",
+          "title": "Génération d'images et de vidéos",
+          "durationMinutes": 25,
+          "status": "coming-soon"
+        },
+        {
+          "id": "n2-m9-tts-stt",
+          "file": "modules/n2-m9-tts-stt.json",
+          "number": "2.9",
+          "title": "TTS et STT",
+          "durationMinutes": 20,
+          "status": "coming-soon"
+        }
       ]
     },
     {
       "id": "n3",
       "number": 3,
-      "title": "Ma\u00eetriser",
-      "intention": "Savoir choisir et cadrer des solutions : RAG, agents, mod\u00e8les, pratiques de construction et de mise en production.",
+      "title": "Maîtriser",
+      "intention": "Savoir choisir et cadrer des solutions : RAG, agents, modèles, pratiques de construction et de mise en production.",
       "durationLabel": "environ 4 h 15",
       "modules": [
-        {"id": "n3-m1-rag", "file": "modules/n3-m1-rag.json", "number": "3.1", "title": "Le RAG", "durationMinutes": 30, "status": "coming-soon"},
-        {"id": "n3-m2-choix-approche", "file": "modules/n3-m2-choix-approche.json", "number": "3.2", "title": "Prompt, RAG ou fine-tuning : que choisir ?", "durationMinutes": 25, "status": "coming-soon"},
-        {"id": "n3-m3-evaluation", "file": "modules/n3-m3-evaluation.json", "number": "3.3", "title": "\u00c9valuation des mod\u00e8les", "durationMinutes": 25, "status": "coming-soon"},
-        {"id": "n3-m4-open-source", "file": "modules/n3-m4-open-source.json", "number": "3.4", "title": "Mod\u00e8les open source (Qwen, Llama, Mistral, Gemma\u2026)", "durationMinutes": 25, "status": "coming-soon"},
-        {"id": "n3-m5-couts", "file": "modules/n3-m5-couts.json", "number": "3.5", "title": "Co\u00fbts et choix d'un mod\u00e8le", "durationMinutes": 25, "status": "coming-soon"},
-        {"id": "n3-m6-agents", "file": "modules/n3-m6-agents.json", "number": "3.6", "title": "Les agents et le multi-agentique", "durationMinutes": 30, "status": "coming-soon"},
-        {"id": "n3-m7-mcp", "file": "modules/n3-m7-mcp.json", "number": "3.7", "title": "MCP is the new API ?", "durationMinutes": 25, "status": "coming-soon"},
-        {"id": "n3-m8-vibe-coding", "file": "modules/n3-m8-vibe-coding.json", "number": "3.8", "title": "Vibe coding et bonnes pratiques", "durationMinutes": 25, "status": "coming-soon"},
-        {"id": "n3-m9-retrodocumentation", "file": "modules/n3-m9-retrodocumentation.json", "number": "3.9", "title": "R\u00e9trodocumentation", "durationMinutes": 20, "status": "coming-soon"},
-        {"id": "n3-m10-llmops", "file": "modules/n3-m10-llmops.json", "number": "3.10", "title": "MLOps et LLMOps", "durationMinutes": 25, "status": "coming-soon"}
+        {
+          "id": "n3-m1-rag",
+          "file": "modules/n3-m1-rag.json",
+          "number": "3.1",
+          "title": "Le RAG",
+          "durationMinutes": 30,
+          "status": "coming-soon"
+        },
+        {
+          "id": "n3-m2-choix-approche",
+          "file": "modules/n3-m2-choix-approche.json",
+          "number": "3.2",
+          "title": "Prompt, RAG ou fine-tuning : que choisir ?",
+          "durationMinutes": 25,
+          "status": "coming-soon"
+        },
+        {
+          "id": "n3-m3-evaluation",
+          "file": "modules/n3-m3-evaluation.json",
+          "number": "3.3",
+          "title": "Évaluation des modèles",
+          "durationMinutes": 25,
+          "status": "coming-soon"
+        },
+        {
+          "id": "n3-m4-open-source",
+          "file": "modules/n3-m4-open-source.json",
+          "number": "3.4",
+          "title": "Modèles open source (Qwen, Llama, Mistral, Gemma…)",
+          "durationMinutes": 25,
+          "status": "coming-soon"
+        },
+        {
+          "id": "n3-m5-couts",
+          "file": "modules/n3-m5-couts.json",
+          "number": "3.5",
+          "title": "Coûts et choix d'un modèle",
+          "durationMinutes": 25,
+          "status": "coming-soon"
+        },
+        {
+          "id": "n3-m6-agents",
+          "file": "modules/n3-m6-agents.json",
+          "number": "3.6",
+          "title": "Les agents et le multi-agentique",
+          "durationMinutes": 30,
+          "status": "coming-soon"
+        },
+        {
+          "id": "n3-m7-mcp",
+          "file": "modules/n3-m7-mcp.json",
+          "number": "3.7",
+          "title": "MCP is the new API ?",
+          "durationMinutes": 25,
+          "status": "coming-soon"
+        },
+        {
+          "id": "n3-m8-vibe-coding",
+          "file": "modules/n3-m8-vibe-coding.json",
+          "number": "3.8",
+          "title": "Vibe coding et bonnes pratiques",
+          "durationMinutes": 25,
+          "status": "coming-soon"
+        },
+        {
+          "id": "n3-m9-retrodocumentation",
+          "file": "modules/n3-m9-retrodocumentation.json",
+          "number": "3.9",
+          "title": "Rétrodocumentation",
+          "durationMinutes": 20,
+          "status": "coming-soon"
+        },
+        {
+          "id": "n3-m10-llmops",
+          "file": "modules/n3-m10-llmops.json",
+          "number": "3.10",
+          "title": "MLOps et LLMOps",
+          "durationMinutes": 25,
+          "status": "coming-soon"
+        }
       ]
     },
     {
       "id": "n4",
       "number": 4,
-      "title": "Gouverner et d\u00e9ployer",
-      "intention": "Poser le cadre d'un usage responsable en organisation : droit, \u00e9thique, donn\u00e9es, valeur et adoption.",
+      "title": "Gouverner et déployer",
+      "intention": "Poser le cadre d'un usage responsable en organisation : droit, éthique, données, valeur et adoption.",
       "durationLabel": "environ 4 h 35",
       "modules": [
-        {"id": "n4-m1-reglementation", "file": "modules/n4-m1-reglementation.json", "number": "4.1", "title": "La r\u00e9glementation de l'IA (AI Act, RGPD)", "durationMinutes": 30, "status": "coming-soon"},
-        {"id": "n4-m2-ethique", "file": "modules/n4-m2-ethique.json", "number": "4.2", "title": "Biais, \u00e9thique et IA responsable", "durationMinutes": 25, "status": "coming-soon"},
-        {"id": "n4-m3-propriete-intellectuelle", "file": "modules/n4-m3-propriete-intellectuelle.json", "number": "4.3", "title": "Propri\u00e9t\u00e9 intellectuelle et droit d'auteur", "durationMinutes": 25, "status": "coming-soon"},
-        {"id": "n4-m4-securite", "file": "modules/n4-m4-securite.json", "number": "4.4", "title": "La s\u00e9curit\u00e9 et l'IA", "durationMinutes": 25, "status": "coming-soon"},
-        {"id": "n4-m5-deepfakes", "file": "modules/n4-m5-deepfakes.json", "number": "4.5", "title": "Deepfakes et d\u00e9sinformation", "durationMinutes": 20, "status": "coming-soon"},
-        {"id": "n4-m6-ecologie", "file": "modules/n4-m6-ecologie.json", "number": "4.6", "title": "L'impact \u00e9cologique de l'IA", "durationMinutes": 20, "status": "coming-soon"},
-        {"id": "n4-m7-gouvernance-donnees", "file": "modules/n4-m7-gouvernance-donnees.json", "number": "4.7", "title": "Gouvernance des donn\u00e9es dans l'IA", "durationMinutes": 25, "status": "coming-soon"},
-        {"id": "n4-m8-qualite-donnees", "file": "modules/n4-m8-qualite-donnees.json", "number": "4.8", "title": "Qualit\u00e9 des donn\u00e9es d'entra\u00eenement", "durationMinutes": 25, "status": "coming-soon"},
-        {"id": "n4-m9-roi", "file": "modules/n4-m9-roi.json", "number": "4.9", "title": "Cas d'usage, ROI et valeur produite", "durationMinutes": 30, "status": "coming-soon"},
-        {"id": "n4-m10-conduite-changement", "file": "modules/n4-m10-conduite-changement.json", "number": "4.10", "title": "Conduite du changement et impact sur les m\u00e9tiers", "durationMinutes": 25, "status": "coming-soon"},
-        {"id": "n4-m11-metier-developpeur", "file": "modules/n4-m11-metier-developpeur.json", "number": "4.11", "title": "IA et m\u00e9tier de d\u00e9veloppeur : impacts et nouvelles pratiques", "durationMinutes": 25, "status": "coming-soon"}
+        {
+          "id": "n4-m1-reglementation",
+          "file": "modules/n4-m1-reglementation.json",
+          "number": "4.1",
+          "title": "La réglementation de l'IA (AI Act, RGPD)",
+          "durationMinutes": 30,
+          "status": "coming-soon"
+        },
+        {
+          "id": "n4-m2-ethique",
+          "file": "modules/n4-m2-ethique.json",
+          "number": "4.2",
+          "title": "Biais, éthique et IA responsable",
+          "durationMinutes": 25,
+          "status": "coming-soon"
+        },
+        {
+          "id": "n4-m3-propriete-intellectuelle",
+          "file": "modules/n4-m3-propriete-intellectuelle.json",
+          "number": "4.3",
+          "title": "Propriété intellectuelle et droit d'auteur",
+          "durationMinutes": 25,
+          "status": "coming-soon"
+        },
+        {
+          "id": "n4-m4-securite",
+          "file": "modules/n4-m4-securite.json",
+          "number": "4.4",
+          "title": "La sécurité et l'IA",
+          "durationMinutes": 25,
+          "status": "coming-soon"
+        },
+        {
+          "id": "n4-m5-deepfakes",
+          "file": "modules/n4-m5-deepfakes.json",
+          "number": "4.5",
+          "title": "Deepfakes et désinformation",
+          "durationMinutes": 20,
+          "status": "coming-soon"
+        },
+        {
+          "id": "n4-m6-ecologie",
+          "file": "modules/n4-m6-ecologie.json",
+          "number": "4.6",
+          "title": "L'impact écologique de l'IA",
+          "durationMinutes": 20,
+          "status": "coming-soon"
+        },
+        {
+          "id": "n4-m7-gouvernance-donnees",
+          "file": "modules/n4-m7-gouvernance-donnees.json",
+          "number": "4.7",
+          "title": "Gouvernance des données dans l'IA",
+          "durationMinutes": 25,
+          "status": "coming-soon"
+        },
+        {
+          "id": "n4-m8-qualite-donnees",
+          "file": "modules/n4-m8-qualite-donnees.json",
+          "number": "4.8",
+          "title": "Qualité des données d'entraînement",
+          "durationMinutes": 25,
+          "status": "coming-soon"
+        },
+        {
+          "id": "n4-m9-roi",
+          "file": "modules/n4-m9-roi.json",
+          "number": "4.9",
+          "title": "Cas d'usage, ROI et valeur produite",
+          "durationMinutes": 30,
+          "status": "coming-soon"
+        },
+        {
+          "id": "n4-m10-conduite-changement",
+          "file": "modules/n4-m10-conduite-changement.json",
+          "number": "4.10",
+          "title": "Conduite du changement et impact sur les métiers",
+          "durationMinutes": 25,
+          "status": "coming-soon"
+        },
+        {
+          "id": "n4-m11-metier-developpeur",
+          "file": "modules/n4-m11-metier-developpeur.json",
+          "number": "4.11",
+          "title": "IA et métier de développeur : impacts et nouvelles pratiques",
+          "durationMinutes": 25,
+          "status": "coming-soon"
+        }
       ]
     }
   ]
