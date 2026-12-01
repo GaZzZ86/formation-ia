@@ -24,7 +24,8 @@
         "type": "p",
         "text": "Le RAG (Retrieval-Augmented Generation) consiste à retrouver d'abord les passages pertinents dans vos documents, puis à les fournir au modèle de langage en contexte pour qu'il réponde en s'appuyant dessus. Cela permet d'utiliser des informations à jour ou internes sans réentraîner le modèle."
       }
-    ]
+    ],
+    "audioSrc": "assets/audio/n3-m1-narration.mp3"
   },
   "sections": [
     {
@@ -79,9 +80,18 @@
       "type": "mcq",
       "title": "Quel est l'avantage principal du RAG par rapport au fine-tuning ?",
       "choices": [
-        {"id": "a", "text": "Il permet d'utiliser des documents à jour sans réentraîner le modèle."},
-        {"id": "b", "text": "Il rend le modèle plus petit."},
-        {"id": "c", "text": "Il supprime tout risque d'hallucination."}
+        {
+          "id": "a",
+          "text": "Il permet d'utiliser des documents à jour sans réentraîner le modèle."
+        },
+        {
+          "id": "b",
+          "text": "Il rend le modèle plus petit."
+        },
+        {
+          "id": "c",
+          "text": "Il supprime tout risque d'hallucination."
+        }
       ],
       "correct": "a",
       "explain": "Le RAG injecte l'information au moment de la question, sans modifier les poids du modèle."
@@ -107,7 +117,7 @@
     "next": "Le module suivant aide à choisir entre prompt simple, RAG et fine-tuning."
   },
   "narration": {
-    "theme": "Explication pas à pas du RAG avec ses forces et limites.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n3-m1-narration.mp3"
   }
 }
