@@ -4,82 +4,109 @@
   "number": "2.4",
   "title": "Les LLM",
   "durationMinutes": 25,
-  "status": "coming-soon",
+  "status": "published",
   "prerequisites": [
     {
       "id": "n2-m3-transformers",
-      "label": "Module 2.3",
+      "label": "Module 2.3 recommandé",
       "required": false
     }
   ],
   "objectives": [
-    "Définir un grand modèle de langage et son fonctionnement général : préentraînement, puis adaptation à l'usage",
-    "Expliquer tokens, fenêtre de contexte et température de façon opérationnelle",
-    "Distinguer préentraînement, alignement ou instruction, et ce que l'utilisateur configure"
-  ],
-  "plan": [
-    "Un modèle entraîné à poursuivre du texte, à grande échelle",
-    "Tokens et fenêtre de contexte : ce qui rentre, ce qui est laissé de côté",
-    "De l'entraînement à l'assistant : instructions et garde-fous",
-    "Paramètres d'usage que l'on peut ajuster : température, longueur"
+    "Définir ce qu'est un grand modèle de langage (LLM)",
+    "Comprendre à haut niveau comment il génère du texte",
+    "Distinguer pré-entraînement, affinage et usage en inférence"
   ],
   "hook": {
-    "title": "Les LLM",
-    "blocks": [],
-    "video": {
-      "src": null,
-      "script": "Un long document collé dans un chat, et ce qui se passe lorsqu'on dépasse la fenêtre, environ 60 secondes.",
-      "animation": null,
-      "title": "Vidéo à venir"
-    }
+    "title": "Des modèles qui prédisent le mot suivant… à grande échelle",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Un grand modèle de langage (Large Language Model, LLM) est un réseau de neurones, le plus souvent de type transformer, entraîné sur d'énormes quantités de texte pour prédire le mot (ou le token) suivant. Cette tâche simple, répétée à très grande échelle, produit des capacités surprenantes : répondre à des questions, résumer, traduire, écrire du code, raisonner de façon limitée."
+      }
+    ]
   },
   "sections": [
     {
       "id": "s1",
-      "title": "Un modèle entraîné à poursuivre du texte, à grande échelle",
-      "blocks": []
+      "title": "Qu'est-ce qu'un LLM ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Un LLM est un modèle de langage de grande taille. « Grande » fait référence au nombre de paramètres (des milliards) et au volume de texte d'entraînement (des centaines de milliards de tokens). GPT-3, Llama, Mistral, Gemini ou Claude sont des exemples de cette famille."
+        },
+        {
+          "type": "p",
+          "text": "Le modèle ne « sait » pas au sens humain. Il a appris des motifs statistiques très riches sur la façon dont les mots se suivent dans de très nombreux contextes. Lorsqu'on lui donne un début de texte (le prompt), il continue en choisissant, token après token, ce qui est le plus probable selon ce qu'il a appris."
+        }
+      ]
     },
     {
       "id": "s2",
-      "title": "Tokens et fenêtre de contexte : ce qui rentre, ce qui est laissé de côté",
-      "blocks": []
-    },
-    {
-      "id": "s3",
-      "title": "De l'entraînement à l'assistant : instructions et garde-fous",
-      "blocks": []
-    },
-    {
-      "id": "s4",
-      "title": "Paramètres d'usage que l'on peut ajuster : température, longueur",
-      "blocks": []
+      "title": "Pré-entraînement, affinage, inférence",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Pré-entraînement : le modèle apprend sur un corpus massif et généraliste à prédire le token suivant. C'est l'étape la plus coûteuse.",
+            "Affinage (fine-tuning) ou alignement : on adapte le modèle à des consignes, à un style ou à des préférences humaines (RLHF, DPO…). C'est ce qui transforme un modèle brut en assistant utile.",
+            "Inférence : l'usage quotidien. On envoie un prompt, le modèle génère une réponse token par token. Aucun apprentissage n'a lieu à ce moment-là dans le cas standard."
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "Lorsque vous discutez avec ChatGPT ou un assistant similaire, vous faites de l'inférence sur un modèle déjà entraîné et affiné. Vous ne l'entraînez pas."
+        }
+      ]
     }
   ],
-  "examples": [],
+  "examples": [
+    {
+      "title": "Du modèle brut à l'assistant",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Un LLM pré-entraîné seul peut compléter un texte de façon fluide, mais il n'est pas forcément utile comme assistant. L'étape d'alignement (instructions, préférences) est ce qui lui permet de suivre des consignes, de refuser certaines demandes ou de structurer ses réponses."
+        }
+      ]
+    }
+  ],
   "exercises": [
     {
       "id": "ex1",
       "type": "mcq",
-      "title": "Que se passe-t-il si le contexte est trop long, ou si la température est élevée ?"
-    },
-    {
-      "id": "ex2",
-      "type": "cloze",
-      "title": "Expliquer token et contexte à un décideur"
-    },
-    {
-      "id": "ex3",
-      "type": "case",
-      "title": "Une consigne système contradictoire avec la question de l'utilisateur"
+      "title": "Que fait principalement un LLM pendant le pré-entraînement ?",
+      "choices": [
+        {"id": "a", "text": "Il apprend à prédire le token suivant sur d'énormes quantités de texte."},
+        {"id": "b", "text": "Il répond à des questions d'utilisateurs en temps réel."},
+        {"id": "c", "text": "Il vérifie ses réponses auprès d'une base de connaissances."}
+      ],
+      "correct": "a",
+      "explain": "Le pré-entraînement est une tâche de prédiction du token suivant, à très grande échelle."
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "Discuter avec un assistant comme ChatGPT entraîne le modèle sur vos conversations.",
+      "correct": false,
+      "explain": "Dans l'usage standard, vous faites de l'inférence. L'entraînement et l'affinage sont des phases distinctes, réalisées en amont par le fournisseur."
+    }
+  ],
   "recap": {
-    "points": [],
-    "next": ""
+    "points": [
+      "Un LLM est un grand modèle de langage, le plus souvent un transformer entraîné à prédire le token suivant.",
+      "Le pré-entraînement crée les connaissances statistiques générales ; l'affinage en fait un assistant utile.",
+      "L'usage quotidien est de l'inférence : aucun apprentissage n'a lieu à ce moment.",
+      "La fluidité de la réponse ne garantit pas son exactitude."
+    ],
+    "next": "Le module suivant explique les embeddings et les bases vectorielles, qui permettent de retrouver de l'information pertinente."
   },
   "narration": {
-    "theme": "Mode d'emploi conceptuel, utile avant les modules sur les coûts et le RAG.",
+    "theme": "Présentation claire des trois phases : pré-entraînement, affinage, inférence.",
     "audioSrc": null
   }
 }
