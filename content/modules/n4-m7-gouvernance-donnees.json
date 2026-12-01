@@ -18,7 +18,8 @@
         "type": "p",
         "text": "La qualité d'un système d'IA dépend fortement de la qualité et de la gouvernance des données qu'il utilise, que ce soit pour l'entraînement, le RAG ou l'évaluation."
       }
-    ]
+    ],
+    "audioSrc": "assets/audio/n4-m7-narration.mp3"
   },
   "sections": [
     {
@@ -59,9 +60,18 @@
       "type": "mcq",
       "title": "Pourquoi la traçabilité des données est-elle importante dans un projet d'IA ?",
       "choices": [
-        {"id": "a", "text": "Pour pouvoir expliquer et auditer ce sur quoi le système s'appuie."},
-        {"id": "b", "text": "Elle n'a aucun intérêt."},
-        {"id": "c", "text": "Uniquement pour des raisons esthétiques."}
+        {
+          "id": "a",
+          "text": "Pour pouvoir expliquer et auditer ce sur quoi le système s'appuie."
+        },
+        {
+          "id": "b",
+          "text": "Elle n'a aucun intérêt."
+        },
+        {
+          "id": "c",
+          "text": "Uniquement pour des raisons esthétiques."
+        }
       ],
       "correct": "a",
       "explain": "La traçabilité permet l'audit, la correction et la conformité."
@@ -87,7 +97,7 @@
     "next": "Le module suivant traite spécifiquement de la qualité des données d'entraînement."
   },
   "narration": {
-    "theme": "Importance de la gouvernance des données pour l'IA.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n4-m7-narration.mp3"
   }
 }
