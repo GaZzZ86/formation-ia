@@ -8,7 +8,7 @@ import { nextModule } from "../catalog.js";
 import { getModuleProgress, updateModuleProgress, recordQuiz, markCompleted } from "../progress.js";
 import { renderExercise } from "../exercises/index.js";
 import { renderMedia, renderFigure } from "../media/animations.js";
-import { startNarration, stopSpeech, pauseSpeech, resumeSpeech, setRate, getRate } from "../speech.js";
+import { startNarration, stopSpeech, pauseSpeech, resumeSpeech, setRate, getRate, createVoiceSelector } from "../speech.js";
 import { statusBadge } from "./home.js";
 
 const STEPS = [
@@ -301,7 +301,8 @@ function speechBar(getPayload) {
     if (Number(value) === getRate()) option.selected = true;
     rate.append(option);
   }
-  return el("div", { class: "speech-bar", "data-testid": "speech-bar" }, play, pause, resume, stop, rate, status);
+  const voiceSelect = createVoiceSelector();
+  return el("div", { class: "speech-bar", "data-testid": "speech-bar" }, play, pause, resume, stop, rate, voiceSelect, status);
 }
 
 /**
