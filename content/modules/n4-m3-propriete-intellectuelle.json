@@ -4,87 +4,84 @@
   "number": "4.3",
   "title": "Propriété intellectuelle et droit d'auteur",
   "durationMinutes": 25,
-  "status": "coming-soon",
-  "prerequisites": [
-    {
-      "id": "n1-m4-generative",
-      "label": "Module 1.4",
-      "required": false
-    },
-    {
-      "id": "n2-m8-images-videos",
-      "label": "Module 2.8 recommandé",
-      "required": false
-    }
-  ],
+  "status": "published",
+  "prerequisites": [],
   "objectives": [
-    "Distinguer les questions sur les données d'entraînement, les contenus utilisés en entrée, et les sorties générées",
-    "Comprendre que le droit varie selon les pays et que beaucoup de points restent discutés ou litigieux",
-    "Adopter des précautions pratiques : sources, licences, validation juridique sur les cas sensibles"
-  ],
-  "plan": [
-    "Trois zones de risque distinctes",
-    "Entraînement et œuvres protégées : le débat, pas un verdict définitif",
-    "Utiliser une œuvre comme entrée : image, texte, code",
-    "Qui peut revendiquer une sortie générée, et ce que l'on peut en faire en entreprise"
+    "Comprendre les questions de droits sur les données d'entraînement et les sorties générées",
+    "Identifier les risques liés à l'utilisation de contenus protégés",
+    "Connaître les bonnes pratiques de prudence"
   ],
   "hook": {
-    "title": "Propriété intellectuelle et droit d'auteur",
-    "blocks": [],
-    "video": {
-      "src": null,
-      "script": "Une équipe marketing qui reprend un style ou un personnage reconnaissable, et la question à se poser, environ 60 secondes.",
-      "animation": null,
-      "title": "Vidéo à venir"
-    }
+    "title": "Qui possède quoi quand l'IA génère ?",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Les modèles sont entraînés sur de grandes quantités de textes, d'images et de codes, dont une partie est protégée par le droit d'auteur. Les sorties générées soulèvent également des questions de propriété et de responsabilité."
+      }
+    ]
   },
   "sections": [
     {
       "id": "s1",
-      "title": "Trois zones de risque distinctes",
-      "blocks": []
+      "title": "Données d'entraînement",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "L'utilisation de contenus protégés pour entraîner des modèles fait l'objet de débats juridiques et de contentieux dans plusieurs pays. Certaines licences autorisent explicitement l'entraînement, d'autres non. En entreprise, il est prudent de connaître l'origine des données utilisées pour un fine-tuning ou un RAG."
+        }
+      ]
     },
     {
       "id": "s2",
-      "title": "Entraînement et œuvres protégées : le débat, pas un verdict définitif",
-      "blocks": []
-    },
-    {
-      "id": "s3",
-      "title": "Utiliser une œuvre comme entrée : image, texte, code",
-      "blocks": []
-    },
-    {
-      "id": "s4",
-      "title": "Qui peut revendiquer une sortie générée, et ce que l'on peut en faire en entreprise",
-      "blocks": []
+      "title": "Sorties générées",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Le statut juridique des contenus générés par IA varie selon les juridictions. Dans la pratique, il est recommandé de ne pas présenter une sortie comme une œuvre humaine originale sans vérification, et de rester prudent sur les usages commerciaux sensibles."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "text": "Ce module donne des repères généraux. Pour un projet concret, un avis juridique adapté est nécessaire."
+        }
+      ]
     }
   ],
-  "examples": [],
   "exercises": [
     {
       "id": "ex1",
       "type": "mcq",
-      "title": "Dans quels cas faut-il une revue juridique ?"
-    },
-    {
-      "id": "ex2",
-      "type": "case",
-      "title": "Une plaquette client illustrée uniquement avec des images générées"
-    },
-    {
-      "id": "ex3",
-      "type": "match",
-      "title": "Classer des situations selon le niveau de risque"
+      "title": "Quelle est une bonne pratique avant d'utiliser des documents internes pour un RAG ou un fine-tuning ?",
+      "choices": [
+        {"id": "a", "text": "Vérifier que l'on a le droit de les utiliser dans ce contexte."},
+        {"id": "b", "text": "Supposer que tout document interne peut être utilisé librement."},
+        {"id": "c", "text": "Ignorer la question des droits."}
+      ],
+      "correct": "a",
+      "explain": "Les droits sur les contenus doivent être clarifiés avant usage."
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "Tout contenu généré par un LLM est automatiquement libre de droits.",
+      "correct": false,
+      "explain": "Le statut juridique des sorties générées est complexe et varie selon les cas et les pays."
+    }
+  ],
   "recap": {
-    "points": [],
-    "next": ""
+    "points": [
+      "Les données d'entraînement et les sorties soulèvent des questions de droits d'auteur.",
+      "Il faut clarifier les droits avant d'utiliser des contenus pour entraîner ou enrichir un système.",
+      "La prudence est de mise pour les usages commerciaux ou sensibles.",
+      "Un avis juridique reste nécessaire pour les projets concrets."
+    ],
+    "next": "Le module suivant aborde la sécurité."
   },
   "narration": {
-    "theme": "Prudente, clairement non juridique, orientée vers les réflexes utiles.",
+    "theme": "Repères sur la propriété intellectuelle, sans se substituer à un conseil juridique.",
     "audioSrc": null
   }
 }
