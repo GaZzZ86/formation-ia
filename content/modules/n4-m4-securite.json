@@ -18,7 +18,8 @@
         "type": "p",
         "text": "En plus des risques classiques de cybersécurité, les systèmes d'IA ajoutent des vecteurs spécifiques : manipulation du prompt, exfiltration de données via le modèle, ou usage malveillant des capacités de génération."
       }
-    ]
+    ],
+    "audioSrc": "assets/audio/n4-m4-narration.mp3"
   },
   "sections": [
     {
@@ -58,9 +59,18 @@
       "type": "mcq",
       "title": "Qu'est-ce qu'une prompt injection ?",
       "choices": [
-        {"id": "a", "text": "Une tentative de faire ignorer ou contourner les consignes du système via le prompt utilisateur."},
-        {"id": "b", "text": "Une technique d'optimisation des coûts."},
-        {"id": "c", "text": "Un type de fine-tuning."}
+        {
+          "id": "a",
+          "text": "Une tentative de faire ignorer ou contourner les consignes du système via le prompt utilisateur."
+        },
+        {
+          "id": "b",
+          "text": "Une technique d'optimisation des coûts."
+        },
+        {
+          "id": "c",
+          "text": "Un type de fine-tuning."
+        }
       ],
       "correct": "a",
       "explain": "La prompt injection vise à manipuler le comportement du modèle via les entrées."
@@ -86,7 +96,7 @@
     "next": "Les modules suivants abordent l'écologie, la gouvernance des données et la valeur."
   },
   "narration": {
-    "theme": "Sensibilisation aux risques de sécurité spécifiques à l'IA.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n4-m4-narration.mp3"
   }
 }
