@@ -24,7 +24,8 @@
         "type": "p",
         "text": "Les premiers grands modèles de langage produisaient du texte très fluide, mais peinaient sur des tâches qui demandent plusieurs étapes de raisonnement. Des modèles plus récents intègrent des techniques pour « penser » avant de répondre, et beaucoup sont devenus multimodaux : ils acceptent du texte, des images, parfois de l'audio."
       }
-    ]
+    ],
+    "audioSrc": "assets/audio/n2-m6-narration.mp3"
   },
   "sections": [
     {
@@ -77,9 +78,18 @@
       "type": "mcq",
       "title": "Quel est l'intérêt principal des modèles de raisonnement ?",
       "choices": [
-        {"id": "a", "text": "Ils répondent toujours plus vite."},
-        {"id": "b", "text": "Ils explorent plusieurs étapes avant de répondre, ce qui améliore souvent la qualité sur les tâches complexes."},
-        {"id": "c", "text": "Ils n'ont plus besoin de prompt."}
+        {
+          "id": "a",
+          "text": "Ils répondent toujours plus vite."
+        },
+        {
+          "id": "b",
+          "text": "Ils explorent plusieurs étapes avant de répondre, ce qui améliore souvent la qualité sur les tâches complexes."
+        },
+        {
+          "id": "c",
+          "text": "Ils n'ont plus besoin de prompt."
+        }
       ],
       "correct": "b",
       "explain": "Le raisonnement explicite ou interne aide sur les problèmes multi-étapes, au prix d'un coût et d'un délai plus élevés."
@@ -105,7 +115,7 @@
     "next": "Le module suivant traite de la génération d'images et de vidéos."
   },
   "narration": {
-    "theme": "Présentation des évolutions récentes : raisonnement et multimodalité.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n2-m6-narration.mp3"
   }
 }
