@@ -4,93 +4,119 @@
   "number": "2.7",
   "title": "Création et optimisation des prompts",
   "durationMinutes": 30,
-  "status": "coming-soon",
+  "status": "published",
   "prerequisites": [
     {
       "id": "n2-m4-llm",
-      "label": "Module 2.4",
-      "required": false
-    },
-    {
-      "id": "n1-m7-hallucinations",
-      "label": "Module 1.7 recommandé",
+      "label": "Module 2.4 recommandé",
       "required": false
     }
   ],
   "objectives": [
-    "Appliquer une méthode de prompt : rôle, contexte, tâche, contraintes, format de sortie",
-    "Améliorer un prompt faible par itérations ciblées",
-    "Connaître les limites du prompt seul : données absentes, calculs, garanties"
-  ],
-  "plan": [
-    "Un prompt est un cahier des charges court",
-    "Les ingrédients d'un bon prompt",
-    "Techniques utiles : exemples, découpage, format imposé",
-    "Itérer et évaluer, plutôt que chercher la formule magique",
-    "Quand le prompt ne suffit plus, avec un lien vers le module 3.2"
+    "Structurer un prompt clair : rôle, tâche, contexte, format, contraintes",
+    "Utiliser des techniques simples (exemples, chaîne de pensée, itération)",
+    "Éviter les prompts trop vagues ou trop longs qui dégradent les résultats"
   ],
   "hook": {
-    "title": "Création et optimisation des prompts",
-    "blocks": [],
-    "video": {
-      "src": null,
-      "script": "Transformation d'un prompt d'une ligne en une consigne utilisable en entreprise, environ 75 secondes.",
-      "animation": null,
-      "title": "Vidéo à venir"
-    }
+    "title": "Le prompt est le cahier des charges court de l'IA",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Un bon prompt ressemble à une consigne professionnelle précise. Un mauvais prompt ressemble à un mot-clé de moteur de recherche. La différence de qualité de réponse est souvent spectaculaire, sans changer de modèle."
+      }
+    ]
   },
   "sections": [
     {
       "id": "s1",
-      "title": "Un prompt est un cahier des charges court",
-      "blocks": []
+      "title": "Les éléments d'un prompt efficace",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Rôle : « Tu es un juriste spécialisé en droit du travail. »",
+            "Tâche claire : « Rédige une clause de confidentialité de 150 mots maximum. »",
+            "Contexte : documents, contraintes métier, public cible.",
+            "Format de sortie : liste à puces, tableau, JSON, ton formel…",
+            "Contraintes : « Ne cite que les sources fournies », « Si tu n'es pas sûr, dis-le »."
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "Plus la consigne est précise et bornée, plus la réponse est utile et contrôlable."
+        }
+      ]
     },
     {
       "id": "s2",
-      "title": "Les ingrédients d'un bon prompt",
-      "blocks": []
-    },
-    {
-      "id": "s3",
-      "title": "Techniques utiles : exemples, découpage, format imposé",
-      "blocks": []
-    },
-    {
-      "id": "s4",
-      "title": "Itérer et évaluer, plutôt que chercher la formule magique",
-      "blocks": []
-    },
-    {
-      "id": "s5",
-      "title": "Quand le prompt ne suffit plus, avec un lien vers le module 3.2",
-      "blocks": []
+      "title": "Techniques simples qui améliorent les résultats",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Donner un ou deux exemples (few-shot) aide le modèle à caler le format et le niveau de détail attendu. Demander une chaîne de raisonnement (« explique tes étapes avant de conclure ») peut améliorer la qualité sur des questions un peu complexes, même si ce n'est pas une garantie de justesse."
+        },
+        {
+          "type": "p",
+          "text": "L'itération reste l'outil le plus puissant : on lit la première réponse, on précise ce qui manque ou ce qui est faux, et on relance. Un bon prompt n'est souvent pas écrit du premier coup."
+        }
+      ]
     }
   ],
-  "examples": [],
+  "examples": [
+    {
+      "title": "Avant / après",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Prompt vague : « Fais-moi un résumé du contrat. »"
+        },
+        {
+          "type": "p",
+          "text": "Prompt structuré : « Tu es assistant juridique. Voici le contrat. Résume en 5 puces les obligations principales de chaque partie, signale les clauses inhabituelles, et indique si une information importante semble manquer. Utilise un ton neutre. »"
+        }
+      ]
+    }
+  ],
   "exercises": [
     {
       "id": "ex1",
       "type": "prompt",
-      "title": "Améliorer une consigne vague, avec deux versions commentées prévues à l'avance"
-    },
-    {
-      "id": "ex2",
-      "type": "mcq",
-      "title": "Quel ingrédient manque dans ce prompt ?"
-    },
-    {
-      "id": "ex3",
-      "type": "cloze",
-      "title": "Compléter un canevas (rôle, public, format, interdits)"
+      "title": "Améliorer un prompt",
+      "lead": "Le prompt suivant est trop vague. Proposez une version plus précise.",
+      "original": "Écris un mail pour le client.",
+      "criteria": [
+        "Préciser le destinataire et l'objectif du mail",
+        "Indiquer le ton et la longueur souhaitée",
+        "Mentionner les points clés à inclure"
+      ]
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "title": "Quel élément améliore le plus souvent un prompt ?",
+      "choices": [
+        {"id": "a", "text": "Ajouter le plus de mots possible sans structure."},
+        {"id": "b", "text": "Préciser la tâche, le format attendu et les contraintes."},
+        {"id": "c", "text": "Utiliser uniquement des majuscules."}
+      ],
+      "correct": "b",
+      "explain": "La clarté de la consigne et du format demandé est déterminante."
+    }
+  ],
   "recap": {
-    "points": [],
-    "next": ""
+    "points": [
+      "Un prompt efficace précise le rôle, la tâche, le contexte, le format et les contraintes.",
+      "Les exemples et l'itération améliorent fortement les résultats.",
+      "Un prompt trop vague produit des réponses génériques ; un prompt trop long peut diluer l'attention du modèle.",
+      "Le prompt ne remplace pas la relecture humaine."
+    ],
+    "next": "Les modules suivants abordent la génération d'images et de vidéos, puis la voix."
   },
   "narration": {
-    "theme": "Atelier pratique, avec de nombreux exemples, au vouvoiement professionnel.",
+    "theme": "Conseils pratiques et exemples concrets de prompts.",
     "audioSrc": null
   }
 }
