@@ -25,7 +25,7 @@
         "text": "Un bon prompt ressemble à une consigne professionnelle précise. Un mauvais prompt ressemble à un mot-clé de moteur de recherche. La différence de qualité de réponse est souvent spectaculaire, sans changer de modèle."
       }
     ],
-    "audioSrc": "assets/audio/n2-m7-narration.mp3"
+    "audioSrc": "assets/audio/n2-m7-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -127,6 +127,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n2-m7-narration.mp3"
+    "audioSrc": "assets/audio/n2-m7-narration.mp3?v=2"
   }
 }
