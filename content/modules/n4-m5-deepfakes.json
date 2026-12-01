@@ -19,7 +19,7 @@
         "text": "Les deepfakes sont des contenus audio ou vidéo générés ou modifiés par IA pour faire dire ou faire faire quelque chose à une personne. Ils rendent plus difficile de se fier uniquement à une image ou à un enregistrement."
       }
     ],
-    "audioSrc": "assets/audio/n4-m5-narration.mp3"
+    "audioSrc": "assets/audio/n4-m5-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -98,6 +98,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n4-m5-narration.mp3"
+    "audioSrc": "assets/audio/n4-m5-narration.mp3?v=2"
   }
 }
