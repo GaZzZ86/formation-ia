@@ -40,7 +40,7 @@
       "title": "Trois situations métiers",
       "script": "Trois situations métiers (filtrage d'un CV, prévision d'un stock, rédaction d'un e-mail) et le type d'IA correspondant, environ 60 secondes."
     },
-    "audioSrc": "assets/audio/n1-m3-narration.mp3"
+    "audioSrc": "assets/audio/n1-m3-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -345,6 +345,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n1-m3-narration.mp3"
+    "audioSrc": "assets/audio/n1-m3-narration.mp3?v=2"
   }
 }
