@@ -24,7 +24,8 @@
         "type": "p",
         "text": "MLOps désigne l'ensemble des pratiques pour développer, déployer et maintenir des systèmes de machine learning de façon fiable. LLMOps en est l'adaptation aux systèmes qui utilisent des grands modèles de langage."
       }
-    ]
+    ],
+    "audioSrc": "assets/audio/n3-m10-narration.mp3"
   },
   "sections": [
     {
@@ -65,9 +66,18 @@
       "type": "mcq",
       "title": "Pourquoi versionner les prompts dans un système LLM ?",
       "choices": [
-        {"id": "a", "text": "Parce qu'un changement de prompt peut modifier fortement le comportement, au même titre qu'un changement de code."},
-        {"id": "b", "text": "Parce que les prompts sont toujours secrets."},
-        {"id": "c", "text": "Ce n'est pas nécessaire."}
+        {
+          "id": "a",
+          "text": "Parce qu'un changement de prompt peut modifier fortement le comportement, au même titre qu'un changement de code."
+        },
+        {
+          "id": "b",
+          "text": "Parce que les prompts sont toujours secrets."
+        },
+        {
+          "id": "c",
+          "text": "Ce n'est pas nécessaire."
+        }
       ],
       "correct": "a",
       "explain": "Le prompt fait partie du système. Le versionner permet de tracer et de revenir en arrière."
@@ -93,7 +103,7 @@
     "next": "Le niveau 4 aborde la gouvernance, le droit, l'éthique et le déploiement responsable."
   },
   "narration": {
-    "theme": "Pratiques essentielles pour passer du prototype à la production.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n3-m10-narration.mp3"
   }
 }
