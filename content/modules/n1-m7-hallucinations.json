@@ -40,7 +40,7 @@
       "title": "Une citation inventée, puis le correctif",
       "script": "Une réponse confiante qui cite une étude inexistante, puis le correctif : cette étude n'existe pas ; vérifiez toujours les sources avant d'utiliser une réponse. Environ 45 à 60 secondes."
     },
-    "audioSrc": "assets/audio/n1-m7-narration.mp3"
+    "audioSrc": "assets/audio/n1-m7-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -334,6 +334,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n1-m7-narration.mp3"
+    "audioSrc": "assets/audio/n1-m7-narration.mp3?v=2"
   }
 }
