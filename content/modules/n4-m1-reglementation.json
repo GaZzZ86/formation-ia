@@ -4,88 +4,88 @@
   "number": "4.1",
   "title": "La réglementation de l'IA (AI Act, RGPD)",
   "durationMinutes": 30,
-  "status": "coming-soon",
-  "prerequisites": [
-    {
-      "id": "n1-m1-generalites",
-      "label": "Niveau 1",
-      "required": false
-    }
-  ],
+  "status": "published",
+  "prerequisites": [],
   "objectives": [
-    "Situer le règlement européen sur l'IA (AI Act) : approche par les risques, entrée en vigueur en 2024, application progressive ensuite",
-    "Relier le RGPD aux usages d'IA qui traitent des données personnelles, à l'entraînement comme à l'inférence",
-    "Repérer, dans un projet typique, les questions à poser au juridique et au DPO, sans se substituer à un conseil juridique"
-  ],
-  "plan": [
-    "Pourquoi le droit s'en mêle",
-    "L'AI Act en aperçu : logique de risques, interdictions, systèmes à haut risque, modèles à usage général",
-    "Le calendrier : obligations échelonnées, pour l'essentiel entre 2025 et 2026-2027, à vérifier lors de la rédaction finale",
-    "Le RGPD reste pleinement applicable",
-    "Ce qu'un chef de projet doit documenter, et à qui s'adresser"
+    "Situer les principaux textes qui encadrent l'IA en Europe",
+    "Comprendre les grandes catégories de risques de l'AI Act",
+    "Relier ces obligations au RGPD lorsque des données personnelles sont en jeu"
   ],
   "hook": {
-    "title": "La réglementation de l'IA (AI Act, RGPD)",
-    "blocks": [],
-    "video": {
-      "src": null,
-      "script": "Un projet RH d'aide à la présélection, et les questions réglementaires qu'il soulève, environ 75 secondes.",
-      "animation": null,
-      "title": "Vidéo à venir"
-    }
+    "title": "L'IA n'est pas une zone de non-droit",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "En Europe, l'utilisation de l'intelligence artificielle est encadrée par plusieurs textes, dont le règlement sur l'IA (AI Act) et le RGPD. Ces règles visent à protéger les personnes tout en permettant l'innovation."
+      }
+    ]
   },
   "sections": [
     {
       "id": "s1",
-      "title": "Pourquoi le droit s'en mêle",
-      "blocks": []
+      "title": "L'AI Act en bref",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "L'AI Act classe les systèmes d'IA selon leur niveau de risque. Les systèmes à risque inacceptable sont interdits. Les systèmes à haut risque (dans certains domaines comme la santé, l'emploi, le crédit…) sont soumis à des obligations fortes de transparence, de qualité des données, de documentation et de surveillance humaine."
+        },
+        {
+          "type": "p",
+          "text": "Même pour les systèmes à risque limité, des obligations de transparence peuvent s'appliquer (par exemple indiquer qu'on interagit avec une IA)."
+        }
+      ]
     },
     {
       "id": "s2",
-      "title": "L'AI Act en aperçu : logique de risques, interdictions, systèmes à haut risque, modèles à usage général",
-      "blocks": []
-    },
-    {
-      "id": "s3",
-      "title": "Le calendrier : obligations échelonnées, pour l'essentiel entre 2025 et 2026-2027, à vérifier lors de la rédaction finale",
-      "blocks": []
-    },
-    {
-      "id": "s4",
-      "title": "Le RGPD reste pleinement applicable",
-      "blocks": []
-    },
-    {
-      "id": "s5",
-      "title": "Ce qu'un chef de projet doit documenter, et à qui s'adresser",
-      "blocks": []
+      "title": "Lien avec le RGPD",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Dès que des données personnelles sont traitées, le RGPD s'applique en plus. Cela concerne la base légale, l'information des personnes, la minimisation, la sécurité et, dans certains cas, les droits liés aux décisions automatisées."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "text": "Ce module donne des repères. Il ne remplace pas un avis juridique adapté à votre situation."
+        }
+      ]
     }
   ],
-  "examples": [],
   "exercises": [
     {
       "id": "ex1",
       "type": "mcq",
-      "title": "Quelles affirmations de principe sur l'AI Act sont exactes ?"
-    },
-    {
-      "id": "ex2",
-      "type": "case",
-      "title": "Un chatbot RH qui collecte des données de candidature"
-    },
-    {
-      "id": "ex3",
-      "type": "match",
-      "title": "Relier une obligation typique au bon cadre (AI Act, RGPD, ou les deux)"
+      "title": "Selon l'AI Act, que se passe-t-il pour un système d'IA à risque inacceptable ?",
+      "choices": [
+        {"id": "a", "text": "Il est soumis à une simple déclaration."},
+        {"id": "b", "text": "Il est interdit."},
+        {"id": "c", "text": "Il n'est pas concerné par le règlement."}
+      ],
+      "correct": "b",
+      "explain": "Les pratiques à risque inacceptable sont prohibées."
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "Le RGPD ne s'applique pas dès lors qu'on utilise un modèle d'IA.",
+      "correct": false,
+      "explain": "Dès que des données personnelles sont traitées, le RGPD s'applique, que l'on utilise ou non de l'IA."
+    }
+  ],
   "recap": {
-    "points": [],
-    "next": ""
+    "points": [
+      "L'AI Act classe les systèmes selon le risque et impose des obligations proportionnées.",
+      "Certains usages sont interdits, d'autres fortement encadrés.",
+      "Le RGPD continue de s'appliquer dès qu'il y a des données personnelles.",
+      "Un avis juridique reste nécessaire pour les projets concrets."
+    ],
+    "next": "Le module suivant aborde les biais, l'éthique et l'IA responsable."
   },
   "narration": {
-    "theme": "Factuelle et prudente, avec un avertissement clair : ce module n'est pas un avis juridique.",
+    "theme": "Repères réglementaires clairs, sans se substituer à un conseil juridique.",
     "audioSrc": null
   }
 }
