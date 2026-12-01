@@ -34,7 +34,8 @@
       "animation": "lexicon-six",
       "title": "Six termes essentiels",
       "script": "Six termes essentiels expliqués en une phrase chacun, environ 45 secondes : modèle, donnée, inférence, token, prompt, hallucination."
-    }
+    },
+    "audioSrc": "assets/audio/n1-m2-termes-narration.mp3"
   },
   "sections": [
     {
@@ -354,7 +355,7 @@
     "next": "Le module 1.3 distingue les grandes familles d'IA, pour ne plus tout ranger sous une seule étiquette."
   },
   "narration": {
-    "theme": "Un lexique commenté, comme un guide de conversation en entreprise.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n1-m2-termes-narration.mp3"
   }
 }
