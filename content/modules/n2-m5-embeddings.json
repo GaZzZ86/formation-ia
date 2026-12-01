@@ -25,7 +25,7 @@
         "text": "Un embedding est une liste de nombres (un vecteur) qui représente le sens d'un texte, d'une phrase ou d'un document. Des textes de sens proche ont des vecteurs proches. Cette propriété permet de rechercher de l'information par similarité sémantique plutôt que par mots-clés exacts."
       }
     ],
-    "audioSrc": "assets/audio/n2-m5-narration.mp3"
+    "audioSrc": "assets/audio/n2-m5-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -112,6 +112,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n2-m5-narration.mp3"
+    "audioSrc": "assets/audio/n2-m5-narration.mp3?v=2"
   }
 }
