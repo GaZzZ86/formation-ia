@@ -19,7 +19,7 @@
         "text": "Un modèle entraîné sur des données historiques peut reproduire, voire amplifier, les biais présents dans ces données. Ce n'est pas une fatalité, mais cela demande une attention explicite."
       }
     ],
-    "audioSrc": "assets/audio/n4-m2-narration.mp3"
+    "audioSrc": "assets/audio/n4-m2-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -97,6 +97,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n4-m2-narration.mp3"
+    "audioSrc": "assets/audio/n4-m2-narration.mp3?v=2"
   }
 }
