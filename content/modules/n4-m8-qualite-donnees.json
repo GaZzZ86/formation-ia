@@ -4,13 +4,8 @@
   "number": "4.8",
   "title": "Qualité des données d'entraînement",
   "durationMinutes": 25,
-  "status": "coming-soon",
+  "status": "published",
   "prerequisites": [
-    {
-      "id": "n2-m1-machine-learning",
-      "label": "Module 2.1",
-      "required": false
-    },
     {
       "id": "n4-m7-gouvernance-donnees",
       "label": "Module 4.7 recommandé",
@@ -18,73 +13,87 @@
     }
   ],
   "objectives": [
-    "Relier la qualité des données à la qualité du modèle",
-    "Citer des critères : exactitude, représentativité, fraîcheur, base légale, doublons, labels",
-    "Proposer des contrôles avant d'entraîner ou de fine-tuner"
-  ],
-  "plan": [
-    "Le modèle hérite des données, y compris de leurs défauts",
-    "Critères de qualité, illustrés",
-    "Jeux biaisés, incomplets ou périmés",
-    "Une checklist avant entraînement ou fine-tuning"
+    "Comprendre l'impact de la qualité des données sur les modèles",
+    "Identifier les problèmes courants (biais, bruit, obsolescence)",
+    "Connaître des pratiques pour améliorer la qualité"
   ],
   "hook": {
-    "title": "Qualité des données d'entraînement",
-    "blocks": [],
-    "video": {
-      "src": null,
-      "script": "Un modèle de classification qui échoue sur un public ou un site absent du jeu d'entraînement, environ 60 secondes.",
-      "animation": null,
-      "title": "Vidéo à venir"
-    }
+    "title": "Garbage in, garbage out reste vrai",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Un modèle, aussi sophistiqué soit-il, ne peut pas compenser complètement des données de mauvaise qualité. La qualité des données d'entraînement ou des documents utilisés en RAG conditionne fortement les résultats."
+      }
+    ]
   },
   "sections": [
     {
       "id": "s1",
-      "title": "Le modèle hérite des données, y compris de leurs défauts",
-      "blocks": []
+      "title": "Problèmes courants",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Données incomplètes ou bruitées.",
+            "Biais de représentation.",
+            "Données obsolètes.",
+            "Erreurs d'étiquetage.",
+            "Doublons ou incohérences."
+          ]
+        }
+      ]
     },
     {
       "id": "s2",
-      "title": "Critères de qualité, illustrés",
-      "blocks": []
-    },
-    {
-      "id": "s3",
-      "title": "Jeux biaisés, incomplets ou périmés",
-      "blocks": []
-    },
-    {
-      "id": "s4",
-      "title": "Une checklist avant entraînement ou fine-tuning",
-      "blocks": []
+      "title": "Bonnes pratiques",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Documenter l'origine, nettoyer et valider les données, mesurer la qualité, et prévoir des processus de mise à jour. Pour le RAG, la qualité du découpage et de l'indexation est également déterminante."
+        },
+        {
+          "type": "callout",
+          "text": "Investir dans la qualité des données rapporte souvent plus que de chercher le modèle le plus récent."
+        }
+      ]
     }
   ],
-  "examples": [],
   "exercises": [
     {
       "id": "ex1",
       "type": "mcq",
-      "title": "Quel défaut de données explique typiquement tel symptôme ?"
-    },
-    {
-      "id": "ex2",
-      "type": "case",
-      "title": "Un fine-tuning sur des tickets de support mal catégorisés"
-    },
-    {
-      "id": "ex3",
-      "type": "match",
-      "title": "Relier un critère de qualité à un contrôle concret"
+      "title": "Pourquoi des données obsolètes posent-elles problème ?",
+      "choices": [
+        {"id": "a", "text": "Le modèle ou le RAG peut s'appuyer sur des informations qui ne sont plus valides."},
+        {"id": "b", "text": "Elles n'ont aucun impact."},
+        {"id": "c", "text": "Elles rendent toujours le modèle plus petit."}
+      ],
+      "correct": "a",
+      "explain": "Des données périmées conduisent à des réponses incorrectes ou dépassées."
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "Un modèle plus grand compense toujours des données d'entraînement de mauvaise qualité.",
+      "correct": false,
+      "explain": "La qualité des données reste un facteur limitant majeur."
+    }
+  ],
   "recap": {
-    "points": [],
-    "next": ""
+    "points": [
+      "La qualité des données conditionne fortement les résultats.",
+      "Biais, bruit, obsolescence et erreurs d'étiquetage sont des problèmes fréquents.",
+      "Documenter, nettoyer et mettre à jour les données sont des investissements rentables.",
+      "Cela s'applique aussi bien à l'entraînement qu'au RAG."
+    ],
+    "next": "Le module suivant aborde les cas d'usage et le ROI."
   },
   "narration": {
-    "theme": "Pédagogique, avec l'idée que la donnée est un produit à entretenir.",
+    "theme": "Importance de la qualité des données.",
     "audioSrc": null
   }
 }
