@@ -24,7 +24,8 @@
         "type": "p",
         "text": "Pour faire répondre un modèle sur vos sujets, on dispose principalement de trois leviers : un bon prompt, un RAG, ou un fine-tuning. Chacun a ses forces, ses coûts et ses limites."
       }
-    ]
+    ],
+    "audioSrc": "assets/audio/n3-m2-narration.mp3"
   },
   "sections": [
     {
@@ -63,9 +64,18 @@
       "type": "mcq",
       "title": "Vous avez une base de procédures internes qui change tous les mois. Quelle approche privilégier en premier ?",
       "choices": [
-        {"id": "a", "text": "Fine-tuning du modèle sur toutes les procédures."},
-        {"id": "b", "text": "RAG sur les documents à jour."},
-        {"id": "c", "text": "Un prompt très long qui contient toutes les procédures."}
+        {
+          "id": "a",
+          "text": "Fine-tuning du modèle sur toutes les procédures."
+        },
+        {
+          "id": "b",
+          "text": "RAG sur les documents à jour."
+        },
+        {
+          "id": "c",
+          "text": "Un prompt très long qui contient toutes les procédures."
+        }
       ],
       "correct": "b",
       "explain": "Le RAG est particulièrement adapté aux connaissances qui évoluent."
@@ -91,7 +101,7 @@
     "next": "Le module suivant traite de l'évaluation des modèles."
   },
   "narration": {
-    "theme": "Aide à la décision entre les trois approches.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n3-m2-narration.mp3"
   }
 }
