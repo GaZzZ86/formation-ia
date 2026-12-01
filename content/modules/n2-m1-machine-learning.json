@@ -5,13 +5,291 @@
   "title": "Bases du machine learning",
   "durationMinutes": 30,
   "status": "published",
-  "prerequisites": [{"id": "n1-m3-types", "label": "Niveau 1, en particulier le module 1.3", "required": false}],
-  "objectives": ["Distinguer apprentissage supervis\u00e9, non supervis\u00e9 et par renforcement", "Relier chaque famille \u00e0 des exemples m\u00e9tier : spam, segmentation, recommandation, pilotage", "Comprendre le r\u00f4le des donn\u00e9es \u00e9tiquet\u00e9es, et ce qui se passe lorsqu'elles manquent"],
-  "hook": {"title": "Apprendre \u00e0 partir d'exemples plut\u00f4t que d'\u00e9crire toutes les r\u00e8gles", "blocks": [{"type": "p", "text": "Imaginez que vous devez trier des milliers d'e-mails en spam et non-spam. \u00c9crire des r\u00e8gles du type \u00ab si le message contient le mot 'gratuit' et un lien, alors spam \u00bb fonctionne un peu, mais les spammeurs changent de formulation en permanence. Une autre approche consiste \u00e0 montrer au syst\u00e8me des milliers d'exemples d\u00e9j\u00e0 class\u00e9s par des humains, et \u00e0 le laisser ajuster ses crit\u00e8res."}, {"type": "p", "text": "C'est l'id\u00e9e centrale du machine learning : le programme n'est pas programm\u00e9 avec des r\u00e8gles fixes pour chaque cas. Il apprend un mod\u00e8le \u00e0 partir de donn\u00e9es. Ce module pr\u00e9sente les trois grandes familles, sans math\u00e9matiques, et montre pourquoi les donn\u00e9es comptent autant que l'algorithme."}], "video": {"src": null, "animation": null, "title": "Trier des e-mails : r\u00e8gles vs apprentissage", "script": "Animation courte montrant d'abord une liste de r\u00e8gles qui se complexifie, puis un syst\u00e8me qui s'am\u00e9liore en voyant des exemples \u00e9tiquet\u00e9s."}},
-  "sections": [{"id": "s1", "title": "Apprendre \u00e0 partir d'exemples, pas seulement de r\u00e8gles", "blocks": [{"type": "p", "text": "Dans l'approche classique par r\u00e8gles, un expert d\u00e9crit les conditions. Dans le machine learning, on fournit des exemples et une fonction d'erreur. Le syst\u00e8me ajuste des param\u00e8tres pour minimiser cette erreur sur les exemples vus, puis on teste s'il se comporte bien sur des donn\u00e9es nouvelles qu'il n'a pas vues pendant l'entra\u00eenement."}, {"type": "p", "text": "Cette distinction est importante en entreprise. Les r\u00e8gles restent utiles pour des cas stables et bien compris (calcul de TVA, contr\u00f4les r\u00e9glementaires). Le machine learning devient int\u00e9ressant lorsque les motifs sont trop nombreux, trop subtils ou trop changeants pour \u00eatre \u00e9crits \u00e0 la main."}, {"type": "callout", "text": "Un mod\u00e8le de machine learning n'est pas magique. Il reproduit, dans le meilleur des cas, les motifs pr\u00e9sents dans les donn\u00e9es qu'on lui a montr\u00e9es. S'il n'a jamais vu un type de situation, il peut se tromper de mani\u00e8re impr\u00e9visible."}]}, {"id": "s2", "title": "Supervis\u00e9 : pr\u00e9dire une cible connue", "blocks": [{"type": "p", "text": "Dans l'apprentissage supervis\u00e9, chaque exemple d'entra\u00eenement est accompagn\u00e9 d'une r\u00e9ponse connue, appel\u00e9e \u00e9tiquette ou cible. Le mod\u00e8le apprend \u00e0 pr\u00e9dire cette cible \u00e0 partir des autres informations (les caract\u00e9ristiques)."}, {"type": "list", "items": ["Classification : la cible est une cat\u00e9gorie (spam / non-spam, client \u00e0 risque / client sain, image de chat / chien).", "R\u00e9gression : la cible est un nombre (prix d'un bien, dur\u00e9e de livraison, consommation \u00e9nerg\u00e9tique)."]}, {"type": "p", "text": "Les exemples m\u00e9tier courants sont le filtrage anti-spam, le scoring de cr\u00e9dit, la pr\u00e9vision de demande, la d\u00e9tection de fraude sur des transactions d\u00e9j\u00e0 \u00e9tiquet\u00e9es, ou la recommandation de produits bas\u00e9e sur des achats pass\u00e9s. La qualit\u00e9 et la quantit\u00e9 des \u00e9tiquettes sont souvent le vrai goulot d'\u00e9tranglement."}]}, {"id": "s3", "title": "Non supervis\u00e9 : faire \u00e9merger une structure", "blocks": [{"type": "p", "text": "Lorsque l'on n'a pas d'\u00e9tiquettes, on peut chercher des structures dans les donn\u00e9es. Les m\u00e9thodes non supervis\u00e9es regroupent des \u00e9l\u00e9ments similaires (clustering), r\u00e9duisent la dimensionnalit\u00e9, ou d\u00e9tectent des points atypiques."}, {"type": "p", "text": "Exemples : segmenter des clients sans cat\u00e9gories pr\u00e9d\u00e9finies, regrouper des tickets de support par th\u00e8me \u00e9mergent, d\u00e9tecter des anomalies dans des logs, ou compresser des donn\u00e9es pour les visualiser. On ne pr\u00e9dit pas une cible connue ; on explore."}, {"type": "callout", "tone": "warning", "text": "Les r\u00e9sultats d'un clustering d\u00e9pendent des choix de l'utilisateur (nombre de groupes, distance utilis\u00e9e). Ils ne sont pas \u00ab la v\u00e9rit\u00e9 \u00bb des donn\u00e9es, mais une organisation utile pour la suite."}]}, {"id": "s4", "title": "Renforcement : apprendre par essai, erreur et r\u00e9compense", "blocks": [{"type": "p", "text": "Dans l'apprentissage par renforcement, un agent interagit avec un environnement. \u00c0 chaque action, il re\u00e7oit une r\u00e9compense (positive ou n\u00e9gative) et observe un nouvel \u00e9tat. Il apprend une strat\u00e9gie pour maximiser la r\u00e9compense cumul\u00e9e dans le temps."}, {"type": "p", "text": "Des exemples connus sont les jeux (AlphaGo, agents de jeux vid\u00e9o), la robotique, l'optimisation de publicit\u00e9s en ligne, ou le pilotage de syst\u00e8mes (climatisation, gestion de stock dynamique). En entreprise classique, il reste moins r\u00e9pandu que le supervis\u00e9, car il demande souvent beaucoup d'interactions et une d\u00e9finition claire de la r\u00e9compense."}]}, {"id": "s5", "title": "Ce que ces familles ne sont pas, et ce qu'elles ne garantissent pas", "blocks": [{"type": "list", "items": ["Le machine learning ne remplace pas la compr\u00e9hension du m\u00e9tier. Une mauvaise formulation du probl\u00e8me conduit \u00e0 un mod\u00e8le qui optimise la mauvaise chose.", "Il ne garantit pas l'\u00e9quit\u00e9. Si les donn\u00e9es historiques contiennent des biais, le mod\u00e8le les reproduira souvent.", "Il ne produit pas automatiquement des explications compr\u00e9hensibles. Certains mod\u00e8les sont plus interpr\u00e9tables que d'autres.", "Les performances sur les donn\u00e9es d'entra\u00eenement ne pr\u00e9disent pas toujours les performances en production. Il faut toujours \u00e9valuer sur des donn\u00e9es tenues \u00e0 l'\u00e9cart."]}, {"type": "p", "text": "Le module suivant pr\u00e9cisera la place du deep learning par rapport \u00e0 ces m\u00e9thodes plus classiques."}]}],
-  "examples": [{"title": "Filtrage de spam", "blocks": [{"type": "p", "text": "Un syst\u00e8me supervis\u00e9 entra\u00een\u00e9 sur des millions de messages d\u00e9j\u00e0 marqu\u00e9s par des utilisateurs peut d\u00e9tecter des motifs que des r\u00e8gles manuelles auraient du mal \u00e0 maintenir. Il reste n\u00e9cessaire de surveiller les faux positifs (messages l\u00e9gitimes class\u00e9s en spam) et de permettre une relecture humaine."}]}, {"title": "Segmentation clients", "blocks": [{"type": "p", "text": "Sans \u00e9tiquettes pr\u00e9existantes, un clustering peut regrouper des clients par comportements d'achat. Les groupes obtenus servent ensuite de base \u00e0 des actions marketing diff\u00e9renci\u00e9es, mais ils doivent \u00eatre valid\u00e9s par des \u00e9quipes m\u00e9tier avant d'\u00eatre utilis\u00e9s."}]}],
-  "exercises": [{"id": "ex1", "type": "match", "title": "Classer des cas d'usage", "lead": "Associez chaque cas \u00e0 la famille d'apprentissage la plus appropri\u00e9e.", "instruction": "Cliquez sur un cas, puis sur la famille correspondante.", "left": [{"id": "spam", "text": "D\u00e9tecter les e-mails ind\u00e9sirables \u00e0 partir d'exemples d\u00e9j\u00e0 class\u00e9s"}, {"id": "segments", "text": "Regrouper des clients selon leurs habitudes sans cat\u00e9gories pr\u00e9d\u00e9finies"}, {"id": "robot", "text": "Entra\u00eener un robot \u00e0 saisir des objets en lui donnant des r\u00e9compenses quand il r\u00e9ussit"}, {"id": "prix", "text": "Pr\u00e9dire le prix de vente d'un appartement \u00e0 partir de ses caract\u00e9ristiques"}, {"id": "anomalie", "text": "Rep\u00e9rer des transactions inhabituelles dans un flux non \u00e9tiquet\u00e9"}], "right": [{"id": "sup", "text": "Supervis\u00e9"}, {"id": "unsup", "text": "Non supervis\u00e9"}, {"id": "rl", "text": "Par renforcement"}], "pairs": {"spam": "sup", "segments": "unsup", "robot": "rl", "prix": "sup", "anomalie": "unsup"}, "explain": "Supervis\u00e9 = cible connue (cat\u00e9gorie ou nombre). Non supervis\u00e9 = structure ou anomalies sans \u00e9tiquettes. Renforcement = interaction et r\u00e9compense."}, {"id": "ex2", "type": "mcq", "title": "Donn\u00e9es n\u00e9cessaires", "question": "Pour entra\u00eener un mod\u00e8le supervis\u00e9 de classification, que faut-il principalement ?", "choices": [{"id": "a", "text": "Uniquement des donn\u00e9es brutes sans aucune information sur la cible."}, {"id": "b", "text": "Des exemples accompagn\u00e9s d'\u00e9tiquettes correctes pour la cible \u00e0 pr\u00e9dire."}, {"id": "c", "text": "Uniquement des r\u00e8gles m\u00e9tier \u00e9crites \u00e0 la main."}], "correct": "b", "explain": "Sans \u00e9tiquettes fiables, on ne peut pas faire d'apprentissage supervis\u00e9. La qualit\u00e9 des \u00e9tiquettes est critique."}, {"id": "ex3", "type": "case", "title": "Projet sans donn\u00e9es \u00e9tiquet\u00e9es", "scenario": "Une \u00e9quipe souhaite \u00ab faire de l'IA \u00bb pour pr\u00e9dire quels clients vont r\u00e9silier dans les 3 mois. Elle dispose de l'historique des clients, mais n'a jamais marqu\u00e9 qui a r\u00e9sili\u00e9 ou non de fa\u00e7on exploitable, et refuse d'investir dans un \u00e9tiquetage.", "question": "Quelle est la meilleure r\u00e9action ?", "choices": [{"id": "a", "text": "Lancer un mod\u00e8le supervis\u00e9 de toute fa\u00e7on, les donn\u00e9es brutes suffiront."}, {"id": "b", "text": "Expliquer qu'un apprentissage supervis\u00e9 n\u00e9cessite des \u00e9tiquettes, proposer un \u00e9tiquetage cibl\u00e9 ou explorer d'abord une approche non supervis\u00e9e pour comprendre les profils."}, {"id": "c", "text": "Abandonner tout projet de machine learning."}], "correct": "b", "explain": "Sans cible connue, on ne peut pas entra\u00eener un mod\u00e8le supervis\u00e9 de pr\u00e9diction de r\u00e9siliation. Il faut soit cr\u00e9er les \u00e9tiquettes, soit reformuler le probl\u00e8me."}],
-  "quiz": [{"id": "q1", "type": "mcq", "title": "Quelle famille utilise des exemples avec une r\u00e9ponse connue ?", "choices": [{"id": "a", "text": "Non supervis\u00e9"}, {"id": "b", "text": "Supervis\u00e9"}, {"id": "c", "text": "Par renforcement uniquement"}], "correct": "b", "explain": "L'apprentissage supervis\u00e9 repose sur des paires (caract\u00e9ristiques, cible connue)."}, {"id": "q2", "type": "truefalse", "title": "Affirmation", "lead": "Un mod\u00e8le de machine learning bien entra\u00een\u00e9 ne peut jamais reproduire les biais pr\u00e9sents dans les donn\u00e9es historiques.", "correct": false, "explain": "Au contraire, les mod\u00e8les reproduisent souvent les motifs, y compris les biais, des donn\u00e9es d'entra\u00eenement."}],
-  "recap": {"points": ["Supervis\u00e9 : pr\u00e9dire une cible connue \u00e0 partir d'exemples \u00e9tiquet\u00e9s.", "Non supervis\u00e9 : d\u00e9couvrir une structure ou des anomalies sans \u00e9tiquettes.", "Par renforcement : apprendre une strat\u00e9gie par interaction et r\u00e9compense.", "Les donn\u00e9es (et leur qualit\u00e9) sont souvent plus d\u00e9terminantes que le choix de l'algorithme."], "next": "Le module suivant compare le deep learning et les approches plus classiques."},
-  "narration": {"theme": "Cours structur\u00e9 ; les analogies avec l'apprentissage humain sont utilis\u00e9es avec prudence.", "audioSrc": null}
+  "prerequisites": [
+    {
+      "id": "n1-m3-types",
+      "label": "Niveau 1, en particulier le module 1.3",
+      "required": false
+    }
+  ],
+  "objectives": [
+    "Distinguer apprentissage supervisé, non supervisé et par renforcement",
+    "Relier chaque famille à des exemples métier : spam, segmentation, recommandation, pilotage",
+    "Comprendre le rôle des données étiquetées, et ce qui se passe lorsqu'elles manquent"
+  ],
+  "hook": {
+    "title": "Apprendre à partir d'exemples plutôt que d'écrire toutes les règles",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Imaginez que vous devez trier des milliers d'e-mails en spam et non-spam. Écrire des règles du type « si le message contient le mot 'gratuit' et un lien, alors spam » fonctionne un peu, mais les spammeurs changent de formulation en permanence. Une autre approche consiste à montrer au système des milliers d'exemples déjà classés par des humains, et à le laisser ajuster ses critères."
+      },
+      {
+        "type": "p",
+        "text": "C'est l'idée centrale du machine learning : le programme n'est pas programmé avec des règles fixes pour chaque cas. Il apprend un modèle à partir de données. Ce module présente les trois grandes familles, sans mathématiques, et montre pourquoi les données comptent autant que l'algorithme."
+      }
+    ],
+    "video": {
+      "src": null,
+      "animation": null,
+      "title": "Trier des e-mails : règles vs apprentissage",
+      "script": "Animation courte montrant d'abord une liste de règles qui se complexifie, puis un système qui s'améliore en voyant des exemples étiquetés."
+    },
+    "audioSrc": "assets/audio/n2-m1-narration.mp3"
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Apprendre à partir d'exemples, pas seulement de règles",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Dans l'approche classique par règles, un expert décrit les conditions. Dans le machine learning, on fournit des exemples et une fonction d'erreur. Le système ajuste des paramètres pour minimiser cette erreur sur les exemples vus, puis on teste s'il se comporte bien sur des données nouvelles qu'il n'a pas vues pendant l'entraînement."
+        },
+        {
+          "type": "p",
+          "text": "Cette distinction est importante en entreprise. Les règles restent utiles pour des cas stables et bien compris (calcul de TVA, contrôles réglementaires). Le machine learning devient intéressant lorsque les motifs sont trop nombreux, trop subtils ou trop changeants pour être écrits à la main."
+        },
+        {
+          "type": "callout",
+          "text": "Un modèle de machine learning n'est pas magique. Il reproduit, dans le meilleur des cas, les motifs présents dans les données qu'on lui a montrées. S'il n'a jamais vu un type de situation, il peut se tromper de manière imprévisible."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Supervisé : prédire une cible connue",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Dans l'apprentissage supervisé, chaque exemple d'entraînement est accompagné d'une réponse connue, appelée étiquette ou cible. Le modèle apprend à prédire cette cible à partir des autres informations (les caractéristiques)."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Classification : la cible est une catégorie (spam / non-spam, client à risque / client sain, image de chat / chien).",
+            "Régression : la cible est un nombre (prix d'un bien, durée de livraison, consommation énergétique)."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Les exemples métier courants sont le filtrage anti-spam, le scoring de crédit, la prévision de demande, la détection de fraude sur des transactions déjà étiquetées, ou la recommandation de produits basée sur des achats passés. La qualité et la quantité des étiquettes sont souvent le vrai goulot d'étranglement."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Non supervisé : faire émerger une structure",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Lorsque l'on n'a pas d'étiquettes, on peut chercher des structures dans les données. Les méthodes non supervisées regroupent des éléments similaires (clustering), réduisent la dimensionnalité, ou détectent des points atypiques."
+        },
+        {
+          "type": "p",
+          "text": "Exemples : segmenter des clients sans catégories prédéfinies, regrouper des tickets de support par thème émergent, détecter des anomalies dans des logs, ou compresser des données pour les visualiser. On ne prédit pas une cible connue ; on explore."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "text": "Les résultats d'un clustering dépendent des choix de l'utilisateur (nombre de groupes, distance utilisée). Ils ne sont pas « la vérité » des données, mais une organisation utile pour la suite."
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Renforcement : apprendre par essai, erreur et récompense",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Dans l'apprentissage par renforcement, un agent interagit avec un environnement. À chaque action, il reçoit une récompense (positive ou négative) et observe un nouvel état. Il apprend une stratégie pour maximiser la récompense cumulée dans le temps."
+        },
+        {
+          "type": "p",
+          "text": "Des exemples connus sont les jeux (AlphaGo, agents de jeux vidéo), la robotique, l'optimisation de publicités en ligne, ou le pilotage de systèmes (climatisation, gestion de stock dynamique). En entreprise classique, il reste moins répandu que le supervisé, car il demande souvent beaucoup d'interactions et une définition claire de la récompense."
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Ce que ces familles ne sont pas, et ce qu'elles ne garantissent pas",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Le machine learning ne remplace pas la compréhension du métier. Une mauvaise formulation du problème conduit à un modèle qui optimise la mauvaise chose.",
+            "Il ne garantit pas l'équité. Si les données historiques contiennent des biais, le modèle les reproduira souvent.",
+            "Il ne produit pas automatiquement des explications compréhensibles. Certains modèles sont plus interprétables que d'autres.",
+            "Les performances sur les données d'entraînement ne prédisent pas toujours les performances en production. Il faut toujours évaluer sur des données tenues à l'écart."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Le module suivant précisera la place du deep learning par rapport à ces méthodes plus classiques."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "title": "Filtrage de spam",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Un système supervisé entraîné sur des millions de messages déjà marqués par des utilisateurs peut détecter des motifs que des règles manuelles auraient du mal à maintenir. Il reste nécessaire de surveiller les faux positifs (messages légitimes classés en spam) et de permettre une relecture humaine."
+        }
+      ]
+    },
+    {
+      "title": "Segmentation clients",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Sans étiquettes préexistantes, un clustering peut regrouper des clients par comportements d'achat. Les groupes obtenus servent ensuite de base à des actions marketing différenciées, mais ils doivent être validés par des équipes métier avant d'être utilisés."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "match",
+      "title": "Classer des cas d'usage",
+      "lead": "Associez chaque cas à la famille d'apprentissage la plus appropriée.",
+      "instruction": "Cliquez sur un cas, puis sur la famille correspondante.",
+      "left": [
+        {
+          "id": "spam",
+          "text": "Détecter les e-mails indésirables à partir d'exemples déjà classés"
+        },
+        {
+          "id": "segments",
+          "text": "Regrouper des clients selon leurs habitudes sans catégories prédéfinies"
+        },
+        {
+          "id": "robot",
+          "text": "Entraîner un robot à saisir des objets en lui donnant des récompenses quand il réussit"
+        },
+        {
+          "id": "prix",
+          "text": "Prédire le prix de vente d'un appartement à partir de ses caractéristiques"
+        },
+        {
+          "id": "anomalie",
+          "text": "Repérer des transactions inhabituelles dans un flux non étiqueté"
+        }
+      ],
+      "right": [
+        {
+          "id": "sup",
+          "text": "Supervisé"
+        },
+        {
+          "id": "unsup",
+          "text": "Non supervisé"
+        },
+        {
+          "id": "rl",
+          "text": "Par renforcement"
+        }
+      ],
+      "pairs": {
+        "spam": "sup",
+        "segments": "unsup",
+        "robot": "rl",
+        "prix": "sup",
+        "anomalie": "unsup"
+      },
+      "explain": "Supervisé = cible connue (catégorie ou nombre). Non supervisé = structure ou anomalies sans étiquettes. Renforcement = interaction et récompense."
+    },
+    {
+      "id": "ex2",
+      "type": "mcq",
+      "title": "Données nécessaires",
+      "question": "Pour entraîner un modèle supervisé de classification, que faut-il principalement ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Uniquement des données brutes sans aucune information sur la cible."
+        },
+        {
+          "id": "b",
+          "text": "Des exemples accompagnés d'étiquettes correctes pour la cible à prédire."
+        },
+        {
+          "id": "c",
+          "text": "Uniquement des règles métier écrites à la main."
+        }
+      ],
+      "correct": "b",
+      "explain": "Sans étiquettes fiables, on ne peut pas faire d'apprentissage supervisé. La qualité des étiquettes est critique."
+    },
+    {
+      "id": "ex3",
+      "type": "case",
+      "title": "Projet sans données étiquetées",
+      "scenario": "Une équipe souhaite « faire de l'IA » pour prédire quels clients vont résilier dans les 3 mois. Elle dispose de l'historique des clients, mais n'a jamais marqué qui a résilié ou non de façon exploitable, et refuse d'investir dans un étiquetage.",
+      "question": "Quelle est la meilleure réaction ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Lancer un modèle supervisé de toute façon, les données brutes suffiront."
+        },
+        {
+          "id": "b",
+          "text": "Expliquer qu'un apprentissage supervisé nécessite des étiquettes, proposer un étiquetage ciblé ou explorer d'abord une approche non supervisée pour comprendre les profils."
+        },
+        {
+          "id": "c",
+          "text": "Abandonner tout projet de machine learning."
+        }
+      ],
+      "correct": "b",
+      "explain": "Sans cible connue, on ne peut pas entraîner un modèle supervisé de prédiction de résiliation. Il faut soit créer les étiquettes, soit reformuler le problème."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "title": "Quelle famille utilise des exemples avec une réponse connue ?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Non supervisé"
+        },
+        {
+          "id": "b",
+          "text": "Supervisé"
+        },
+        {
+          "id": "c",
+          "text": "Par renforcement uniquement"
+        }
+      ],
+      "correct": "b",
+      "explain": "L'apprentissage supervisé repose sur des paires (caractéristiques, cible connue)."
+    },
+    {
+      "id": "q2",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "Un modèle de machine learning bien entraîné ne peut jamais reproduire les biais présents dans les données historiques.",
+      "correct": false,
+      "explain": "Au contraire, les modèles reproduisent souvent les motifs, y compris les biais, des données d'entraînement."
+    }
+  ],
+  "recap": {
+    "points": [
+      "Supervisé : prédire une cible connue à partir d'exemples étiquetés.",
+      "Non supervisé : découvrir une structure ou des anomalies sans étiquettes.",
+      "Par renforcement : apprendre une stratégie par interaction et récompense.",
+      "Les données (et leur qualité) sont souvent plus déterminantes que le choix de l'algorithme."
+    ],
+    "next": "Le module suivant compare le deep learning et les approches plus classiques."
+  },
+  "narration": {
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n2-m1-narration.mp3"
+  }
 }
