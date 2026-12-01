@@ -25,7 +25,7 @@
         "text": "Deux modèles peuvent produire des réponses fluides et pourtant avoir des niveaux de fiabilité très différents sur votre cas d'usage. Sans évaluation structurée, on risque de choisir sur la base d'impressions ou de démos."
       }
     ],
-    "audioSrc": "assets/audio/n3-m3-narration.mp3"
+    "audioSrc": "assets/audio/n3-m3-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -103,6 +103,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n3-m3-narration.mp3"
+    "audioSrc": "assets/audio/n3-m3-narration.mp3?v=2"
   }
 }
