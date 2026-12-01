@@ -2,7 +2,7 @@ import { appUrl } from "./base.js";
 
 /**
  * Lecture vocale : API Web Speech, ou fichier audio optionnel.
- * Voix française lorsque disponible, commandes lecture / pause / arrêt / vitesse.
+ * Sélection améliorée des voix françaises + sélecteur utilisateur.
  */
 
 /** @type {SpeechSynthesisUtterance | null} */
@@ -11,25 +11,20 @@ let currentUtterance = null;
 let currentAudio = null;
 /** @type {number} */
 let rate = 1;
+/** @type {string|null} */
+let preferredVoiceURI = null;
 /** @type {(state: {playing: boolean, paused: boolean, source: string|null}) => void} */
 let onState = () => {};
 
+const VOICE_STORAGE_KEY = "formation-ia-voice-uri";
+
 /**
  * Enregistre un callback d'état (lecture, pause).
- *
- * @param {(state: {playing: boolean, paused: boolean, source: string|null}) => void} callback - Observateur.
- * @returns {void}
  */
 export function setSpeechListener(callback) {
   onState = typeof callback === "function" ? callback : () => {};
 }
 
-/**
- * Notifie l'observateur de l'état courant.
- *
- * @param {string|null} source - Identifiant de la source lue.
- * @returns {void}
- */
 function emit(source) {
   const synth = window.speechSynthesis;
   const audioPlaying = Boolean(currentAudio && !currentAudio.paused && !currentAudio.ended);
@@ -43,24 +38,80 @@ function emit(source) {
 }
 
 /**
- * Choisit une voix française si le navigateur en propose une.
- *
- * @returns {SpeechSynthesisVoice | null}
+ * Charge la préférence de voix sauvegardée.
  */
-export function pickFrenchVoice() {
-  if (!window.speechSynthesis) return null;
-  const voices = window.speechSynthesis.getVoices() || [];
-  const exact = voices.find((voice) => /^fr(-|_)FR/i.test(voice.lang));
-  if (exact) return exact;
-  const anyFr = voices.find((voice) => /^fr/i.test(voice.lang) || /french|français/i.test(voice.name));
-  return anyFr || null;
+function loadPreferredVoice() {
+  try {
+    preferredVoiceURI = localStorage.getItem(VOICE_STORAGE_KEY);
+  } catch {
+    preferredVoiceURI = null;
+  }
 }
 
 /**
- * Arrête toute lecture en cours (synthèse ou fichier).
- *
- * @returns {void}
+ * Sauvegarde la préférence de voix.
  */
+export function setPreferredVoice(uri) {
+  preferredVoiceURI = uri || null;
+  try {
+    if (uri) localStorage.setItem(VOICE_STORAGE_KEY, uri);
+    else localStorage.removeItem(VOICE_STORAGE_KEY);
+  } catch {
+    /* ignore */
+  }
+}
+
+/**
+ * Score une voix pour préférer les meilleures (Google, neural, premium, etc.).
+ */
+function scoreVoice(voice) {
+  const name = (voice.name || "").toLowerCase();
+  const lang = (voice.lang || "").toLowerCase();
+  let score = 0;
+
+  // Priorité aux voix françaises
+  if (lang.startsWith("fr")) score += 100;
+  else if (/french|français/.test(name)) score += 80;
+
+  // Qualité perçue
+  if (/google/.test(name)) score += 50;
+  if (/neural|premium|enhanced|natural|wavenet/.test(name)) score += 40;
+  if (/microsoft|azure/.test(name)) score += 30;
+  if (voice.localService === false) score += 10; // voix distantes souvent meilleures
+
+  // Pénaliser les voix très basiques
+  if (/compact|espeak|festival/.test(name)) score -= 30;
+
+  return score;
+}
+
+/**
+ * Retourne les voix françaises triées par qualité décroissante.
+ */
+export function getFrenchVoices() {
+  if (!window.speechSynthesis) return [];
+  const voices = window.speechSynthesis.getVoices() || [];
+  return voices
+    .filter((v) => /^fr/i.test(v.lang) || /french|français/i.test(v.name))
+    .sort((a, b) => scoreVoice(b) - scoreVoice(a));
+}
+
+/**
+ * Choisit la meilleure voix française disponible, ou la préférence utilisateur.
+ */
+export function pickFrenchVoice() {
+  if (!window.speechSynthesis) return null;
+  const voices = getFrenchVoices();
+  if (!voices.length) return null;
+
+  if (preferredVoiceURI) {
+    const preferred = voices.find((v) => v.voiceURI === preferredVoiceURI);
+    if (preferred) return preferred;
+  }
+
+  return voices[0]; // la mieux scorée
+}
+
 export function stopSpeech() {
   if (window.speechSynthesis) {
     window.speechSynthesis.cancel();
@@ -74,11 +125,6 @@ export function stopSpeech() {
   emit(null);
 }
 
-/**
- * Met en pause la lecture en cours, si elle le permet.
- *
- * @returns {void}
- */
 export function pauseSpeech() {
   if (currentAudio && !currentAudio.paused) {
     currentAudio.pause();
@@ -91,11 +137,6 @@ export function pauseSpeech() {
   emit("speech");
 }
 
-/**
- * Reprend une lecture mise en pause.
- *
- * @returns {void}
- */
 export function resumeSpeech() {
   if (currentAudio && currentAudio.paused && currentAudio.currentTime > 0) {
     currentAudio.play();
@@ -108,12 +149,6 @@ export function resumeSpeech() {
   emit("speech");
 }
 
-/**
- * Fixe la vitesse de lecture (0.75 à 1.5 typiquement).
- *
- * @param {number} value - Nouvelle vitesse.
- * @returns {void}
- */
 export function setRate(value) {
   const next = Number(value);
   rate = Number.isFinite(next) ? Math.min(1.75, Math.max(0.7, next)) : 1;
@@ -121,31 +156,24 @@ export function setRate(value) {
   if (currentAudio) currentAudio.playbackRate = rate;
 }
 
-/**
- * Renvoie la vitesse courante.
- *
- * @returns {number}
- */
 export function getRate() {
   return rate;
 }
 
-/**
- * Lit un texte avec la synthèse vocale du navigateur.
- *
- * @param {string} text - Texte à lire.
- * @param {{onBoundary?: (index: number) => void}} [options] - Options de suivi.
- * @returns {void}
- */
 export function speakText(text, options = {}) {
   stopSpeech();
   const clean = String(text || "").trim();
   if (!clean || !window.speechSynthesis) return;
+
   const utterance = new SpeechSynthesisUtterance(clean);
   utterance.lang = "fr-FR";
   utterance.rate = rate;
+  utterance.pitch = 1.0;
+  utterance.volume = 1;
+
   const voice = pickFrenchVoice();
   if (voice) utterance.voice = voice;
+
   utterance.onend = () => {
     currentUtterance = null;
     emit(null);
@@ -164,12 +192,6 @@ export function speakText(text, options = {}) {
   emit("speech");
 }
 
-/**
- * Lit un fichier audio local optionnel, à la place de la synthèse.
- *
- * @param {string} src - Chemin du fichier (mp3, ogg, wav).
- * @returns {HTMLAudioElement | null}
- */
 export function playAudioFile(src) {
   stopSpeech();
   if (!src) return null;
@@ -195,12 +217,6 @@ export function playAudioFile(src) {
   return audio;
 }
 
-/**
- * Démarre la lecture la plus appropriée : fichier audio s'il est fourni, sinon synthèse.
- *
- * @param {{text: string, audioSrc?: string|null}} payload - Texte et source optionnelle.
- * @returns {void}
- */
 export function startNarration(payload) {
   if (payload.audioSrc) {
     playAudioFile(payload.audioSrc);
@@ -209,15 +225,58 @@ export function startNarration(payload) {
   speakText(payload.text);
 }
 
-/**
- * Précharge les voix du navigateur (certaines n'arrivent qu'après un événement voiceschanged).
- *
- * @returns {void}
- */
 export function warmVoices() {
   if (!window.speechSynthesis) return;
+  loadPreferredVoice();
   window.speechSynthesis.getVoices();
   window.speechSynthesis.addEventListener("voiceschanged", () => {
     window.speechSynthesis.getVoices();
   });
+}
+
+/**
+ * Crée un sélecteur de voix française (à insérer dans la barre de lecture).
+ * @returns {HTMLElement}
+ */
+export function createVoiceSelector() {
+  const select = document.createElement("select");
+  select.className = "btn";
+  select.setAttribute("aria-label", "Choisir la voix");
+  select.style.marginLeft = "0.5rem";
+  select.style.maxWidth = "180px";
+
+  function populate() {
+    const voices = getFrenchVoices();
+    select.innerHTML = "";
+    if (!voices.length) {
+      const opt = document.createElement("option");
+      opt.textContent = "Voix par défaut";
+      select.appendChild(opt);
+      select.disabled = true;
+      return;
+    }
+    voices.forEach((voice) => {
+      const opt = document.createElement("option");
+      opt.value = voice.voiceURI;
+      opt.textContent = voice.name.replace(/\(.*?\)/g, "").trim() || voice.name;
+      if (voice.voiceURI === preferredVoiceURI || (!preferredVoiceURI && voice === voices[0])) {
+        opt.selected = true;
+      }
+      select.appendChild(opt);
+    });
+    select.disabled = false;
+  }
+
+  select.addEventListener("change", () => {
+    setPreferredVoice(select.value);
+    // Relancer la lecture en cours si besoin n'est pas trivial ici ; l'utilisateur relancera.
+  });
+
+  // Peupler maintenant et à chaque changement de voix
+  populate();
+  if (window.speechSynthesis) {
+    window.speechSynthesis.addEventListener("voiceschanged", populate);
+  }
+
+  return select;
 }
