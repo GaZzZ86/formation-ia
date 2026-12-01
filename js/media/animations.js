@@ -1,6 +1,7 @@
 /**
  * Animations pédagogiques SVG/CSS, utilisées à la place des vidéos courtes
  * lorsqu'aucun fichier mp4 n'est encore fourni.
+ * Couleurs modernisées (palette indigo).
  */
 
 import { el, svgEl } from "../dom.js";
@@ -99,16 +100,16 @@ function animTimeline(title) {
     "aria-label": title,
   });
   svg.append(
-    svgEl("rect", { x: 0, y: 0, width: 680, height: 220, fill: "#f7f3ea" }),
-    svgEl("text", { x: 24, y: 36, fill: "#0f5c56", "font-size": 16, "font-weight": 700, "font-family": "Segoe UI, sans-serif" }, "Jalons de l'intelligence artificielle"),
-    svgEl("line", { x1: 50, y1: 120, x2: 640, y2: 120, stroke: "#0f5c56", "stroke-width": 3 }),
+    svgEl("rect", { x: 0, y: 0, width: 680, height: 220, fill: "#f1f5f9" }),
+    svgEl("text", { x: 24, y: 36, fill: "#6366f1", "font-size": 16, "font-weight": 700, "font-family": "system-ui, sans-serif" }, "Jalons de l'intelligence artificielle"),
+    svgEl("line", { x1: 50, y1: 120, x2: 640, y2: 120, stroke: "#6366f1", "stroke-width": 3 }),
   );
   marks.forEach((mark, index) => {
     const group = svgEl("g", { class: `anim-item anim-delay-${index + 1}` });
     group.append(
-      svgEl("circle", { cx: mark.x, cy: 120, r: 8, fill: "#0f5c56" }),
-      svgEl("text", { x: mark.x, y: 86, fill: "#1c1917", "font-size": 13, "font-weight": 700, "text-anchor": "middle", "font-family": "Segoe UI, sans-serif" }, mark.year),
-      svgEl("text", { x: mark.x, y: 156, fill: "#57534e", "font-size": 11, "text-anchor": "middle", "font-family": "Segoe UI, sans-serif" }, mark.label),
+      svgEl("circle", { cx: mark.x, cy: 120, r: 8, fill: "#6366f1" }),
+      svgEl("text", { x: mark.x, y: 86, fill: "#0f172a", "font-size": 13, "font-weight": 700, "text-anchor": "middle", "font-family": "system-ui, sans-serif" }, mark.year),
+      svgEl("text", { x: mark.x, y: 156, fill: "#64748b", "font-size": 11, "text-anchor": "middle", "font-family": "system-ui, sans-serif" }, mark.label),
     );
     svg.append(group);
   });
@@ -124,7 +125,7 @@ function animTimeline(title) {
 function animLexicon(title) {
   const terms = ["Modèle", "Donnée", "Inférence", "Token", "Prompt", "Hallucination"];
   const svg = svgEl("svg", { viewBox: "0 0 680 200", role: "img", "aria-label": title });
-  svg.append(svgEl("rect", { x: 0, y: 0, width: 680, height: 200, fill: "#f7f3ea" }));
+  svg.append(svgEl("rect", { x: 0, y: 0, width: 680, height: 200, fill: "#f1f5f9" }));
   terms.forEach((term, index) => {
     const col = index % 3;
     const row = Math.floor(index / 3);
@@ -132,8 +133,8 @@ function animLexicon(title) {
     const y = 40 + row * 75;
     const g = svgEl("g", { class: `anim-item anim-delay-${index + 1}` });
     g.append(
-      svgEl("rect", { x, y, width: 190, height: 56, rx: 12, fill: "#d7efe9", stroke: "#0f5c56" }),
-      svgEl("text", { x: x + 95, y: y + 34, fill: "#0f5c56", "font-size": 16, "font-weight": 700, "text-anchor": "middle", "font-family": "Segoe UI, sans-serif" }, term),
+      svgEl("rect", { x, y, width: 190, height: 56, rx: 12, fill: "#e0e7ff", stroke: "#6366f1" }),
+      svgEl("text", { x: x + 95, y: y + 34, fill: "#6366f1", "font-size": 16, "font-weight": 700, "text-anchor": "middle", "font-family": "system-ui, sans-serif" }, term),
     );
     svg.append(g);
   });
@@ -153,13 +154,13 @@ function animSituations(title) {
     { t: "Rédiger un e-mail", d: "Générer du texte", x: 460 },
   ];
   const svg = svgEl("svg", { viewBox: "0 0 680 200", role: "img", "aria-label": title });
-  svg.append(svgEl("rect", { x: 0, y: 0, width: 680, height: 200, fill: "#f7f3ea" }));
+  svg.append(svgEl("rect", { x: 0, y: 0, width: 680, height: 200, fill: "#f1f5f9" }));
   cards.forEach((card, index) => {
     const g = svgEl("g", { class: `anim-item anim-delay-${index + 1}` });
     g.append(
-      svgEl("rect", { x: card.x, y: 36, width: 190, height: 128, rx: 16, fill: "#fffdf8", stroke: "#cfc4b2" }),
-      svgEl("text", { x: card.x + 95, y: 88, fill: "#1c1917", "font-size": 15, "font-weight": 700, "text-anchor": "middle", "font-family": "Segoe UI, sans-serif" }, card.t),
-      svgEl("text", { x: card.x + 95, y: 120, fill: "#0f5c56", "font-size": 13, "text-anchor": "middle", "font-family": "Segoe UI, sans-serif" }, card.d),
+      svgEl("rect", { x: card.x, y: 36, width: 190, height: 128, rx: 16, fill: "#ffffff", stroke: "#cbd5e1" }),
+      svgEl("text", { x: card.x + 95, y: 88, fill: "#0f172a", "font-size": 15, "font-weight": 700, "text-anchor": "middle", "font-family": "system-ui, sans-serif" }, card.t),
+      svgEl("text", { x: card.x + 95, y: 120, fill: "#6366f1", "font-size": 13, "text-anchor": "middle", "font-family": "system-ui, sans-serif" }, card.d),
     );
     svg.append(g);
   });
@@ -219,15 +220,15 @@ function animDay(title) {
   ];
   const svg = svgEl("svg", { viewBox: "0 0 680 200", role: "img", "aria-label": title });
   svg.append(
-    svgEl("rect", { x: 0, y: 0, width: 680, height: 200, fill: "#f7f3ea" }),
-    svgEl("line", { x1: 40, y1: 90, x2: 640, y2: 90, stroke: "#0f5c56", "stroke-width": 3 }),
+    svgEl("rect", { x: 0, y: 0, width: 680, height: 200, fill: "#f1f5f9" }),
+    svgEl("line", { x1: 40, y1: 90, x2: 640, y2: 90, stroke: "#6366f1", "stroke-width": 3 }),
   );
   moments.forEach((item, index) => {
     const g = svgEl("g", { class: `anim-item anim-delay-${index + 1}` });
     g.append(
-      svgEl("circle", { cx: item.x + 50, cy: 90, r: 8, fill: "#0f5c56" }),
-      svgEl("text", { x: item.x + 50, y: 58, fill: "#0f5c56", "font-size": 14, "font-weight": 700, "text-anchor": "middle", "font-family": "Segoe UI, sans-serif" }, item.t),
-      svgEl("text", { x: item.x + 50, y: 130, fill: "#1c1917", "font-size": 12, "text-anchor": "middle", "font-family": "Segoe UI, sans-serif" }, item.d),
+      svgEl("circle", { cx: item.x + 50, cy: 90, r: 8, fill: "#6366f1" }),
+      svgEl("text", { x: item.x + 50, y: 58, fill: "#6366f1", "font-size": 14, "font-weight": 700, "text-anchor": "middle", "font-family": "system-ui, sans-serif" }, item.t),
+      svgEl("text", { x: item.x + 50, y: 130, fill: "#0f172a", "font-size": 12, "text-anchor": "middle", "font-family": "system-ui, sans-serif" }, item.d),
     );
     svg.append(g);
   });
@@ -242,7 +243,7 @@ function animDay(title) {
  */
 function animTwoTools(title) {
   const svg = svgEl("svg", { viewBox: "0 0 680 210", role: "img", "aria-label": title });
-  svg.append(svgEl("rect", { x: 0, y: 0, width: 680, height: 210, fill: "#f7f3ea" }));
+  svg.append(svgEl("rect", { x: 0, y: 0, width: 680, height: 210, fill: "#f1f5f9" }));
   const cards = [
     { title: "Assistant généraliste", text: "Bonne reformulation, connaissances générales, actualité parfois lacunaire.", x: 30, delay: 1 },
     { title: "Outil spécialisé", text: "Plus étroit, plus cadré : image, code, ou un métier donné.", x: 360, delay: 2 },
@@ -250,8 +251,8 @@ function animTwoTools(title) {
   for (const card of cards) {
     const g = svgEl("g", { class: `anim-item anim-delay-${card.delay}` });
     g.append(
-      svgEl("rect", { x: card.x, y: 28, width: 290, height: 150, rx: 16, fill: "#fffdf8", stroke: "#cfc4b2" }),
-      svgEl("text", { x: card.x + 145, y: 68, fill: "#0f5c56", "font-size": 16, "font-weight": 700, "text-anchor": "middle", "font-family": "Segoe UI, sans-serif" }, card.title),
+      svgEl("rect", { x: card.x, y: 28, width: 290, height: 150, rx: 16, fill: "#ffffff", stroke: "#cbd5e1" }),
+      svgEl("text", { x: card.x + 145, y: 68, fill: "#6366f1", "font-size": 16, "font-weight": 700, "text-anchor": "middle", "font-family": "system-ui, sans-serif" }, card.title),
       wrapText(card.text, card.x + 20, 96, 250),
     );
     svg.append(g);
@@ -286,7 +287,7 @@ function wrapText(text, x, y, width) {
   if (line) lines.push(line);
   lines.forEach((item, index) => {
     group.append(
-      svgEl("text", { x, y: y + index * 22, fill: "#1c1917", "font-size": 13, "font-family": "Segoe UI, sans-serif" }, item),
+      svgEl("text", { x, y: y + index * 22, fill: "#0f172a", "font-size": 13, "font-family": "system-ui, sans-serif" }, item),
     );
   });
   return group;
@@ -300,18 +301,18 @@ function wrapText(text, x, y, width) {
  */
 function animFalseCitation(title) {
   const svg = svgEl("svg", { viewBox: "0 0 680 220", role: "img", "aria-label": title });
-  svg.append(svgEl("rect", { x: 0, y: 0, width: 680, height: 220, fill: "#f7f3ea" }));
+  svg.append(svgEl("rect", { x: 0, y: 0, width: 680, height: 220, fill: "#f1f5f9" }));
   const first = svgEl("g", { class: "anim-item anim-delay-1" });
   first.append(
-    svgEl("rect", { x: 30, y: 28, width: 620, height: 80, rx: 12, fill: "#fffdf8", stroke: "#cfc4b2" }),
-    svgEl("text", { x: 50, y: 60, fill: "#1c1917", "font-size": 15, "font-family": "Segoe UI, sans-serif" }, "« Selon une étude de 2019 publiée dans… »"),
-    svgEl("text", { x: 50, y: 86, fill: "#57534e", "font-size": 13, "font-family": "Segoe UI, sans-serif" }, "Ton assuré, formulation fluide."),
+    svgEl("rect", { x: 30, y: 28, width: 620, height: 80, rx: 12, fill: "#ffffff", stroke: "#cbd5e1" }),
+    svgEl("text", { x: 50, y: 60, fill: "#0f172a", "font-size": 15, "font-family": "system-ui, sans-serif" }, "« Selon une étude de 2019 publiée dans… »"),
+    svgEl("text", { x: 50, y: 86, fill: "#64748b", "font-size": 13, "font-family": "system-ui, sans-serif" }, "Ton assuré, formulation fluide."),
   );
   const second = svgEl("g", { class: "anim-item anim-delay-4" });
   second.append(
-    svgEl("rect", { x: 30, y: 122, width: 620, height: 72, rx: 12, fill: "#fde8e6", stroke: "#b42318" }),
-    svgEl("text", { x: 50, y: 154, fill: "#b42318", "font-size": 15, "font-weight": 700, "font-family": "Segoe UI, sans-serif" }, "Cette étude n'existe pas."),
-    svgEl("text", { x: 50, y: 176, fill: "#1c1917", "font-size": 13, "font-family": "Segoe UI, sans-serif" }, "Vérifiez toujours les sources avant d'utiliser une réponse."),
+    svgEl("rect", { x: 30, y: 122, width: 620, height: 72, rx: 12, fill: "#fee2e2", stroke: "#dc2626" }),
+    svgEl("text", { x: 50, y: 154, fill: "#dc2626", "font-size": 15, "font-weight": 700, "font-family": "system-ui, sans-serif" }, "Cette étude n'existe pas."),
+    svgEl("text", { x: 50, y: 176, fill: "#0f172a", "font-size": 13, "font-family": "system-ui, sans-serif" }, "Vérifiez toujours les sources avant d'utiliser une réponse."),
   );
   svg.append(first, second);
   return svg;
@@ -326,8 +327,8 @@ function animFalseCitation(title) {
 function animFallback(title) {
   const svg = svgEl("svg", { viewBox: "0 0 680 140", role: "img", "aria-label": title });
   svg.append(
-    svgEl("rect", { x: 0, y: 0, width: 680, height: 140, fill: "#f7f3ea" }),
-    svgEl("text", { x: 340, y: 78, fill: "#0f5c56", "font-size": 18, "text-anchor": "middle", "font-family": "Segoe UI, sans-serif" }, title),
+    svgEl("rect", { x: 0, y: 0, width: 680, height: 140, fill: "#f1f5f9" }),
+    svgEl("text", { x: 340, y: 78, fill: "#6366f1", "font-size": 18, "text-anchor": "middle", "font-family": "system-ui, sans-serif" }, title),
   );
   return svg;
 }
