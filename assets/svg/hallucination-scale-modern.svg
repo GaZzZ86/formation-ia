@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 180" role="img" aria-label="Échelle de confiance vs hallucination">
+  <defs>
+    <linearGradient id="scale" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="50%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f87171"/>
+    </linearGradient>
+  </defs>
+  <rect width="680" height="180" fill="#f8fafc" rx="16"/>
+  <rect x="40" y="70" width="600" height="20" rx="10" fill="url(#scale)"/>
+  <circle cx="80" cy="80" r="8" fill="#059669"/>
+  <circle cx="340" cy="80" r="8" fill="#d97706"/>
+  <circle cx="600" cy="80" r="8" fill="#dc2626"/>
+  <text x="80" y="120" text-anchor="middle" fill="#059669" font-family="system-ui" font-size="13" font-weight="600">Faible</text>
+  <text x="340" y="120" text-anchor="middle" fill="#d97706" font-family="system-ui" font-size="13" font-weight="600">Moyen</text>
+  <text x="600" y="120" text-anchor="middle" fill="#dc2626" font-family="system-ui" font-size="13" font-weight="600">Élevé</text>
+  <text x="340" y="160" text-anchor="middle" fill="#64748b" font-family="system-ui" font-size="14">Risque d'hallucination selon le type de question</text>
+</svg>
