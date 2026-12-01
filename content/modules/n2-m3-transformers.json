@@ -4,93 +4,126 @@
   "number": "2.3",
   "title": "Les transformers et la naissance de l'IAG",
   "durationMinutes": 30,
-  "status": "coming-soon",
+  "status": "published",
   "prerequisites": [
     {
       "id": "n2-m2-deep-learning",
-      "label": "Module 2.2",
-      "required": false
-    },
-    {
-      "id": "n1-m4-generative",
-      "label": "Module 1.4",
+      "label": "Module 2.2 recommandé",
       "required": false
     }
   ],
   "objectives": [
-    "Expliquer, sans mathématiques, l'idée de l'attention : pondérer les liens entre éléments d'une séquence",
-    "Situer l'article fondateur de 2017 et le rôle des transformers dans l'essor des grands modèles de langage",
-    "Relier cette architecture à ce que l'utilisateur voit : contexte, texte long, multimodalité naissante"
-  ],
-  "plan": [
-    "Le problème : traiter une séquence en tenant compte du contexte",
-    "L'idée d'attention, en intuition",
-    "2017 et l'architecture transformer",
-    "De cette architecture aux grands modèles génératifs",
-    "Ce qu'il est utile de retenir, et ce que l'on peut laisser aux spécialistes"
+    "Comprendre l'idée centrale de l'architecture transformer : l'attention",
+    "Relier cette architecture à l'essor des grands modèles de langage",
+    "Distinguer ce que le transformer a changé de ce qui existait déjà"
   ],
   "hook": {
-    "title": "Les transformers et la naissance de l'IAG",
-    "blocks": [],
-    "video": {
-      "src": null,
-      "script": "Animation d'une phrase où le modèle relie un pronom à son antécédent, environ 75 secondes.",
-      "animation": null,
-      "title": "Vidéo à venir"
-    }
+    "title": "Attention is all you need",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "En 2017, un article de chercheurs de Google intitulé « Attention Is All You Need » décrit une nouvelle architecture appelée transformer. Quelques années plus tard, cette architecture est devenue le socle de presque tous les grands modèles de langage et de nombreux modèles multimodaux."
+      },
+      {
+        "type": "p",
+        "text": "Ce module explique, sans mathématiques, ce que cette architecture a changé et pourquoi elle a permis le bond vers l'IA générative grand public."
+      }
+    ]
   },
   "sections": [
     {
       "id": "s1",
-      "title": "Le problème : traiter une séquence en tenant compte du contexte",
-      "blocks": []
+      "title": "Le problème des séquences longues",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Avant les transformers, les réseaux récurrents (RNN, LSTM) traitaient le texte mot après mot, de gauche à droite. Plus la phrase était longue, plus il devenait difficile de garder en mémoire les informations du début. Le modèle « oubliait » progressivement le contexte éloigné."
+        },
+        {
+          "type": "p",
+          "text": "Ce problème limitait fortement la qualité des traductions, des résumés ou des réponses sur des textes un peu longs."
+        }
+      ]
     },
     {
       "id": "s2",
-      "title": "L'idée d'attention, en intuition",
-      "blocks": []
+      "title": "L'attention : regarder partout à la fois",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "L'idée centrale du transformer est le mécanisme d'attention. Au lieu de traiter les mots un par un de façon séquentielle, le modèle peut, pour chaque mot, regarder tous les autres mots de la séquence et décider lesquels sont importants pour comprendre celui qu'il traite."
+        },
+        {
+          "type": "p",
+          "text": "Exemple simple : dans la phrase « Le chat que le chien poursuivait a grimpé sur l'arbre », pour bien comprendre « a grimpé », le modèle peut accorder une forte attention à « chat » plutôt qu'à « chien ». Cette capacité à relier des éléments éloignés a radicalement amélioré la compréhension des textes longs."
+        },
+        {
+          "type": "callout",
+          "text": "L'attention n'est pas de la compréhension humaine. C'est un calcul de similarité entre les représentations des mots, appris pendant l'entraînement."
+        }
+      ]
     },
     {
       "id": "s3",
-      "title": "2017 et l'architecture transformer",
-      "blocks": []
-    },
-    {
-      "id": "s4",
-      "title": "De cette architecture aux grands modèles génératifs",
-      "blocks": []
-    },
-    {
-      "id": "s5",
-      "title": "Ce qu'il est utile de retenir, et ce que l'on peut laisser aux spécialistes",
-      "blocks": []
+      "title": "De l'architecture aux grands modèles",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Parce que le transformer se parallélise très bien (on peut calculer beaucoup de choses en même temps), il est devenu possible d'entraîner des modèles de plus en plus grands sur d'énormes quantités de texte. C'est ce passage à l'échelle, combiné à l'architecture, qui a donné naissance aux LLM."
+        },
+        {
+          "type": "p",
+          "text": "GPT, BERT, puis les modèles suivants reposent tous sur des variantes de cette architecture. L'article de 2017 n'a pas inventé l'IA générative, mais il a fourni le moteur qui a rendu son essor possible."
+        }
+      ]
     }
   ],
-  "examples": [],
+  "examples": [
+    {
+      "title": "Traduction et résumés",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Avant les transformers, les systèmes de traduction peinaient sur les phrases longues ou les références croisées. Après, la qualité a progressé de façon nette, au point que la traduction automatique est devenue un outil quotidien fiable pour de nombreux usages professionnels."
+        }
+      ]
+    }
+  ],
   "exercises": [
     {
       "id": "ex1",
-      "type": "cloze",
-      "title": "Retracer le fil de 2017 aux assistants grand public"
-    },
-    {
-      "id": "ex2",
       "type": "mcq",
-      "title": "Ce que l'attention permet, et ce qu'elle ne garantit pas"
-    },
-    {
-      "id": "ex3",
-      "type": "order",
-      "title": "Ordonner les jalons (architecture, grands modèles, interface conversationnelle)"
+      "title": "Quel est le principal apport du mécanisme d'attention ?",
+      "choices": [
+        {"id": "a", "text": "Il permet au modèle de relier des éléments éloignés dans une séquence sans les oublier progressivement."},
+        {"id": "b", "text": "Il réduit toujours la taille du modèle."},
+        {"id": "c", "text": "Il rend le modèle complètement interprétable."}
+      ],
+      "correct": "a",
+      "explain": "L'attention résout le problème de mémoire à long terme des architectures séquentielles précédentes."
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "L'architecture transformer a été introduite en 2017 et est devenue le fondement de la plupart des grands modèles de langage.",
+      "correct": true,
+      "explain": "L'article « Attention Is All You Need » est le point de départ de cette famille d'architectures."
+    }
+  ],
   "recap": {
-    "points": [],
-    "next": ""
+    "points": [
+      "Le transformer introduit un mécanisme d'attention qui permet de traiter les dépendances longues dans un texte.",
+      "Cette architecture se parallélise bien et a permis l'entraînement de modèles de très grande taille.",
+      "Elle est à l'origine de l'essor des LLM et de l'IA générative grand public.",
+      "Elle ne « comprend » pas le texte au sens humain ; elle calcule des relations apprises."
+    ],
+    "next": "Le module suivant détaille ce que sont les grands modèles de langage (LLM)."
   },
   "narration": {
-    "theme": "L'intuition d'abord, les dates ensuite, sans promettre une compréhension d'ingénieur.",
+    "theme": "Explication conceptuelle de l'attention, avec un exemple concret.",
     "audioSrc": null
   }
 }
