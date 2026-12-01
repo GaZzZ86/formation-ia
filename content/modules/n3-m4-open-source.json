@@ -24,7 +24,8 @@
         "type": "p",
         "text": "Contrairement aux modèles uniquement accessibles via API, certains modèles (Llama, Mistral, Qwen, Gemma, etc.) publient leurs poids. On peut les télécharger, les faire tourner localement ou sur son infrastructure, et parfois les adapter."
       }
-    ]
+    ],
+    "audioSrc": "assets/audio/n3-m4-narration.mp3"
   },
   "sections": [
     {
@@ -66,9 +67,18 @@
       "type": "mcq",
       "title": "Quel est un avantage fréquent d'un modèle open weights ?",
       "choices": [
-        {"id": "a", "text": "Possibilité de le faire tourner sur sa propre infrastructure pour mieux contrôler les données."},
-        {"id": "b", "text": "Il est toujours plus performant que les modèles propriétaires."},
-        {"id": "c", "text": "Il ne nécessite aucune compétence technique."}
+        {
+          "id": "a",
+          "text": "Possibilité de le faire tourner sur sa propre infrastructure pour mieux contrôler les données."
+        },
+        {
+          "id": "b",
+          "text": "Il est toujours plus performant que les modèles propriétaires."
+        },
+        {
+          "id": "c",
+          "text": "Il ne nécessite aucune compétence technique."
+        }
       ],
       "correct": "a",
       "explain": "Le contrôle et la confidentialité sont des arguments forts, au prix de l'infrastructure."
@@ -94,7 +104,7 @@
     "next": "Le module suivant aborde les coûts et le choix d'un modèle."
   },
   "narration": {
-    "theme": "Présentation équilibrée des modèles open source.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n3-m4-narration.mp3"
   }
 }
