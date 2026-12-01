@@ -24,7 +24,8 @@
         "type": "p",
         "text": "Un embedding est une liste de nombres (un vecteur) qui représente le sens d'un texte, d'une phrase ou d'un document. Des textes de sens proche ont des vecteurs proches. Cette propriété permet de rechercher de l'information par similarité sémantique plutôt que par mots-clés exacts."
       }
-    ]
+    ],
+    "audioSrc": "assets/audio/n2-m5-narration.mp3"
   },
   "sections": [
     {
@@ -73,9 +74,18 @@
       "type": "mcq",
       "title": "À quoi sert principalement un embedding ?",
       "choices": [
-        {"id": "a", "text": "À représenter le sens d'un texte sous forme de nombres pour pouvoir comparer des textes entre eux."},
-        {"id": "b", "text": "À entraîner un nouveau LLM à partir de zéro."},
-        {"id": "c", "text": "À remplacer complètement le LLM."}
+        {
+          "id": "a",
+          "text": "À représenter le sens d'un texte sous forme de nombres pour pouvoir comparer des textes entre eux."
+        },
+        {
+          "id": "b",
+          "text": "À entraîner un nouveau LLM à partir de zéro."
+        },
+        {
+          "id": "c",
+          "text": "À remplacer complètement le LLM."
+        }
       ],
       "correct": "a",
       "explain": "Les embeddings permettent la recherche par similarité sémantique."
@@ -101,7 +111,7 @@
     "next": "Le module suivant aborde les modèles de raisonnement et la multimodalité."
   },
   "narration": {
-    "theme": "Explication intuitive des embeddings et de leur usage en recherche.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n2-m5-narration.mp3"
   }
 }
