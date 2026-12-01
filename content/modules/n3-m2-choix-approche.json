@@ -25,7 +25,7 @@
         "text": "Pour faire répondre un modèle sur vos sujets, on dispose principalement de trois leviers : un bon prompt, un RAG, ou un fine-tuning. Chacun a ses forces, ses coûts et ses limites."
       }
     ],
-    "audioSrc": "assets/audio/n3-m2-narration.mp3"
+    "audioSrc": "assets/audio/n3-m2-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -102,6 +102,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n3-m2-narration.mp3"
+    "audioSrc": "assets/audio/n3-m2-narration.mp3?v=2"
   }
 }
