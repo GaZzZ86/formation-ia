@@ -18,7 +18,8 @@
         "type": "p",
         "text": "En Europe, l'utilisation de l'intelligence artificielle est encadrée par plusieurs textes, dont le règlement sur l'IA (AI Act) et le RGPD. Ces règles visent à protéger les personnes tout en permettant l'innovation."
       }
-    ]
+    ],
+    "audioSrc": "assets/audio/n4-m1-narration.mp3"
   },
   "sections": [
     {
@@ -57,9 +58,18 @@
       "type": "mcq",
       "title": "Selon l'AI Act, que se passe-t-il pour un système d'IA à risque inacceptable ?",
       "choices": [
-        {"id": "a", "text": "Il est soumis à une simple déclaration."},
-        {"id": "b", "text": "Il est interdit."},
-        {"id": "c", "text": "Il n'est pas concerné par le règlement."}
+        {
+          "id": "a",
+          "text": "Il est soumis à une simple déclaration."
+        },
+        {
+          "id": "b",
+          "text": "Il est interdit."
+        },
+        {
+          "id": "c",
+          "text": "Il n'est pas concerné par le règlement."
+        }
       ],
       "correct": "b",
       "explain": "Les pratiques à risque inacceptable sont prohibées."
@@ -85,7 +95,7 @@
     "next": "Le module suivant aborde les biais, l'éthique et l'IA responsable."
   },
   "narration": {
-    "theme": "Repères réglementaires clairs, sans se substituer à un conseil juridique.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n4-m1-narration.mp3"
   }
 }
