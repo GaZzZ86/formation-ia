@@ -35,7 +35,7 @@
       "title": "Deux familles, une même consigne",
       "script": "La même consigne donnée à deux types d'outils, un assistant généraliste et un outil plus spécialisé, et ce que l'on est en droit d'attendre de chacun, environ 60 secondes."
     },
-    "audioSrc": "assets/audio/n1-m6-narration.mp3"
+    "audioSrc": "assets/audio/n1-m6-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -324,6 +324,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n1-m6-narration.mp3"
+    "audioSrc": "assets/audio/n1-m6-narration.mp3?v=2"
   }
 }
