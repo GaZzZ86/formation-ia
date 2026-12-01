@@ -269,7 +269,7 @@
           "number": "4.3",
           "title": "Propriété intellectuelle et droit d'auteur",
           "durationMinutes": 25,
-          "status": "coming-soon"
+          "status": "published"
         },
         {
           "id": "n4-m4-securite",
@@ -277,7 +277,7 @@
           "number": "4.4",
           "title": "La sécurité et l'IA",
           "durationMinutes": 25,
-          "status": "coming-soon"
+          "status": "published"
         },
         {
           "id": "n4-m5-deepfakes",
@@ -293,7 +293,7 @@
           "number": "4.6",
           "title": "L'impact écologique de l'IA",
           "durationMinutes": 20,
-          "status": "coming-soon"
+          "status": "published"
         },
         {
           "id": "n4-m7-gouvernance-donnees",
