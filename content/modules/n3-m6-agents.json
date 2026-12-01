@@ -24,7 +24,8 @@
         "type": "p",
         "text": "Un agent est un système qui peut, à partir d'un objectif, décider d'utiliser des outils (recherche, calcul, appel d'API, envoi d'e-mail…) et enchaîner plusieurs actions. Ce n'est plus seulement un chat qui répond."
       }
-    ]
+    ],
+    "audioSrc": "assets/audio/n3-m6-narration.mp3"
   },
   "sections": [
     {
@@ -58,9 +59,18 @@
       "type": "mcq",
       "title": "Quelle est la principale différence entre un chat et un agent ?",
       "choices": [
-        {"id": "a", "text": "L'agent peut utiliser des outils et enchaîner des actions."},
-        {"id": "b", "text": "L'agent est toujours plus petit."},
-        {"id": "c", "text": "L'agent ne peut pas faire d'erreurs."}
+        {
+          "id": "a",
+          "text": "L'agent peut utiliser des outils et enchaîner des actions."
+        },
+        {
+          "id": "b",
+          "text": "L'agent est toujours plus petit."
+        },
+        {
+          "id": "c",
+          "text": "L'agent ne peut pas faire d'erreurs."
+        }
       ],
       "correct": "a",
       "explain": "La capacité à agir via des outils est ce qui distingue un agent d'un simple générateur de texte."
@@ -86,7 +96,7 @@
     "next": "Les modules suivants abordent les protocoles, le vibe coding et les pratiques de production."
   },
   "narration": {
-    "theme": "Présentation claire des agents et de leurs enjeux de contrôle.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n3-m6-narration.mp3"
   }
 }
