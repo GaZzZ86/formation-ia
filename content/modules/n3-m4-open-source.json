@@ -4,82 +4,97 @@
   "number": "3.4",
   "title": "Modèles open source (Qwen, Llama, Mistral, Gemma…)",
   "durationMinutes": 25,
-  "status": "coming-soon",
+  "status": "published",
   "prerequisites": [
     {
       "id": "n2-m4-llm",
-      "label": "Module 2.4",
+      "label": "Module 2.4 recommandé",
       "required": false
     }
   ],
   "objectives": [
-    "Clarifier ce que open source recouvre, et ne recouvre pas, selon les licences et l'accès aux poids, au code et aux données",
-    "Situer les familles courantes (Llama, Mistral, Qwen, Gemma, et d'autres) comme un paysage évolutif",
-    "Peser intérêts (maîtrise, coût d'inférence, confidentialité) et charges (hébergement, mise à jour, compétences)"
-  ],
-  "plan": [
-    "Open source, open weights : lire les licences",
-    "Panorama des familles, à date, sans classement figé",
-    "Pourquoi une organisation en choisit un",
-    "Limites : support, sécurité, qualité variable selon la taille et l'usage"
+    "Comprendre ce que signifie « open source » pour un modèle de langage",
+    "Connaître les principales familles et leurs forces",
+    "Distinguer licence, poids disponibles et coût réel d'hébergement"
   ],
   "hook": {
-    "title": "Modèles open source (Qwen, Llama, Mistral, Gemma…)",
-    "blocks": [],
-    "video": {
-      "src": null,
-      "script": "Ce que l'on gagne à héberger un modèle, et ce que l'on doit alors assurer, environ 60 secondes.",
-      "animation": null,
-      "title": "Vidéo à venir"
-    }
+    "title": "Des modèles que l'on peut télécharger et faire tourner",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Contrairement aux modèles uniquement accessibles via API, certains modèles (Llama, Mistral, Qwen, Gemma, etc.) publient leurs poids. On peut les télécharger, les faire tourner localement ou sur son infrastructure, et parfois les adapter."
+      }
+    ]
   },
   "sections": [
     {
       "id": "s1",
-      "title": "Open source, open weights : lire les licences",
-      "blocks": []
+      "title": "Ce que « open source » recouvre",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pour un LLM, « open source » ou « open weights » signifie généralement que les poids du modèle sont téléchargeables. La licence peut toutefois restreindre certains usages commerciaux. Le code d'entraînement n'est pas toujours publié."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Avantages : contrôle, confidentialité possible, personnalisation, pas de dépendance à un fournisseur unique.",
+            "Contreparties : coût d'infrastructure, compétences techniques, responsabilité de la maintenance et de la sécurité."
+          ]
+        }
+      ]
     },
     {
       "id": "s2",
-      "title": "Panorama des familles, à date, sans classement figé",
-      "blocks": []
-    },
-    {
-      "id": "s3",
-      "title": "Pourquoi une organisation en choisit un",
-      "blocks": []
-    },
-    {
-      "id": "s4",
-      "title": "Limites : support, sécurité, qualité variable selon la taille et l'usage",
-      "blocks": []
+      "title": "Quelques familles",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Llama (Meta), Mistral, Qwen (Alibaba), Gemma (Google) sont parmi les familles les plus utilisées. Leurs performances évoluent rapidement. Le choix dépend de la taille souhaitée, de la licence, des langues supportées et de l'écosystème d'outils."
+        },
+        {
+          "type": "callout",
+          "text": "« Open source » ne veut pas dire « gratuit en production ». L'hébergement, le GPU et la maintenance ont un coût."
+        }
+      ]
     }
   ],
-  "examples": [],
   "exercises": [
     {
       "id": "ex1",
       "type": "mcq",
-      "title": "Quelle affirmation sur les licences est exacte ?"
-    },
-    {
-      "id": "ex2",
-      "type": "case",
-      "title": "On va prendre Llama, c'est gratuit et sans risque"
-    },
-    {
-      "id": "ex3",
-      "type": "match",
-      "title": "Avantages et charges d'un déploiement interne"
+      "title": "Quel est un avantage fréquent d'un modèle open weights ?",
+      "choices": [
+        {"id": "a", "text": "Possibilité de le faire tourner sur sa propre infrastructure pour mieux contrôler les données."},
+        {"id": "b", "text": "Il est toujours plus performant que les modèles propriétaires."},
+        {"id": "c", "text": "Il ne nécessite aucune compétence technique."}
+      ],
+      "correct": "a",
+      "explain": "Le contrôle et la confidentialité sont des arguments forts, au prix de l'infrastructure."
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "Un modèle dont les poids sont téléchargeables est forcément gratuit à utiliser en production à grande échelle.",
+      "correct": false,
+      "explain": "Le téléchargement peut être gratuit, mais l'infrastructure de calcul a un coût réel."
+    }
+  ],
   "recap": {
-    "points": [],
-    "next": ""
+    "points": [
+      "Les modèles open weights permettent un plus grand contrôle et une meilleure confidentialité potentielle.",
+      "La licence et le coût d'infrastructure doivent être examinés attentivement.",
+      "Les performances évoluent vite ; le choix dépend du cas d'usage.",
+      "Ce n'est pas une solution magique ni toujours moins chère."
+    ],
+    "next": "Le module suivant aborde les coûts et le choix d'un modèle."
   },
   "narration": {
-    "theme": "Panorama prudent et daté, en invitant à vérifier l'actualité des licences.",
+    "theme": "Présentation équilibrée des modèles open source.",
     "audioSrc": null
   }
 }
