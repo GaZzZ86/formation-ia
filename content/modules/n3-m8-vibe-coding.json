@@ -4,87 +4,95 @@
   "number": "3.8",
   "title": "Vibe coding et bonnes pratiques",
   "durationMinutes": 25,
-  "status": "coming-soon",
+  "status": "published",
   "prerequisites": [
     {
       "id": "n2-m7-prompts",
-      "label": "Module 2.7",
-      "required": false
-    },
-    {
-      "id": "n3-m6-agents",
-      "label": "Module 3.6 recommandé",
+      "label": "Module 2.7 recommandé",
       "required": false
     }
   ],
   "objectives": [
-    "Définir le vibe coding : s'appuyer fortement sur un modèle pour produire du code, en dialoguant plus qu'en l'écrivant ligne à ligne",
-    "Distinguer productivité réelle et dettes : qualité, sécurité, compréhension",
-    "Appliquer une liste de bonnes pratiques : spécifier, découper, relire, tester, ne pas intégrer ce que l'on ne comprend pas"
-  ],
-  "plan": [
-    "Une nouvelle façon de coder, déjà répandue",
-    "Ce que cela accélère, ce que cela n'exonère pas",
-    "Bonnes pratiques de travail avec un assistant de code",
-    "Revue, tests, secrets, licences"
+    "Comprendre ce que l'on appelle vibe coding",
+    "Identifier les risques d'une génération de code trop rapide",
+    "Adopter des pratiques qui restent professionnelles"
   ],
   "hook": {
-    "title": "Vibe coding et bonnes pratiques",
-    "blocks": [],
-    "video": {
-      "src": null,
-      "script": "Une session typique avec une acceptation trop rapide, puis la même avec des garde-fous, environ 60 secondes.",
-      "animation": null,
-      "title": "Vidéo à venir"
-    }
+    "title": "Coder au feeling avec l'IA… jusqu'où ?",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Le vibe coding désigne une façon de développer où l'on décrit l'intention à un assistant et on accepte rapidement le code généré, en itérant peu. C'est très productif pour des prototypes, mais risqué pour du code qui doit durer."
+      }
+    ]
   },
   "sections": [
     {
       "id": "s1",
-      "title": "Une nouvelle façon de coder, déjà répandue",
-      "blocks": []
+      "title": "Productivité et risques",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "L'IA accélère fortement l'écriture de code boilerplate, de tests ou de premières versions. En revanche, sans relecture, on peut introduire des failles de sécurité, des dépendances inutiles, du code difficile à maintenir ou des comportements incorrects."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Toujours relire et comprendre le code généré.",
+            "Écrire ou faire écrire des tests.",
+            "Limiter les droits et les dépendances.",
+            "Documenter les choix importants."
+          ]
+        }
+      ]
     },
     {
       "id": "s2",
-      "title": "Ce que cela accélère, ce que cela n'exonère pas",
-      "blocks": []
-    },
-    {
-      "id": "s3",
-      "title": "Bonnes pratiques de travail avec un assistant de code",
-      "blocks": []
-    },
-    {
-      "id": "s4",
-      "title": "Revue, tests, secrets, licences",
-      "blocks": []
+      "title": "Bonnes pratiques",
+      "blocks": [
+        {
+          "type": "callout",
+          "text": "L'IA est un excellent copilote. Elle ne remplace pas la responsabilité du développeur sur la qualité, la sécurité et la maintenabilité."
+        }
+      ]
     }
   ],
-  "examples": [],
   "exercises": [
     {
       "id": "ex1",
       "type": "mcq",
-      "title": "Quelles pratiques sont indispensables avant d'intégrer du code généré ?"
-    },
-    {
-      "id": "ex2",
-      "type": "case",
-      "title": "Un secret ou une dépendance douteuse intégrée après une session assistée"
-    },
-    {
-      "id": "ex3",
-      "type": "prompt",
-      "title": "Une demande de code trop vague, avec corrigé"
+      "title": "Quelle est une bonne pratique avec le code généré par IA ?",
+      "choices": [
+        {"id": "a", "text": "Le merger directement en production s'il compile."},
+        {"id": "b", "text": "Le relire, le tester et comprendre ce qu'il fait avant de l'intégrer."},
+        {"id": "c", "text": "Ne jamais l'utiliser."}
+      ],
+      "correct": "b",
+      "explain": "La relecture et les tests restent indispensables."
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "Le vibe coding est une méthode recommandée pour du code critique en production.",
+      "correct": false,
+      "explain": "Il est utile pour prototyper rapidement, mais insuffisant pour du code qui doit être robuste et maintenable."
+    }
+  ],
   "recap": {
-    "points": [],
-    "next": ""
+    "points": [
+      "Le vibe coding accélère les prototypes mais comporte des risques.",
+      "La relecture, les tests et la compréhension du code restent obligatoires.",
+      "L'IA est un copilote, pas un remplaçant de la responsabilité technique.",
+      "Les bonnes pratiques de développement s'appliquent toujours."
+    ],
+    "next": "Le module suivant traite de la rétrodocumentation."
   },
   "narration": {
-    "theme": "Pragmatique, ni technophobe ni enthousiaste naïf ; s'adresse aussi à ceux qui pilotent ces pratiques sans coder au quotidien.",
+    "theme": "Équilibre entre vitesse et qualité dans le développement assisté par IA.",
     "audioSrc": null
   }
 }
