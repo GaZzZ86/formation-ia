@@ -4,13 +4,8 @@
   "number": "3.5",
   "title": "Coûts et choix d'un modèle",
   "durationMinutes": 25,
-  "status": "coming-soon",
+  "status": "published",
   "prerequisites": [
-    {
-      "id": "n2-m4-llm",
-      "label": "Module 2.4",
-      "required": false
-    },
     {
       "id": "n3-m4-open-source",
       "label": "Module 3.4 recommandé",
@@ -18,79 +13,86 @@
     }
   ],
   "objectives": [
-    "Identifier les principaux postes de coût : tokens d'entrée et de sortie, taille de contexte, appels d'outils, hébergement local",
-    "Comparer, qualitativement, API externe et exécution locale, par exemple via Ollama",
-    "Choisir un modèle assez bon pour un usage, plutôt que le plus visible"
-  ],
-  "plan": [
-    "Ce qui fait le prix d'un usage",
-    "Fenêtre de contexte : utile, mais pas gratuite",
-    "API : simplicité, dépendance, données qui sortent",
-    "Local : maîtrise, matériel, qualité parfois moindre selon la machine",
-    "Une méthode de choix en cinq questions"
+    "Comprendre les principaux postes de coût (API, tokens, infrastructure)",
+    "Savoir comparer un usage API et un hébergement propre",
+    "Identifier les leviers d'optimisation"
   ],
   "hook": {
-    "title": "Coûts et choix d'un modèle",
-    "blocks": [],
-    "video": {
-      "src": null,
-      "script": "Une tâche courte et une tâche à long document, et pourquoi la facture n'est pas la même, environ 60 à 75 secondes.",
-      "animation": null,
-      "title": "Vidéo à venir"
-    }
+    "title": "Le prix ne se limite pas au tarif affiché",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Le coût d'un système d'IA dépend du volume de tokens, du modèle choisi, de la fréquence d'usage, et parfois de l'infrastructure. Un modèle moins cher par token peut devenir plus coûteux s'il nécessite beaucoup plus de contexte ou de tentatives."
+      }
+    ]
   },
   "sections": [
     {
       "id": "s1",
-      "title": "Ce qui fait le prix d'un usage",
-      "blocks": []
+      "title": "Les principaux postes",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "API : facturation à l'usage (tokens d'entrée et de sortie).",
+            "Infrastructure propre : GPU, stockage, maintenance, énergie.",
+            "Développement et évaluation : temps humain, jeux de tests, itérations.",
+            "Coûts cachés : retries, contexte trop long, agents qui bouclent."
+          ]
+        }
+      ]
     },
     {
       "id": "s2",
-      "title": "Fenêtre de contexte : utile, mais pas gratuite",
-      "blocks": []
-    },
-    {
-      "id": "s3",
-      "title": "API : simplicité, dépendance, données qui sortent",
-      "blocks": []
-    },
-    {
-      "id": "s4",
-      "title": "Local : maîtrise, matériel, qualité parfois moindre selon la machine",
-      "blocks": []
-    },
-    {
-      "id": "s5",
-      "title": "Une méthode de choix en cinq questions",
-      "blocks": []
+      "title": "Leviers d'optimisation",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Choisir le plus petit modèle suffisant, réduire la taille du contexte, mettre en cache les résultats fréquents, utiliser le RAG plutôt que de tout mettre dans le prompt, et monitorer les usages réels."
+        },
+        {
+          "type": "callout",
+          "text": "Le modèle le plus puissant n'est pas toujours le plus rentable. Il faut mesurer sur votre volume réel."
+        }
+      ]
     }
   ],
-  "examples": [],
   "exercises": [
     {
       "id": "ex1",
       "type": "mcq",
-      "title": "Quels leviers réduisent typiquement la facture, sans chiffres ?"
-    },
-    {
-      "id": "ex2",
-      "type": "case",
-      "title": "Un prototype passé en usage intensif sans suivi des volumes"
-    },
-    {
-      "id": "ex3",
-      "type": "cloze",
-      "title": "Grille de choix à compléter"
+      "title": "Quel levier réduit souvent fortement le coût d'un RAG ?",
+      "choices": [
+        {"id": "a", "text": "Augmenter systématiquement la taille du contexte."},
+        {"id": "b", "text": "Récupérer seulement les passages les plus pertinents et limiter leur nombre."},
+        {"id": "c", "text": "Utiliser toujours le modèle le plus grand."}
+      ],
+      "correct": "b",
+      "explain": "Moins de tokens inutiles dans le contexte = moins de coût et souvent une meilleure réponse."
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "Héberger soi-même un modèle open source est toujours moins cher qu'utiliser une API.",
+      "correct": false,
+      "explain": "Cela dépend du volume, de l'infrastructure disponible et des compétences. À faible volume, l'API est souvent plus économique."
+    }
+  ],
   "recap": {
-    "points": [],
-    "next": ""
+    "points": [
+      "Les coûts viennent des tokens, de l'infrastructure et du temps humain.",
+      "API et self-hosting ont chacun leurs avantages selon le volume et les contraintes.",
+      "Optimiser le contexte et choisir le bon modèle sont des leviers puissants.",
+      "Il faut mesurer sur des usages réels plutôt que sur des estimations théoriques."
+    ],
+    "next": "Les modules suivants abordent les agents, les protocoles et les pratiques de production."
   },
   "narration": {
-    "theme": "Pragmatique, pour outiller un choix, pas pour afficher un prix.",
+    "theme": "Approche pragmatique des coûts.",
     "audioSrc": null
   }
 }
