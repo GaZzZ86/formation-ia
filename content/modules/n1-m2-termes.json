@@ -35,7 +35,7 @@
       "title": "Six termes essentiels",
       "script": "Six termes essentiels expliqués en une phrase chacun, environ 45 secondes : modèle, donnée, inférence, token, prompt, hallucination."
     },
-    "audioSrc": "assets/audio/n1-m2-narration.mp3"
+    "audioSrc": "assets/audio/n1-m2-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -356,6 +356,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n1-m2-narration.mp3"
+    "audioSrc": "assets/audio/n1-m2-narration.mp3?v=2"
   }
 }
