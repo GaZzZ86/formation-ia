@@ -25,7 +25,7 @@
         "text": "Contrairement aux modèles uniquement accessibles via API, certains modèles (Llama, Mistral, Qwen, Gemma, etc.) publient leurs poids. On peut les télécharger, les faire tourner localement ou sur son infrastructure, et parfois les adapter."
       }
     ],
-    "audioSrc": "assets/audio/n3-m4-narration.mp3"
+    "audioSrc": "assets/audio/n3-m4-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -105,6 +105,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n3-m4-narration.mp3"
+    "audioSrc": "assets/audio/n3-m4-narration.mp3?v=2"
   }
 }
