@@ -28,7 +28,8 @@
         "type": "p",
         "text": "Ce module explique ce que change le deep learning par rapport aux méthodes d'apprentissage automatique plus classiques, sans entrer dans les formules. Vous y verrez pourquoi il excelle sur le texte, l'image ou la voix, et pourquoi il n'est pas toujours le meilleur choix."
       }
-    ]
+    ],
+    "audioSrc": "assets/audio/n2-m2-narration.mp3"
   },
   "sections": [
     {
@@ -118,9 +119,18 @@
       "type": "mcq",
       "title": "Quel est le principal apport du deep learning sur les images ?",
       "choices": [
-        {"id": "a", "text": "Il nécessite moins de données que les méthodes classiques."},
-        {"id": "b", "text": "Il apprend automatiquement des caractéristiques utiles à partir des pixels, sans les concevoir toutes à la main."},
-        {"id": "c", "text": "Il est toujours plus interprétable."}
+        {
+          "id": "a",
+          "text": "Il nécessite moins de données que les méthodes classiques."
+        },
+        {
+          "id": "b",
+          "text": "Il apprend automatiquement des caractéristiques utiles à partir des pixels, sans les concevoir toutes à la main."
+        },
+        {
+          "id": "c",
+          "text": "Il est toujours plus interprétable."
+        }
       ],
       "correct": "b",
       "explain": "La force du deep learning est de découvrir lui-même des représentations hiérarchiques à partir des données brutes."
@@ -140,9 +150,18 @@
       "type": "mcq",
       "title": "Le deep learning est avant tout…",
       "choices": [
-        {"id": "a", "text": "Une technique d'apprentissage automatique fondée sur des réseaux de neurones à plusieurs couches."},
-        {"id": "b", "text": "Un synonyme exact d'intelligence artificielle."},
-        {"id": "c", "text": "Une méthode qui n'a pas besoin de données."}
+        {
+          "id": "a",
+          "text": "Une technique d'apprentissage automatique fondée sur des réseaux de neurones à plusieurs couches."
+        },
+        {
+          "id": "b",
+          "text": "Un synonyme exact d'intelligence artificielle."
+        },
+        {
+          "id": "c",
+          "text": "Une méthode qui n'a pas besoin de données."
+        }
       ],
       "correct": "a",
       "explain": "C'est une famille de l'apprentissage automatique, particulièrement puissante sur les données non structurées."
@@ -166,7 +185,7 @@
     "next": "Le module suivant présente l'architecture transformer, qui a rendu possible les grands modèles de langage."
   },
   "narration": {
-    "theme": "Comparaison claire entre approches, sans jargon inutile.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n2-m2-narration.mp3"
   }
 }
