@@ -24,7 +24,8 @@
         "type": "p",
         "text": "La synthèse vocale (Text-to-Speech, TTS) transforme du texte en parole. La reconnaissance vocale (Speech-to-Text, STT) fait l'inverse : elle transforme de la parole en texte. Les deux technologies ont beaucoup progressé grâce au deep learning et sont désormais intégrées dans de nombreux outils."
       }
-    ]
+    ],
+    "audioSrc": "assets/audio/n2-m9-narration.mp3"
   },
   "sections": [
     {
@@ -81,9 +82,18 @@
       "type": "mcq",
       "title": "Que signifie TTS ?",
       "choices": [
-        {"id": "a", "text": "Text-to-Speech : transformation de texte en parole."},
-        {"id": "b", "text": "Speech-to-Text : transformation de parole en texte."},
-        {"id": "c", "text": "Un type de LLM."}
+        {
+          "id": "a",
+          "text": "Text-to-Speech : transformation de texte en parole."
+        },
+        {
+          "id": "b",
+          "text": "Speech-to-Text : transformation de parole en texte."
+        },
+        {
+          "id": "c",
+          "text": "Un type de LLM."
+        }
       ],
       "correct": "a",
       "explain": "TTS = Text-to-Speech. STT = Speech-to-Text."
@@ -109,7 +119,7 @@
     "next": "Le niveau 3 aborde les techniques pour mettre ces modèles au service de cas d'usage concrets : RAG, agents, évaluation, etc."
   },
   "narration": {
-    "theme": "Présentation claire des deux technologies vocales et de leurs limites.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n2-m9-narration.mp3"
   }
 }
