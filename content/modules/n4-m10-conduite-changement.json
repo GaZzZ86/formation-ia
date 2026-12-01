@@ -19,7 +19,7 @@
         "text": "Même un outil d'IA techniquement réussi peut échouer s'il n'est pas adopté. La conduite du changement, la formation et la clarté sur l'évolution des métiers sont déterminantes."
       }
     ],
-    "audioSrc": "assets/audio/n4-m10-narration.mp3"
+    "audioSrc": "assets/audio/n4-m10-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -98,6 +98,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n4-m10-narration.mp3"
+    "audioSrc": "assets/audio/n4-m10-narration.mp3?v=2"
   }
 }
