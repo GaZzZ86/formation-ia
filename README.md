@@ -1,20 +1,20 @@
 # Formation IA
 
-Application web statique de formation à l'intelligence artificielle, en français. Elle se déploie sur un hébergeur de sites statiques (par exemple Vercel), sans backend.
+Application web statique de formation à l'intelligence artificielle, en français. Elle se déploie sur un hébergeur de sites statiques (GitHub Pages, Vercel…), sans backend.
 
-Le niveau 1 (Découvrir, 7 modules) est rédigé intégralement. Les niveaux 2 à 4 sont présents sous forme de trames (« bientôt disponible ») : objectifs, plan, exercices prévus, script de vidéo, thème de narration.
+**Tous les niveaux sont désormais disponibles :**
+- **Niveau 1 — Découvrir** (7 modules) : complet
+- **Niveau 2 — Comprendre** (9 modules) : complet
+- **Niveau 3 — Maîtriser** (10 modules) : complet
+- **Niveau 4 — Gouverner et déployer** (11 modules) : complet
+
+Chaque module comprend un cours structuré, des exemples, des exercices, un quiz et une **narration audio de qualité** (voix Aurora).
 
 ## Version en ligne
 
-L'application est prévue pour GitHub Pages (dépôt public, branche `main`, racine du dépôt, fichier `.nojekyll`). Les chemins d'assets sont résolus par rapport à la racine de l'application, y compris sous un sous-chemin du type `/formation-ia/`.
+L'application est publiée sur GitHub Pages.
 
-Adresse prévue : <https://gazzz86.github.io/formation-ia/>
-
-Pour activer la publication, une seule fois :
-
-1. Ouvrir [le dépôt](https://github.com/GaZzZ86/formation-ia), puis **Settings → Pages**.
-2. Dans **Source**, choisir **GitHub Actions**.
-3. Dans l'onglet **Actions**, relancer le workflow **Deploy GitHub Pages**.
+**Adresse :** <https://gazzz86.github.io/formation-ia/>
 
 ## Lancer le site en local
 
@@ -59,7 +59,7 @@ Champs principaux :
 - `examples[]` : `title`, `blocks[]`
 - `exercises[]` et `quiz[]` : voir les types ci-dessous
 - `recap` : `points[]`, `next`
-- `narration` : `theme`, `audioSrc` (fichier local optionnel ; à défaut, synthèse vocale du navigateur)
+- `narration` : `theme`, `audioSrc` (fichier audio Aurora pré-généré ; à défaut, synthèse vocale du navigateur)
 
 ### Blocs de contenu (`blocks`)
 
@@ -88,9 +88,10 @@ Chaque exercice porte un `id`, un `title`, un feedback après validation et une 
 
 ## Narration et vidéos
 
-- La barre de lecture utilise l'API Web Speech (`speechSynthesis`), une voix française si le navigateur en propose une, avec lecture, pause, reprise, arrêt et vitesse.
-- Si `narration.audioSrc` (ou `audioSrc` d'une section) est renseigné, le fichier audio local est lu à la place.
-- Les vidéos courtes acceptent un `src` mp4 local. Dans cette version, les modules du niveau 1 proposent une animation SVG/CSS et le script de la vidéo prévue. Un emplacement « Vidéo à venir » s'affiche lorsqu'il n'y a ni fichier ni animation.
+- La barre de lecture utilise en priorité le fichier audio Aurora (`narration.audioSrc`) lorsqu'il est présent.
+- À défaut, elle utilise l'API Web Speech (`speechSynthesis`), avec sélection de la meilleure voix française disponible et un sélecteur de voix.
+- Commandes : lecture, pause, reprise, arrêt et vitesse.
+- Les vidéos courtes acceptent un `src` mp4 local. Dans cette version, les modules proposent des illustrations SVG et le script de la vidéo prévue.
 
 ## Progression
 
@@ -98,18 +99,10 @@ L'avancement (modules en cours ou terminés, scores de quiz) est enregistré dan
 
 Un module publié est marqué terminé après le récapitulatif. Le meilleur score de quiz est conservé. Le seuil de mention de réussite affiché est de 60 %.
 
-## Tests
-
-```bash
-# depuis /workspace/formation-ia, avec le serveur déjà lancé ou lancé par le script
-/workspace/pwenv/bin/python tests/test_parcours.py
-```
-
-Le script démarre un serveur local s'il le faut, parcourt un module, répond aux exercices, vérifie l'absence d'erreurs console et de refus CSP, et enregistre des captures dans `screenshots-review/`.
-
 ## Technique
 
 - HTML / CSS / JavaScript en modules ES, sans dépendance CDN et sans framework
 - Construction du DOM uniquement avec `createElement` / `textContent` (pas d'`innerHTML`, pas de gestionnaire inline)
 - CSP stricte : `script-src 'self'`, `style-src 'self'` (les états visuels passent par des classes, jamais par `element.style`)
 - Accessibilité : lien d'évitement, landmarks, focus à la navigation, contrastes, association et ordonnancement au clavier, respect de `prefers-reduced-motion`, mode sombre
+- Narration : fichiers MP3 Aurora pré-générés + fallback Web Speech API
