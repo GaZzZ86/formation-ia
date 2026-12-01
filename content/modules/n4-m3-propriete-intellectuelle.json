@@ -19,7 +19,7 @@
         "text": "Les modèles sont entraînés sur de grandes quantités de textes, d'images et de codes, dont une partie est protégée par le droit d'auteur. Les sorties générées soulèvent également des questions de propriété et de responsabilité."
       }
     ],
-    "audioSrc": "assets/audio/n4-m3-narration.mp3"
+    "audioSrc": "assets/audio/n4-m3-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -92,6 +92,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n4-m3-narration.mp3"
+    "audioSrc": "assets/audio/n4-m3-narration.mp3?v=2"
   }
 }
