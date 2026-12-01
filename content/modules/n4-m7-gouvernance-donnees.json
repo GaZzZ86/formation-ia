@@ -19,7 +19,7 @@
         "text": "La qualité d'un système d'IA dépend fortement de la qualité et de la gouvernance des données qu'il utilise, que ce soit pour l'entraînement, le RAG ou l'évaluation."
       }
     ],
-    "audioSrc": "assets/audio/n4-m7-narration.mp3"
+    "audioSrc": "assets/audio/n4-m7-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -98,6 +98,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n4-m7-narration.mp3"
+    "audioSrc": "assets/audio/n4-m7-narration.mp3?v=2"
   }
 }
