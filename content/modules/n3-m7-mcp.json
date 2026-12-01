@@ -25,7 +25,7 @@
         "text": "Le Model Context Protocol (MCP) est un standard ouvert qui permet à un modèle de langage de découvrir et d'utiliser des outils ou des sources de données de façon uniforme. L'idée est de réduire le travail d'intégration spécifique à chaque outil."
       }
     ],
-    "audioSrc": "assets/audio/n3-m7-narration.mp3"
+    "audioSrc": "assets/audio/n3-m7-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -97,6 +97,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n3-m7-narration.mp3"
+    "audioSrc": "assets/audio/n3-m7-narration.mp3?v=2"
   }
 }
