@@ -4,82 +4,104 @@
   "number": "2.5",
   "title": "Embeddings et bases vectorielles",
   "durationMinutes": 25,
-  "status": "coming-soon",
+  "status": "published",
   "prerequisites": [
     {
       "id": "n2-m4-llm",
-      "label": "Module 2.4",
+      "label": "Module 2.4 recommandé",
       "required": false
     }
   ],
   "objectives": [
-    "Expliquer qu'un embedding est une représentation numérique d'un contenu, qui rapproche les sens voisins",
-    "Décrire le rôle d'une base vectorielle dans la recherche sémantique",
-    "Préparer le module RAG en montrant la différence avec une recherche par mots-clés"
-  ],
-  "plan": [
-    "Représenter le sens par un vecteur",
-    "Proximité sémantique, à partir d'exemples concrets",
-    "Indexer des documents dans une base vectorielle",
-    "Recherche par similarité, et ses limites : proximité n'est pas vérité"
+    "Comprendre ce qu'est un embedding : une représentation numérique du sens",
+    "Voir comment on retrouve des documents similaires grâce à une base vectorielle",
+    "Relier cette technique au RAG (retrieval-augmented generation)"
   ],
   "hook": {
-    "title": "Embeddings et bases vectorielles",
-    "blocks": [],
-    "video": {
-      "src": null,
-      "script": "Une recherche sur les congés qui trouve un texte parlant de jours de RTT, pour illustrer le sémantique, environ 60 à 75 secondes.",
-      "animation": null,
-      "title": "Vidéo à venir"
-    }
+    "title": "Mettre le sens en nombres pour le retrouver",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Un embedding est une liste de nombres (un vecteur) qui représente le sens d'un texte, d'une phrase ou d'un document. Des textes de sens proche ont des vecteurs proches. Cette propriété permet de rechercher de l'information par similarité sémantique plutôt que par mots-clés exacts."
+      }
+    ]
   },
   "sections": [
     {
       "id": "s1",
-      "title": "Représenter le sens par un vecteur",
-      "blocks": []
+      "title": "Des mots aux vecteurs",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Un modèle d'embedding transforme un texte en un vecteur de plusieurs centaines ou milliers de dimensions. L'entraînement fait en sorte que des phrases de sens voisin se retrouvent proches dans cet espace. « Le chat est sur le canapé » et « Le félin est posé sur le sofa » auront des vecteurs très proches, même si les mots diffèrent."
+        },
+        {
+          "type": "p",
+          "text": "On peut ensuite mesurer la proximité entre deux vecteurs (souvent par similarité cosinus). Plus le score est élevé, plus les textes sont jugés proches par le modèle."
+        }
+      ]
     },
     {
       "id": "s2",
-      "title": "Proximité sémantique, à partir d'exemples concrets",
-      "blocks": []
-    },
-    {
-      "id": "s3",
-      "title": "Indexer des documents dans une base vectorielle",
-      "blocks": []
-    },
-    {
-      "id": "s4",
-      "title": "Recherche par similarité, et ses limites : proximité n'est pas vérité",
-      "blocks": []
+      "title": "Bases vectorielles et recherche",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Une base vectorielle stocke ces vecteurs avec les documents d'origine. Quand on pose une question, on transforme la question en vecteur, puis on recherche les documents dont les vecteurs sont les plus proches. On obtient ainsi les passages les plus pertinents, même s'ils n'utilisent pas exactement les mêmes mots que la question."
+        },
+        {
+          "type": "callout",
+          "text": "C'est le cœur du RAG : on récupère d'abord des extraits pertinents dans vos documents, puis on les donne au LLM en contexte pour qu'il réponde en s'appuyant dessus."
+        }
+      ]
     }
   ],
-  "examples": [],
+  "examples": [
+    {
+      "title": "Recherche dans une base documentaire interne",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Au lieu de chercher le mot exact « télétravail », une recherche par embeddings peut aussi ramener des documents qui parlent de « travail à distance » ou de « politique de flexibilité », parce que le sens est proche."
+        }
+      ]
+    }
+  ],
   "exercises": [
     {
       "id": "ex1",
       "type": "mcq",
-      "title": "Quelle paire de phrases est sémantiquement la plus proche ?"
-    },
-    {
-      "id": "ex2",
-      "type": "order",
-      "title": "Étapes d'une recherche vectorielle dans le bon ordre"
-    },
-    {
-      "id": "ex3",
-      "type": "case",
-      "title": "Un document hors sujet remonté parce que le vocabulaire est proche"
+      "title": "À quoi sert principalement un embedding ?",
+      "choices": [
+        {"id": "a", "text": "À représenter le sens d'un texte sous forme de nombres pour pouvoir comparer des textes entre eux."},
+        {"id": "b", "text": "À entraîner un nouveau LLM à partir de zéro."},
+        {"id": "c", "text": "À remplacer complètement le LLM."}
+      ],
+      "correct": "a",
+      "explain": "Les embeddings permettent la recherche par similarité sémantique."
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "Une base vectorielle permet de retrouver des documents de sens proche, même s'ils n'utilisent pas les mêmes mots que la requête.",
+      "correct": true,
+      "explain": "C'est précisément l'intérêt des embeddings : capturer la proximité de sens au-delà des mots exacts."
+    }
+  ],
   "recap": {
-    "points": [],
-    "next": ""
+    "points": [
+      "Un embedding transforme un texte en un vecteur qui capture une partie de son sens.",
+      "Des textes de sens proche ont des vecteurs proches.",
+      "Une base vectorielle permet de rechercher les documents les plus similaires à une question.",
+      "Cette technique est au cœur du RAG."
+    ],
+    "next": "Le module suivant aborde les modèles de raisonnement et la multimodalité."
   },
   "narration": {
-    "theme": "Intuitive, avec la métaphore d'une carte, en rappelant que c'est une simplification.",
+    "theme": "Explication intuitive des embeddings et de leur usage en recherche.",
     "audioSrc": null
   }
 }
