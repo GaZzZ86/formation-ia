@@ -301,7 +301,7 @@
           "number": "4.7",
           "title": "Gouvernance des données dans l'IA",
           "durationMinutes": 25,
-          "status": "coming-soon"
+          "status": "published"
         },
         {
           "id": "n4-m8-qualite-donnees",
@@ -317,7 +317,7 @@
           "number": "4.9",
           "title": "Cas d'usage, ROI et valeur produite",
           "durationMinutes": 30,
-          "status": "coming-soon"
+          "status": "published"
         },
         {
           "id": "n4-m10-conduite-changement",
@@ -333,7 +333,7 @@
           "number": "4.11",
           "title": "IA et métier de développeur : impacts et nouvelles pratiques",
           "durationMinutes": 25,
-          "status": "coming-soon"
+          "status": "published"
         }
       ]
     }
