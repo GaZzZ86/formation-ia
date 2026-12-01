@@ -4,82 +4,89 @@
   "number": "3.7",
   "title": "MCP is the new API ?",
   "durationMinutes": 25,
-  "status": "coming-soon",
+  "status": "published",
   "prerequisites": [
     {
       "id": "n3-m6-agents",
-      "label": "Module 3.6",
+      "label": "Module 3.6 recommandé",
       "required": false
     }
   ],
   "objectives": [
-    "Expliquer le principe de MCP (Model Context Protocol), proposé comme standard ouvert à partir de 2024 : brancher outils et données à un modèle",
-    "Comparer, avec nuance, MCP et une API classique : complément plutôt que remplacement systématique",
-    "Identifier ce que cela change pour l'intégration en entreprise, et ce que cela ne règle pas : droits, sécurité, qualité"
-  ],
-  "plan": [
-    "Le problème : chaque outil parlait son propre langage",
-    "MCP en idée : un contrat commun entre un hôte, un modèle et des serveurs d'outils",
-    "MCP et API : ce qui se ressemble, ce qui diffère",
-    "Opportunités et points de vigilance"
+    "Comprendre ce qu'est le Model Context Protocol (MCP)",
+    "Voir en quoi il standardise la connexion entre modèles et outils",
+    "Situer ses avantages et ses limites actuelles"
   ],
   "hook": {
-    "title": "MCP is the new API ?",
-    "blocks": [],
-    "video": {
-      "src": null,
-      "script": "Un assistant qui interroge un dossier et un tableur via le même type de branchement, sans entrer dans le code, environ 60 à 75 secondes.",
-      "animation": null,
-      "title": "Vidéo à venir"
-    }
+    "title": "Un protocole pour connecter les modèles aux outils",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Le Model Context Protocol (MCP) est un standard ouvert qui permet à un modèle de langage de découvrir et d'utiliser des outils ou des sources de données de façon uniforme. L'idée est de réduire le travail d'intégration spécifique à chaque outil."
+      }
+    ]
   },
   "sections": [
     {
       "id": "s1",
-      "title": "Le problème : chaque outil parlait son propre langage",
-      "blocks": []
+      "title": "Le problème que MCP cherche à résoudre",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Aujourd'hui, connecter un LLM à une base de données, à un calendrier ou à un outil interne demande souvent du code spécifique. MCP propose un protocole commun pour que le modèle puisse interroger des « serveurs » d'outils de façon standardisée."
+        }
+      ]
     },
     {
       "id": "s2",
-      "title": "MCP en idée : un contrat commun entre un hôte, un modèle et des serveurs d'outils",
-      "blocks": []
-    },
-    {
-      "id": "s3",
-      "title": "MCP et API : ce qui se ressemble, ce qui diffère",
-      "blocks": []
-    },
-    {
-      "id": "s4",
-      "title": "Opportunités et points de vigilance",
-      "blocks": []
+      "title": "Intérêt et prudence",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "L'intérêt est la réutilisabilité et la simplicité d'intégration. En revanche, le protocole est encore jeune, la sécurité (quels outils le modèle peut appeler, avec quels droits) doit être soigneusement cadrée, et tous les fournisseurs ne le supportent pas encore de la même façon."
+        },
+        {
+          "type": "callout",
+          "text": "MCP ne remplace pas la conception d'un agent bien cadré. Il facilite la connexion aux outils, il ne décide pas à votre place de ce qui est sûr."
+        }
+      ]
     }
   ],
-  "examples": [],
   "exercises": [
     {
       "id": "ex1",
       "type": "mcq",
-      "title": "Que permet MCP, et que ne permet-il pas à lui seul ?"
-    },
-    {
-      "id": "ex2",
-      "type": "cloze",
-      "title": "Expliquer à un architecte en quoi MCP n'est ni une API de plus, ni la fin des API"
-    },
-    {
-      "id": "ex3",
-      "type": "case",
-      "title": "Brancher un outil métier sensible sans gérer les droits d'accès"
+      "title": "Quel est l'objectif principal de MCP ?",
+      "choices": [
+        {"id": "a", "text": "Standardiser la façon dont un modèle découvre et utilise des outils ou des données."},
+        {"id": "b", "text": "Remplacer complètement les API existantes."},
+        {"id": "c", "text": "Entraîner de nouveaux modèles."}
+      ],
+      "correct": "a",
+      "explain": "MCP vise à uniformiser l'accès aux outils et aux contextes pour les modèles."
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "MCP supprime le besoin de réfléchir aux droits et à la sécurité des outils que le modèle peut appeler.",
+      "correct": false,
+      "explain": "Au contraire, plus l'accès aux outils est standardisé, plus il faut définir clairement ce qui est autorisé."
+    }
+  ],
   "recap": {
-    "points": [],
-    "next": ""
+    "points": [
+      "MCP est un protocole ouvert pour connecter les modèles à des outils et des données.",
+      "Il vise à réduire les intégrations spécifiques.",
+      "La sécurité et le contrôle des droits restent essentiels.",
+      "Le standard est prometteur mais encore en évolution."
+    ],
+    "next": "Le module suivant aborde le vibe coding et les bonnes pratiques de développement avec l'IA."
   },
   "narration": {
-    "theme": "Pédagogique ; le titre interrogatif est assumé, et la réponse se fait avec nuance, pas par un slogan.",
+    "theme": "Présentation du protocole MCP et de ses enjeux.",
     "audioSrc": null
   }
 }
