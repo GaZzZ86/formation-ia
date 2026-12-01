@@ -51,6 +51,12 @@
           "text": "Une hallucination, dans ce vocabulaire devenu courant, est un contenu généré qui a l'apparence de l'information, mais qui est inexact, inventé ou non fondé : une référence bibliographique, un article de loi, une citation attribuée à une personne, un chiffre, un événement, un extrait « tiré » d'un document que vous avez fourni mais qui n'y figure pas."
         },
         {
+          "type": "figure",
+          "src": "assets/svg/hallucination-scale-modern.svg",
+          "alt": "Échelle de risque d'hallucination de faible à élevé",
+          "caption": "Plus la question est factuelle et précise, plus le risque d'invention augmente si le modèle n'a pas de source fiable."
+        },
+        {
           "type": "p",
           "text": "Elle se distingue d'une simple maladresse de style, et aussi d'un désaccord d'opinion. Elle se distingue encore d'une information simplement trop ancienne, même si, en pratique, les deux peuvent se mêler. Le point commun est le risque : un lecteur pressé peut reprendre le contenu comme s'il était établi."
         },
