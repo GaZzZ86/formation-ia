@@ -77,9 +77,9 @@
         },
         {
           "type": "figure",
-          "src": "assets/svg/lexicon.svg",
-          "alt": "Carte de termes voisins : modèle, algorithme, inférence, entraînement.",
-          "caption": "Des mots proches, des rôles différents. Les confondre rend les projets illisibles."
+          "src": "assets/svg/lexicon-modern.svg",
+          "alt": "Cartes des six termes essentiels : modèle, donnée, inférence, token, prompt, hallucination, contexte",
+          "caption": "Un lexique court pour parler le même langage en réunion."
         }
       ]
     },
