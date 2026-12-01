@@ -35,7 +35,7 @@
       "title": "Une phrase qui se construit mot après mot",
       "script": "Animation d'une phrase qui se construit mot après mot, pour rendre visible la prédiction, environ 60 à 75 secondes."
     },
-    "audioSrc": "assets/audio/n1-m4-generative-narration.mp3"
+    "audioSrc": "assets/audio/n1-m4-narration.mp3"
   },
   "sections": [
     {
@@ -321,6 +321,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n1-m4-generative-narration.mp3"
+    "audioSrc": "assets/audio/n1-m4-narration.mp3"
   }
 }
