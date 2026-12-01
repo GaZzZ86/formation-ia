@@ -25,7 +25,7 @@
         "text": "Le vibe coding désigne une façon de développer où l'on décrit l'intention à un assistant et on accepte rapidement le code généré, en itérant peu. C'est très productif pour des prototypes, mais risqué pour du code qui doit durer."
       }
     ],
-    "audioSrc": "assets/audio/n3-m8-narration.mp3"
+    "audioSrc": "assets/audio/n3-m8-narration.mp3?v=2"
   },
   "sections": [
     {
@@ -103,6 +103,6 @@
   },
   "narration": {
     "theme": "Narration Aurora",
-    "audioSrc": "assets/audio/n3-m8-narration.mp3"
+    "audioSrc": "assets/audio/n3-m8-narration.mp3?v=2"
   }
 }
