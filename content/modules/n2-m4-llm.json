@@ -24,7 +24,8 @@
         "type": "p",
         "text": "Un grand modèle de langage (Large Language Model, LLM) est un réseau de neurones, le plus souvent de type transformer, entraîné sur d'énormes quantités de texte pour prédire le mot (ou le token) suivant. Cette tâche simple, répétée à très grande échelle, produit des capacités surprenantes : répondre à des questions, résumer, traduire, écrire du code, raisonner de façon limitée."
       }
-    ]
+    ],
+    "audioSrc": "assets/audio/n2-m4-narration.mp3"
   },
   "sections": [
     {
@@ -78,9 +79,18 @@
       "type": "mcq",
       "title": "Que fait principalement un LLM pendant le pré-entraînement ?",
       "choices": [
-        {"id": "a", "text": "Il apprend à prédire le token suivant sur d'énormes quantités de texte."},
-        {"id": "b", "text": "Il répond à des questions d'utilisateurs en temps réel."},
-        {"id": "c", "text": "Il vérifie ses réponses auprès d'une base de connaissances."}
+        {
+          "id": "a",
+          "text": "Il apprend à prédire le token suivant sur d'énormes quantités de texte."
+        },
+        {
+          "id": "b",
+          "text": "Il répond à des questions d'utilisateurs en temps réel."
+        },
+        {
+          "id": "c",
+          "text": "Il vérifie ses réponses auprès d'une base de connaissances."
+        }
       ],
       "correct": "a",
       "explain": "Le pré-entraînement est une tâche de prédiction du token suivant, à très grande échelle."
@@ -106,7 +116,7 @@
     "next": "Le module suivant explique les embeddings et les bases vectorielles, qui permettent de retrouver de l'information pertinente."
   },
   "narration": {
-    "theme": "Présentation claire des trois phases : pré-entraînement, affinage, inférence.",
-    "audioSrc": null
+    "theme": "Narration Aurora",
+    "audioSrc": "assets/audio/n2-m4-narration.mp3"
   }
 }
