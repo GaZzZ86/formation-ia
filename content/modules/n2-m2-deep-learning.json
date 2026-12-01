@@ -4,88 +4,169 @@
   "number": "2.2",
   "title": "Deep learning vs IA classique",
   "durationMinutes": 25,
-  "status": "coming-soon",
+  "status": "published",
   "prerequisites": [
     {
       "id": "n2-m1-machine-learning",
-      "label": "Module 2.1",
+      "label": "Module 2.1 recommandé",
       "required": false
     }
   ],
   "objectives": [
-    "Situer le deep learning comme une famille de l'apprentissage automatique, fondée sur des réseaux de neurones",
-    "Comparer apports et contreparties : besoin en données, opacité, coût de calcul, performance sur le non structuré",
-    "Choisir, en première approche, quand une méthode plus simple peut suffire"
-  ],
-  "plan": [
-    "Approches classiques : règles, statistiques, modèles peu profonds",
-    "Ce que change un réseau profond",
-    "Forces : images, langue, signaux complexes",
-    "Contreparties : données, explicabilité, ressources",
-    "Comment trancher en pratique"
+    "Situer le deep learning comme une famille de l'apprentissage automatique fondée sur des réseaux de neurones profonds",
+    "Comparer apports et contreparties : performance sur données non structurées, besoin en données, opacité, coût de calcul",
+    "Savoir, en première approche, quand une méthode plus simple peut suffire"
   ],
   "hook": {
-    "title": "Deep learning vs IA classique",
-    "blocks": [],
-    "video": {
-      "src": null,
-      "script": "Une tâche simple réglable par une règle métier, et une tâche perceptive comme la lecture d'un document scanné, environ 60 secondes.",
-      "animation": null,
-      "title": "Vidéo à venir"
-    }
+    "title": "Quand empiler des couches change la donne",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "En 2012, un réseau de neurones profond nommé AlexNet a nettement battu les méthodes classiques au défi ImageNet. Ce n'était pas la première démonstration de deep learning, mais c'est celle qui a rendu le basculement visible : sur des images, la performance a fait un bond que les approches précédentes ne semblaient plus pouvoir rattraper."
+      },
+      {
+        "type": "p",
+        "text": "Ce module explique ce que change le deep learning par rapport aux méthodes d'apprentissage automatique plus classiques, sans entrer dans les formules. Vous y verrez pourquoi il excelle sur le texte, l'image ou la voix, et pourquoi il n'est pas toujours le meilleur choix."
+      }
+    ]
   },
   "sections": [
     {
       "id": "s1",
-      "title": "Approches classiques : règles, statistiques, modèles peu profonds",
-      "blocks": []
+      "title": "Approches classiques et limites sur le non-structuré",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Les méthodes d'apprentissage automatique dites classiques (régression, arbres de décision, SVM, forêts aléatoires…) fonctionnent très bien lorsque les données sont déjà structurées : des tableaux avec des colonnes clairement définies (âge, montant, nombre de visites…). Un expert ou un data scientist choisit ou construit souvent les caractéristiques utiles."
+        },
+        {
+          "type": "p",
+          "text": "Sur des données non structurées (pixels d'une image, mots d'un texte, échantillons sonores), ces méthodes peinent. Il faut d'abord transformer l'image ou le texte en un tableau de nombres significatifs. Cette étape d'ingénierie de caractéristiques était longue, fragile, et souvent le vrai goulot d'étranglement."
+        },
+        {
+          "type": "callout",
+          "text": "Avant le deep learning, reconnaître un chat sur une photo demandait souvent de coder à la main des détecteurs de contours, de textures ou de formes. Le réseau apprend ces détecteurs lui-même."
+        }
+      ]
     },
     {
       "id": "s2",
       "title": "Ce que change un réseau profond",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Un réseau de neurones est une succession de couches de calcul. Chaque couche transforme les nombres qui lui arrivent en de nouveaux nombres, un peu plus abstraits. Dans un réseau profond, on empile beaucoup de couches. Les premières couches détectent des motifs simples (bords, couleurs, syllabes). Les couches suivantes combinent ces motifs en concepts plus complexes (œil, oreille, phrase, intention)."
+        },
+        {
+          "type": "p",
+          "text": "Cette hiérarchie permet au modèle d'apprendre directement à partir des données brutes. On n'a plus besoin de tout concevoir à la main. C'est ce qui a permis les progrès spectaculaires en vision, en reconnaissance de la parole, puis en génération de texte et d'images."
+        },
+        {
+          "type": "figure",
+          "src": "assets/svg/families-modern.svg",
+          "alt": "Trois familles : règles, prédiction classique, génération profonde",
+          "caption": "Le deep learning est une forme d'apprentissage automatique particulièrement efficace sur le non-structuré."
+        }
+      ]
     },
     {
       "id": "s3",
-      "title": "Forces : images, langue, signaux complexes",
-      "blocks": []
-    },
-    {
-      "id": "s4",
-      "title": "Contreparties : données, explicabilité, ressources",
-      "blocks": []
-    },
-    {
-      "id": "s5",
-      "title": "Comment trancher en pratique",
-      "blocks": []
+      "title": "Forces, contreparties et choix pratiques",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Forces : excellentes performances sur images, texte, audio, vidéo ; capacité à capturer des motifs très complexes.",
+            "Besoin en données : souvent beaucoup plus d'exemples que les méthodes classiques pour bien généraliser.",
+            "Opacité : difficile d'expliquer précisément pourquoi le modèle a pris une décision (boîte noire relative).",
+            "Coût : entraînement et parfois inférence plus gourmands en calcul (GPU).",
+            "Simplicité : pour un tableau de données bien préparé, une forêt aléatoire ou une régression logistique reste souvent plus rapide à mettre en place, plus interprétable et suffisante."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "text": "« On va faire du deep learning » n'est pas une stratégie. C'est une technique. La bonne question reste : quelle tâche, quelles données, quel niveau d'explicabilité, quel budget ?"
+        }
+      ]
     }
   ],
-  "examples": [],
+  "examples": [
+    {
+      "title": "Détection de fraude sur des transactions",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Sur un tableau de caractéristiques déjà calculées (montant, pays, heure, historique du client), un modèle classique bien réglé est souvent excellent et plus simple à auditer. Un réseau profond n'apporte pas forcément de gain décisif et complique l'explication aux équipes de conformité."
+        }
+      ]
+    },
+    {
+      "title": "Lecture automatique de documents scannés",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Extraire du texte et des informations d'un PDF scanné ou d'une photo de facture est un cas typique où le deep learning (ou un modèle de vision moderne) change la donne. Les règles purement manuelles deviennent rapidement intenables face à la variété des mises en page."
+        }
+      ]
+    }
+  ],
   "exercises": [
     {
       "id": "ex1",
       "type": "mcq",
-      "title": "Pour chaque problème, plutôt règle, modèle classique ou deep learning ?"
+      "title": "Quel est le principal apport du deep learning sur les images ?",
+      "choices": [
+        {"id": "a", "text": "Il nécessite moins de données que les méthodes classiques."},
+        {"id": "b", "text": "Il apprend automatiquement des caractéristiques utiles à partir des pixels, sans les concevoir toutes à la main."},
+        {"id": "c", "text": "Il est toujours plus interprétable."}
+      ],
+      "correct": "b",
+      "explain": "La force du deep learning est de découvrir lui-même des représentations hiérarchiques à partir des données brutes."
     },
     {
       "id": "ex2",
-      "type": "case",
-      "title": "Un scoring de crédit, entre performance et explicabilité"
-    },
-    {
-      "id": "ex3",
-      "type": "match",
-      "title": "Relier un inconvénient à un risque projet"
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "Pour prédire le chiffre d'affaires du mois prochain à partir de quelques indicateurs tabulaires bien connus, le deep learning est presque toujours le meilleur choix.",
+      "correct": false,
+      "explain": "Sur des données structurées et de volume modéré, des méthodes plus simples sont souvent suffisantes, plus rapides et plus faciles à expliquer."
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "title": "Le deep learning est avant tout…",
+      "choices": [
+        {"id": "a", "text": "Une technique d'apprentissage automatique fondée sur des réseaux de neurones à plusieurs couches."},
+        {"id": "b", "text": "Un synonyme exact d'intelligence artificielle."},
+        {"id": "c", "text": "Une méthode qui n'a pas besoin de données."}
+      ],
+      "correct": "a",
+      "explain": "C'est une famille de l'apprentissage automatique, particulièrement puissante sur les données non structurées."
+    },
+    {
+      "id": "q2",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "Un modèle de deep learning est en général plus opaque qu'un arbre de décision simple.",
+      "correct": true,
+      "explain": "La profondeur et le nombre de paramètres rendent l'explication fine plus difficile, même si des techniques d'interprétabilité existent."
+    }
+  ],
   "recap": {
-    "points": [],
-    "next": ""
+    "points": [
+      "Le deep learning apprend des représentations hiérarchiques directement à partir des données brutes.",
+      "Il excelle sur le non-structuré (image, texte, son) mais demande souvent plus de données et de calcul.",
+      "Sur des tableaux bien préparés, des méthodes classiques restent fréquemment préférables pour la simplicité et l'explicabilité.",
+      "Le choix technique doit rester subordonné à la tâche, aux données disponibles et aux contraintes métier."
+    ],
+    "next": "Le module suivant présente l'architecture transformer, qui a rendu possible les grands modèles de langage."
   },
   "narration": {
-    "theme": "Comparaison équilibrée, pour éviter le réflexe de tout traiter en deep learning.",
+    "theme": "Comparaison claire entre approches, sans jargon inutile.",
     "audioSrc": null
   }
 }
