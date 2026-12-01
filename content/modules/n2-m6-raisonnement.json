@@ -4,82 +4,108 @@
   "number": "2.6",
   "title": "Modèles de raisonnement et multimodalité",
   "durationMinutes": 25,
-  "status": "coming-soon",
+  "status": "published",
   "prerequisites": [
     {
       "id": "n2-m4-llm",
-      "label": "Module 2.4",
+      "label": "Module 2.4 recommandé",
       "required": false
     }
   ],
   "objectives": [
-    "Distinguer un modèle surtout conversationnel d'un modèle conçu pour un raisonnement plus long, par étapes",
-    "Définir la multimodalité : texte, image, audio, parfois vidéo, dans une même interaction",
-    "Savoir quand ces capacités aident, et quand elles donnent une fausse impression de fiabilité"
-  ],
-  "plan": [
-    "Au-delà de la réponse immédiate : prendre le temps de décomposer",
-    "Ce que font, et ne font pas, les modèles dits de raisonnement",
-    "Multimodalité : joindre une image, un document scanné, un extrait audio",
-    "Limites : coût, latence, erreurs visuelles ou de logique"
+    "Comprendre ce que l'on appelle modèles de raisonnement",
+    "Distinguer génération fluide et capacité de raisonnement structuré",
+    "Situer la multimodalité : texte, image, audio dans un même modèle"
   ],
   "hook": {
-    "title": "Modèles de raisonnement et multimodalité",
-    "blocks": [],
-    "video": {
-      "src": null,
-      "script": "Un problème en plusieurs étapes, puis un exemple d'image mal lue (tableau ou graphique), environ 60 secondes.",
-      "animation": null,
-      "title": "Vidéo à venir"
-    }
+    "title": "Au-delà de la fluence : raisonner et voir",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Les premiers grands modèles de langage produisaient du texte très fluide, mais peinaient sur des tâches qui demandent plusieurs étapes de raisonnement. Des modèles plus récents intègrent des techniques pour « penser » avant de répondre, et beaucoup sont devenus multimodaux : ils acceptent du texte, des images, parfois de l'audio."
+      }
+    ]
   },
   "sections": [
     {
       "id": "s1",
-      "title": "Au-delà de la réponse immédiate : prendre le temps de décomposer",
-      "blocks": []
+      "title": "Raisonnement vs génération fluide",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Un modèle classique prédit le token suivant de façon très efficace. Sur des questions simples, cela suffit. Sur des problèmes qui demandent de décomposer, de vérifier ou de suivre une logique en plusieurs étapes, il peut produire une réponse fluide mais incorrecte."
+        },
+        {
+          "type": "p",
+          "text": "Les modèles dits de raisonnement utilisent des techniques (chaîne de pensée interne, recherche, vérification) pour explorer plusieurs chemins avant de donner une réponse finale. Cela améliore les résultats sur les mathématiques, le code ou les problèmes logiques, au prix d'un temps de réponse plus long et d'un coût plus élevé."
+        },
+        {
+          "type": "callout",
+          "text": "Même un modèle de raisonnement peut se tromper. La relecture humaine reste indispensable pour les décisions importantes."
+        }
+      ]
     },
     {
       "id": "s2",
-      "title": "Ce que font, et ne font pas, les modèles dits de raisonnement",
-      "blocks": []
-    },
-    {
-      "id": "s3",
-      "title": "Multimodalité : joindre une image, un document scanné, un extrait audio",
-      "blocks": []
-    },
-    {
-      "id": "s4",
-      "title": "Limites : coût, latence, erreurs visuelles ou de logique",
-      "blocks": []
+      "title": "Multimodalité",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Un modèle multimodal peut traiter plusieurs types de données dans la même conversation : du texte et une image, du texte et un extrait audio, parfois une vidéo. Il peut décrire une photo, extraire du texte d'une capture d'écran, ou répondre à une question en s'appuyant sur un schéma."
+        },
+        {
+          "type": "p",
+          "text": "Cette capacité élargit fortement les usages (analyse de documents scannés, assistance sur des interfaces, description d'images), mais elle introduit aussi de nouveaux risques (interprétation erronée d'une image, hallucination visuelle)."
+        }
+      ]
     }
   ],
-  "examples": [],
+  "examples": [
+    {
+      "title": "Analyse d'un schéma technique",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "On peut envoyer une photo d'un schéma électrique ou d'un organigramme et demander au modèle de l'expliquer ou d'en extraire les éléments clés. La qualité dépend fortement de la clarté de l'image et de la précision de la consigne."
+        }
+      ]
+    }
+  ],
   "exercises": [
     {
       "id": "ex1",
       "type": "mcq",
-      "title": "Pour quelles tâches un modèle de raisonnement est-il plus pertinent ?"
-    },
-    {
-      "id": "ex2",
-      "type": "case",
-      "title": "Une photo de tableau mal interprétée, intégrée dans une décision"
-    },
-    {
-      "id": "ex3",
-      "type": "cloze",
-      "title": "Formuler une demande multimodale claire"
+      "title": "Quel est l'intérêt principal des modèles de raisonnement ?",
+      "choices": [
+        {"id": "a", "text": "Ils répondent toujours plus vite."},
+        {"id": "b", "text": "Ils explorent plusieurs étapes avant de répondre, ce qui améliore souvent la qualité sur les tâches complexes."},
+        {"id": "c", "text": "Ils n'ont plus besoin de prompt."}
+      ],
+      "correct": "b",
+      "explain": "Le raisonnement explicite ou interne aide sur les problèmes multi-étapes, au prix d'un coût et d'un délai plus élevés."
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "truefalse",
+      "title": "Affirmation",
+      "lead": "Un modèle multimodal peut analyser une image et du texte dans la même interaction.",
+      "correct": true,
+      "explain": "C'est la définition de la multimodalité dans les modèles récents."
+    }
+  ],
   "recap": {
-    "points": [],
-    "next": ""
+    "points": [
+      "Les modèles de raisonnement améliorent les performances sur les tâches multi-étapes.",
+      "La multimodalité permet de combiner texte, image et parfois audio.",
+      "Ces avancées élargissent les usages mais ne suppriment pas le besoin de vérification humaine.",
+      "Le coût et le temps de réponse sont souvent plus élevés."
+    ],
+    "next": "Le module suivant traite de la génération d'images et de vidéos."
   },
   "narration": {
-    "theme": "Actualisée avec prudence, car les noms de modèles changent vite ; on reste centré sur les usages.",
+    "theme": "Présentation des évolutions récentes : raisonnement et multimodalité.",
     "audioSrc": null
   }
 }
