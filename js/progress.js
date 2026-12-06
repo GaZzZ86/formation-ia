@@ -112,3 +112,16 @@ export function summarizeModules(modules) {
     percent: published.length ? Math.round((completed / published.length) * 100) : 0,
   };
 }
+
+export function recordExercise(moduleId, exerciseId, result) {
+  const all = loadProgress();
+  const current = all.modules[moduleId] || { exercises: {} };
+  if (!current.exercises) current.exercises = {};
+  current.exercises[exerciseId] = {
+    ...(current.exercises[exerciseId] || {}),
+    ...result,
+    at: new Date().toISOString(),
+  };
+  all.modules[moduleId] = current;
+  saveProgress(all);
+}
