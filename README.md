@@ -16,6 +16,18 @@ L'application est publiée sur GitHub Pages.
 
 **Adresse :** <https://gazzz86.github.io/formation-ia/>
 
+
+## Connexion Google
+
+La progression peut être associée à un compte Google (stockée localement par utilisateur).
+
+1. Créez un **Client ID OAuth 2.0** dans la [Google Cloud Console](https://console.cloud.google.com/apis/credentials) (type « Application Web »).
+2. Ajoutez `https://gazzz86.github.io` aux origines JavaScript autorisées.
+3. Sur le site, cliquez sur **Configurer Google** dans l’en-tête et collez le Client ID.
+4. Connectez-vous. Votre nom, email et avatar apparaissent, et la progression est isolée par compte.
+
+Sans Client ID, le site fonctionne normalement avec la progression locale anonyme.
+
 ## Lancer le site en local
 
 À la racine du projet :
