@@ -8,6 +8,7 @@ import { onRouteChange, navigate } from "./router.js";
 import { loadCatalog, loadModule, findModuleEntry } from "./catalog.js";
 import { initTheme, toggleTheme, getTheme } from "./theme.js";
 import { stopSpeech, warmVoices } from "./speech.js";
+import { getCurrentUser, signOut, initGoogleAuth, getClientId, setAuthListener, renderGoogleButton } from "./auth.js";
 import { renderHome, renderLevel } from "./views/home.js";
 import { renderModulePage } from "./views/module.js";
 import { renderProgressPage } from "./views/progress-view.js";
@@ -20,6 +21,9 @@ import { renderProgressPage } from "./views/progress-view.js";
 async function start() {
   initTheme();
   warmVoices();
+  const clientId = getClientId();
+  if (clientId) initGoogleAuth(clientId);
+  setAuthListener(() => location.reload());
   const app = document.getElementById("app");
   if (!app) throw new Error("Conteneur #app introuvable");
 
@@ -122,7 +126,22 @@ function renderHeader(route) {
     },
     getTheme() === "dark" ? "Clair" : "Sombre",
   );
-  header.append(brand, nav, el("div", { class: "header-actions" }, themeBtn));
+  const authArea = el("div", { class: "auth-area" });
+  const user = getCurrentUser();
+  if (user) {
+    const avatar = user.picture
+      ? el("img", { class: "avatar", src: user.picture, alt: "" })
+      : el("span", { class: "avatar-fallback" }, (user.name || "?")[0]);
+    const name = el("span", { class: "user-name" }, user.name || user.email || "Compte");
+    const out = el("button", { type: "button", class: "btn btn-sm", onClick: () => { signOut(); location.reload(); } }, "Déconnexion");
+    authArea.append(avatar, name, out);
+  } else {
+    const btnWrap = el("div", { id: "google-btn" });
+    authArea.append(btnWrap);
+    // Render after a tick so GIS is ready
+    setTimeout(() => renderGoogleButton(btnWrap), 300);
+  }
+  header.append(brand, nav, el("div", { class: "header-actions" }, authArea, themeBtn));
   return header;
 }
 
