@@ -86,3 +86,31 @@ export function summarizeModules(modules) {
     percent: published.length ? Math.round((completed / published.length) * 100) : 0,
   };
 }
+
+export function updateModuleProgress(moduleId, patch) {
+  const all = loadProgress();
+  const current = all.modules[moduleId] || {};
+  all.modules[moduleId] = { ...current, ...patch };
+  saveProgress(all);
+}
+
+export function recordQuiz(moduleId, score, total) {
+  const all = loadProgress();
+  const current = all.modules[moduleId] || {};
+  const prev = current.quizScore ?? -1;
+  if (score > prev) {
+    all.modules[moduleId] = { ...current, quizScore: score, quizTotal: total };
+    saveProgress(all);
+  }
+}
+
+export function markCompleted(moduleId) {
+  const all = loadProgress();
+  const current = all.modules[moduleId] || {};
+  all.modules[moduleId] = {
+    ...current,
+    status: "completed",
+    completedAt: current.completedAt || new Date().toISOString(),
+  };
+  saveProgress(all);
+}
