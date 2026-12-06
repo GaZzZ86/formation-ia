@@ -1,15 +1,19 @@
 /**
  * Suivi de progression dans localStorage.
- * Si un utilisateur Google est connecté, la clé inclut son sub.
+ * Clé par utilisateur Google si disponible.
  */
-
-import { getCurrentUser } from "./auth.js";
 
 const BASE_KEY = "formation-ia-progress";
 
 function storageKey() {
-  const user = getCurrentUser();
-  return user?.sub ? `${BASE_KEY}:${user.sub}` : BASE_KEY;
+  try {
+    const raw = localStorage.getItem("formation-ia-google-user");
+    if (raw) {
+      const user = JSON.parse(raw);
+      if (user?.sub) return `${BASE_KEY}:${user.sub}`;
+    }
+  } catch { /* ignore */ }
+  return BASE_KEY;
 }
 
 export function emptyProgress() {
@@ -33,7 +37,7 @@ export function loadProgress() {
 export function saveProgress(data) {
   try {
     localStorage.setItem(storageKey(), JSON.stringify(data));
-  } catch { /* quota ou mode privé */ }
+  } catch { /* ignore */ }
 }
 
 export function getModuleProgress(moduleId) {
@@ -63,35 +67,12 @@ export function getModuleProgress(moduleId) {
 
 export function setModuleProgress(moduleId, patch) {
   const all = loadProgress();
-  const current = all.modules[moduleId] || {};
-  all.modules[moduleId] = { ...current, ...patch };
+  all.modules[moduleId] = { ...(all.modules[moduleId] || {}), ...patch };
   saveProgress(all);
-}
-
-export function resetProgress() {
-  try {
-    localStorage.removeItem(storageKey());
-  } catch { /* ignore */ }
-}
-
-export function summarizeModules(modules) {
-  const published = modules.filter((m) => m.status === "published");
-  let completed = 0;
-  for (const m of published) {
-    if (getModuleProgress(m.id).status === "completed") completed++;
-  }
-  return {
-    published: published.length,
-    completed,
-    percent: published.length ? Math.round((completed / published.length) * 100) : 0,
-  };
 }
 
 export function updateModuleProgress(moduleId, patch) {
-  const all = loadProgress();
-  const current = all.modules[moduleId] || {};
-  all.modules[moduleId] = { ...current, ...patch };
-  saveProgress(all);
+  setModuleProgress(moduleId, patch);
 }
 
 export function recordQuiz(moduleId, score, total) {
@@ -113,4 +94,21 @@ export function markCompleted(moduleId) {
     completedAt: current.completedAt || new Date().toISOString(),
   };
   saveProgress(all);
+}
+
+export function resetProgress() {
+  try { localStorage.removeItem(storageKey()); } catch { /* ignore */ }
+}
+
+export function summarizeModules(modules) {
+  const published = (modules || []).filter((m) => m.status === "published");
+  let completed = 0;
+  for (const m of published) {
+    if (getModuleProgress(m.id).status === "completed") completed++;
+  }
+  return {
+    published: published.length,
+    completed,
+    percent: published.length ? Math.round((completed / published.length) * 100) : 0,
+  };
 }
